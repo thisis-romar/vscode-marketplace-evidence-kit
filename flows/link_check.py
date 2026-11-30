@@ -1,9 +1,13 @@
 """Link checking for generated documentation."""
-import subprocess
+import os
 import shutil
+import subprocess
 from pathlib import Path
 
 from prefect import task, get_run_logger
+
+
+CI_LINK_CHECK_TIMEOUT_SECONDS = 300
 
 
 def _repo_root() -> Path:
@@ -44,7 +48,18 @@ def check_links() -> int:
     ]
 
     logger.info(f"Running: {' '.join(cmd)}")
-    result = subprocess.run(cmd, capture_output=True, encoding="utf-8", errors="replace")
+    timeout = CI_LINK_CHECK_TIMEOUT_SECONDS if os.environ.get("GITHUB_ACTIONS") == "true" else None
+    try:
+        result = subprocess.run(
+            cmd,
+            capture_output=True,
+            encoding="utf-8",
+            errors="replace",
+            timeout=timeout,
+        )
+    except subprocess.TimeoutExpired:
+        logger.warning(f"Link checking reached its {timeout}-second CI limit. Publishing will continue.")
+        return 1
 
     if result.returncode != 0:
         logger.warning(f"Link check found issues:\n{result.stdout}\n{result.stderr}")

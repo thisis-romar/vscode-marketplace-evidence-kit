@@ -140,3 +140,30 @@ def test_verified_publishers_generator_reads_utf8_with_windows_default(monkeypat
 
     assert render.generate_verified_publishers_markdown.fn() == 0
     assert output in messages
+
+
+@pytest.mark.parametrize("github_actions, expected_timeout", [("true", 300), (None, None)])
+def test_optional_link_check_time_limit(monkeypatch, github_actions, expected_timeout):
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1]))
+    from flows import link_check
+
+    if github_actions:
+        monkeypatch.setenv("GITHUB_ACTIONS", github_actions)
+    else:
+        monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+
+    def run_link_checker(command, *, timeout, **kwargs):
+        assert timeout == expected_timeout
+        if timeout:
+            raise subprocess.TimeoutExpired(command, timeout)
+        return subprocess.CompletedProcess(command, 0)
+
+    warnings = []
+    logger = SimpleNamespace(info=lambda *args: None, warning=warnings.append)
+    runner = SimpleNamespace(run=run_link_checker, TimeoutExpired=subprocess.TimeoutExpired)
+    monkeypatch.setattr(link_check.shutil, "which", lambda _: "lychee")
+    monkeypatch.setattr(link_check, "subprocess", runner)
+    monkeypatch.setattr(link_check, "get_run_logger", lambda: logger)
+
+    assert link_check.check_links.fn() == (1 if github_actions else 0)
+    assert bool(warnings) == bool(github_actions)
