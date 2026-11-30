@@ -39,7 +39,8 @@ def generate_ms_extensions_markdown() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
         env=_get_ci_env(),
     )
 
@@ -71,7 +72,8 @@ def generate_verified_publishers_markdown() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
         env=_get_ci_env(),
     )
 
@@ -103,7 +105,8 @@ def generate_unverified_publishers_markdown() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
         env=_get_ci_env(),
     )
 
@@ -135,7 +138,8 @@ def generate_changelog() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
         env=_get_ci_env(),
     )
 

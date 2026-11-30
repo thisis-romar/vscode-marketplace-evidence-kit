@@ -44,7 +44,7 @@ def check_links() -> int:
     ]
 
     logger.info(f"Running: {' '.join(cmd)}")
-    result = subprocess.run(cmd, capture_output=True, text=True)
+    result = subprocess.run(cmd, capture_output=True, encoding="utf-8", errors="replace")
 
     if result.returncode != 0:
         logger.warning(f"Link check found issues:\n{result.stdout}\n{result.stderr}")

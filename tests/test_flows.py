@@ -1,8 +1,12 @@
 """Pytest tests for Prefect flow logic."""
 import hashlib
 import json
+import logging
+import subprocess
+import sys
 import tempfile
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -113,3 +117,27 @@ class TestConfigSchema:
         assert "raw" in config["paths"]
         assert "processed" in config["paths"]
         assert "docsPublic" in config["paths"]
+
+
+def test_verified_publishers_generator_reads_utf8_with_windows_default(monkeypatch, caplog):
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1]))
+    from flows import render
+
+    output = "═ Verified publishers ✓"
+    output_bytes = output.encode("utf-8")
+
+    def run_generator(command, **kwargs):
+        assert command[0] == "pwsh"
+        kwargs.setdefault("encoding", "cp1252")
+        return subprocess.run(
+            [sys.executable, "-c", f"import sys; sys.stdout.buffer.write({output_bytes!r})"],
+            **kwargs,
+        )
+
+    logger = logging.getLogger(__name__)
+    monkeypatch.setattr(render, "subprocess", SimpleNamespace(run=run_generator))
+    monkeypatch.setattr(render, "get_run_logger", lambda: logger)
+
+    with caplog.at_level(logging.INFO, logger=logger.name):
+        assert render.generate_verified_publishers_markdown.fn() == 0
+    assert output in caplog.messages
