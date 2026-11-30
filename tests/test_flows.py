@@ -1,7 +1,6 @@
 """Pytest tests for Prefect flow logic."""
 import hashlib
 import json
-import logging
 import subprocess
 import sys
 import tempfile
@@ -119,7 +118,7 @@ class TestConfigSchema:
         assert "docsPublic" in config["paths"]
 
 
-def test_verified_publishers_generator_reads_utf8_with_windows_default(monkeypatch, caplog):
+def test_verified_publishers_generator_reads_utf8_with_windows_default(monkeypatch):
     monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1]))
     from flows import render
 
@@ -134,10 +133,10 @@ def test_verified_publishers_generator_reads_utf8_with_windows_default(monkeypat
             **kwargs,
         )
 
-    logger = logging.getLogger(__name__)
+    messages = []
+    logger = SimpleNamespace(info=messages.append)
     monkeypatch.setattr(render, "subprocess", SimpleNamespace(run=run_generator))
     monkeypatch.setattr(render, "get_run_logger", lambda: logger)
 
-    with caplog.at_level(logging.INFO, logger=logger.name):
-        assert render.generate_verified_publishers_markdown.fn() == 0
-    assert output in caplog.messages
+    assert render.generate_verified_publishers_markdown.fn() == 0
+    assert output in messages
