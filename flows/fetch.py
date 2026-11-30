@@ -33,7 +33,8 @@ def fetch_all_extensions() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
     )
 
     if result.returncode != 0:
@@ -66,7 +67,8 @@ def fetch_verified_publishers() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
     )
 
     if result.returncode != 0:
@@ -99,7 +101,8 @@ def fetch_unverified_publishers() -> int:
     result = subprocess.run(
         ["pwsh", "-File", str(script)],
         capture_output=True,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
     )
 
     if result.returncode != 0:
