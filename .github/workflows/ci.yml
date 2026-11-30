@@ -30,6 +30,15 @@ jobs:
       - name: Install lychee
         run: |
           choco install lychee -y
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+          # Run Lychee directly so the subprocess timeout can stop it.
+          $packagePath = Join-Path $env:ChocolateyInstall 'lib/lychee'
+          $lychee = Get-ChildItem -LiteralPath $packagePath -Filter lychee.exe -File -Recurse |
+            Select-Object -First 1
+          if ($lychee) {
+            $lychee.DirectoryName >> $env:GITHUB_PATH
+          }
         shell: pwsh
         continue-on-error: true
 
