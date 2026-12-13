@@ -5,25 +5,25 @@
 <div align="center">
 
 ![Publishers](https://img.shields.io/badge/Publishers-329-blue?style=for-the-badge)
-![Extensions](https://img.shields.io/badge/Extensions-782-green?style=for-the-badge)
+![Extensions](https://img.shields.io/badge/Extensions-781-green?style=for-the-badge)
 ![Domains](https://img.shields.io/badge/Domains-266-purple?style=for-the-badge)
-![Installs](https://img.shields.io/badge/Installs-3879.8M-orange?style=for-the-badge)
+![Installs](https://img.shields.io/badge/Installs-3880.7M-orange?style=for-the-badge)
 
-*Last Updated: December 12, 2026 at 18:09:44 UTC*
+*Last Updated: December 13, 2026 at 17:39:02 UTC*
 
-[`9daa52a`](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/commit/9daa52a5ea8fa6fe642ab6e2778d780c3b63a939) • [Run #49007889357](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/actions/runs/49007889357)
+[`2eb357f`](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/commit/2eb357f194dcebd94e7df2d70840c405454f8204) • [Run #49141406278](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/actions/runs/49141406278)
 
 </div>
 
 <!-- BUILD_METADATA
-timestamp: 2026-12-12T18:09:44Z
-commit: 9daa52a
-run_id: 49007889357
-data_source: 2026-12-12 18:09:01
+timestamp: 2026-12-13T17:39:02Z
+commit: 2eb357f
+run_id: 49141406278
+data_source: 2026-12-13 17:38:11
 publishers: 329
-extensions: 782
+extensions: 781
 domains: 266
-rated_extensions: 706
+rated_extensions: 705
 avg_rating: 4.23
 rating_coverage: 90.3%
 -->
@@ -61,7 +61,7 @@ rating_coverage: 90.3%
 <td width="20%" align="center">
 
 ### 📦 Extensions
-**782**
+**781**
 *total*
 
 </td>
@@ -75,7 +75,7 @@ rating_coverage: 90.3%
 <td width="20%" align="center">
 
 ### ⬇️ Installs
-**3879.8M**
+**3880.7M**
 *combined*
 
 </td>
@@ -83,7 +83,7 @@ rating_coverage: 90.3%
 
 ### ⭐ Avg Rating
 **4.23**
-*706 rated (90.3%)*
+*705 rated (90.3%)*
 
 </td>
 </tr>
@@ -99,9 +99,9 @@ rating_coverage: 90.3%
 
 | Rank | Extension | Publisher | Domain | Installs | Rating | Last Updated |
 |:----:|-----------|-----------|--------|:--------:|:------:|:------------:|
-| 🥇 | [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | **248.9M** | ⭐ 4.2 | 2026-12-10 |
+| 🥇 | [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | **249M** | ⭐ 4.2 | 2026-12-10 |
 | 🥈 | [**Pylance**](vscode:extension/ms-python.vscode-pylance) | [ms-python](#ms-python) | `microsoft.com` | **215.5M** | ⭐ 3 | 2026-12-03 |
-| 🥉 | [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | `microsoft.com` | **154.3M** | ⭐ 4.7 | 2026-11-30 |
+| 🥉 | [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | `microsoft.com` | **154.4M** | ⭐ 4.7 | 2026-11-30 |
 | 4. | [**Jupyter**](vscode:extension/ms-toolsai.jupyter) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **112.2M** | ⭐ 2.6 | 2026-07-15 |
 | 5. | [**C/C++**](vscode:extension/ms-vscode.cpptools) | [ms-vscode](#ms-vscode) | `microsoft.com` | **108.1M** | ⭐ 3.4 | 2026-11-30 |
 | 6. | [**Jupyter Keymap**](vscode:extension/ms-toolsai.jupyter-keymap) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **91.8M** | ⭐ 4.2 | 2023-06-05 |
@@ -111,13 +111,13 @@ rating_coverage: 90.3%
 | 10. | [**Prettier - Code formatter**](vscode:extension/esbenp.prettier-vscode) | [esbenp](#esbenp) | `prettier.io` | **73.5M** | ⭐ 3.5 | 2026-03-16 |
 | 11. | [**Jupyter Cell Tags**](vscode:extension/ms-toolsai.vscode-jupyter-cell-tags) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **72.3M** | ⭐ 4.3 | 2024-04-03 |
 | 12. | [**Jupyter Slide Show**](vscode:extension/ms-toolsai.vscode-jupyter-slideshow) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **72.2M** | ⭐ 5 | 2024-04-03 |
-| 13. | [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | **68.5M** | ⭐ 1.3 | 2026-12-10 |
+| 13. | [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | **68.6M** | ⭐ 1.3 | 2026-12-10 |
 | 14. | [**CMake Tools**](vscode:extension/ms-vscode.cmake-tools) | [ms-vscode](#ms-vscode) | `microsoft.com` | **65.9M** | ⭐ 4.5 | 2026-12-03 |
 | 15. | [**IntelliCode**](vscode:extension/VisualStudioExptTeam.vscodeintellicode) | [VisualStudioExptTeam](#visualstudioexptteam) | `microsoft.com` | **62.8M** | ⭐ 3.9 | 2024-10-23 |
-| 16. | [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | [ms-vscode](#ms-vscode) | `microsoft.com` | **62.3M** | ⭐ 3.5 | 2022-10-24 |
+| 16. | [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | [ms-vscode](#ms-vscode) | `microsoft.com` | **62.4M** | ⭐ 3.5 | 2022-10-24 |
 | 17. | [**C/C++ Extension Pack**](vscode:extension/ms-vscode.cpptools-extension-pack) | [ms-vscode](#ms-vscode) | `microsoft.com` | **60.4M** | ⭐ 4.6 | 2026-02-19 |
 | 18. | [**Language Support for Java(TM) by Red Hat**](vscode:extension/redhat.java) | [redhat](#redhat) | `redhat.com` | **59.3M** | ⭐ 3.3 | 2026-12-11 |
-| 19. | [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **57.8M** | ⭐ 4.8 | 2026-12-12 |
+| 19. | [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **57.9M** | ⭐ 4.8 | 2026-12-12 |
 | 20. | [**Debugger for Java**](vscode:extension/vscjava.vscode-java-debug) | [vscjava](#vscjava) | `microsoft.com` | **54.4M** | ⭐ 3.9 | 2026-11-02 |
 | 21. | [**GitLens — Git supercharged**](vscode:extension/eamodio.gitlens) | [eamodio](#eamodio) | `gitkraken.com` | **54.4M** | ⭐ 3.4 | 2026-12-12 |
 | 22. | [**ESLint**](vscode:extension/dbaeumer.vscode-eslint) | [dbaeumer](#dbaeumer) | `microsoft.com` | **54.3M** | ⭐ 4.3 | 2026-07-16 |
@@ -134,7 +134,7 @@ rating_coverage: 90.3%
 | 33. | [**GitHub Pull Requests**](vscode:extension/GitHub.vscode-pull-request-github) | [GitHub](#github) | `github.com` | **37.9M** | ⭐ 3.9 | 2026-12-11 |
 | 34. | [**Remote - SSH: Editing Configuration Files**](vscode:extension/ms-vscode-remote.remote-ssh-edit) | [ms-vscode-remote](#ms-vscode-remote) | `microsoft.com` | **37M** | ⭐ 4.2 | 2024-10-01 |
 | 35. | [**Claude Code for VS Code**](vscode:extension/anthropic.claude-code) | [anthropic](#anthropic) | `anthropic.com` | **32.2M** | ⭐ 3.7 | 2026-12-11 |
-| 36. | [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **31.9M** | ⭐ 2.2 | 2026-09-22 |
+| 36. | [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **32M** | ⭐ 2.2 | 2026-09-22 |
 | 37. | [**Remote Explorer**](vscode:extension/ms-vscode.remote-explorer) | [ms-vscode](#ms-vscode) | `microsoft.com` | **31.6M** | ⭐ 4.5 | 2026-11-30 |
 | 38. | [**YAML**](vscode:extension/redhat.vscode-yaml) | [redhat](#redhat) | `redhat.com` | **30.4M** | ⭐ 3.5 | 2026-12-11 |
 | 39. | [**Gradle for Java**](vscode:extension/vscjava.vscode-gradle) | [vscjava](#vscjava) | `microsoft.com` | **30.3M** | ⭐ 3.2 | 2026-11-11 |
@@ -151,13 +151,13 @@ rating_coverage: 90.3%
 | 50. | [**PHP Intelephense**](vscode:extension/bmewburn.vscode-intelephense-client) | [bmewburn](#bmewburn) | `intelephense.com` | **18.3M** | ⭐ 4.2 | 2026-06-21 |
 
 <details>
-<summary><strong>📂 View all 782 extensions by installs</strong></summary>
+<summary><strong>📂 View all 781 extensions by installs</strong></summary>
 
 | Rank | Extension | Publisher | Domain | Installs | Rating | Last Updated |
 |:----:|-----------|-----------|--------|:--------:|:------:|:------------:|
-| 🥇 | [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | **248.9M** | ⭐ 4.2 | 2026-12-10 |
+| 🥇 | [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | **249M** | ⭐ 4.2 | 2026-12-10 |
 | 🥈 | [**Pylance**](vscode:extension/ms-python.vscode-pylance) | [ms-python](#ms-python) | `microsoft.com` | **215.5M** | ⭐ 3 | 2026-12-03 |
-| 🥉 | [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | `microsoft.com` | **154.3M** | ⭐ 4.7 | 2026-11-30 |
+| 🥉 | [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | `microsoft.com` | **154.4M** | ⭐ 4.7 | 2026-11-30 |
 | 4. | [**Jupyter**](vscode:extension/ms-toolsai.jupyter) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **112.2M** | ⭐ 2.6 | 2026-07-15 |
 | 5. | [**C/C++**](vscode:extension/ms-vscode.cpptools) | [ms-vscode](#ms-vscode) | `microsoft.com` | **108.1M** | ⭐ 3.4 | 2026-11-30 |
 | 6. | [**Jupyter Keymap**](vscode:extension/ms-toolsai.jupyter-keymap) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **91.8M** | ⭐ 4.2 | 2023-06-05 |
@@ -167,13 +167,13 @@ rating_coverage: 90.3%
 | 10. | [**Prettier - Code formatter**](vscode:extension/esbenp.prettier-vscode) | [esbenp](#esbenp) | `prettier.io` | **73.5M** | ⭐ 3.5 | 2026-03-16 |
 | 11. | [**Jupyter Cell Tags**](vscode:extension/ms-toolsai.vscode-jupyter-cell-tags) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **72.3M** | ⭐ 4.3 | 2024-04-03 |
 | 12. | [**Jupyter Slide Show**](vscode:extension/ms-toolsai.vscode-jupyter-slideshow) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **72.2M** | ⭐ 5 | 2024-04-03 |
-| 13. | [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | **68.5M** | ⭐ 1.3 | 2026-12-10 |
+| 13. | [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | **68.6M** | ⭐ 1.3 | 2026-12-10 |
 | 14. | [**CMake Tools**](vscode:extension/ms-vscode.cmake-tools) | [ms-vscode](#ms-vscode) | `microsoft.com` | **65.9M** | ⭐ 4.5 | 2026-12-03 |
 | 15. | [**IntelliCode**](vscode:extension/VisualStudioExptTeam.vscodeintellicode) | [VisualStudioExptTeam](#visualstudioexptteam) | `microsoft.com` | **62.8M** | ⭐ 3.9 | 2024-10-23 |
-| 16. | [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | [ms-vscode](#ms-vscode) | `microsoft.com` | **62.3M** | ⭐ 3.5 | 2022-10-24 |
+| 16. | [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | [ms-vscode](#ms-vscode) | `microsoft.com` | **62.4M** | ⭐ 3.5 | 2022-10-24 |
 | 17. | [**C/C++ Extension Pack**](vscode:extension/ms-vscode.cpptools-extension-pack) | [ms-vscode](#ms-vscode) | `microsoft.com` | **60.4M** | ⭐ 4.6 | 2026-02-19 |
 | 18. | [**Language Support for Java(TM) by Red Hat**](vscode:extension/redhat.java) | [redhat](#redhat) | `redhat.com` | **59.3M** | ⭐ 3.3 | 2026-12-11 |
-| 19. | [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **57.8M** | ⭐ 4.8 | 2026-12-12 |
+| 19. | [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **57.9M** | ⭐ 4.8 | 2026-12-12 |
 | 20. | [**Debugger for Java**](vscode:extension/vscjava.vscode-java-debug) | [vscjava](#vscjava) | `microsoft.com` | **54.4M** | ⭐ 3.9 | 2026-11-02 |
 | 21. | [**GitLens — Git supercharged**](vscode:extension/eamodio.gitlens) | [eamodio](#eamodio) | `gitkraken.com` | **54.4M** | ⭐ 3.4 | 2026-12-12 |
 | 22. | [**ESLint**](vscode:extension/dbaeumer.vscode-eslint) | [dbaeumer](#dbaeumer) | `microsoft.com` | **54.3M** | ⭐ 4.3 | 2026-07-16 |
@@ -190,7 +190,7 @@ rating_coverage: 90.3%
 | 33. | [**GitHub Pull Requests**](vscode:extension/GitHub.vscode-pull-request-github) | [GitHub](#github) | `github.com` | **37.9M** | ⭐ 3.9 | 2026-12-11 |
 | 34. | [**Remote - SSH: Editing Configuration Files**](vscode:extension/ms-vscode-remote.remote-ssh-edit) | [ms-vscode-remote](#ms-vscode-remote) | `microsoft.com` | **37M** | ⭐ 4.2 | 2024-10-01 |
 | 35. | [**Claude Code for VS Code**](vscode:extension/anthropic.claude-code) | [anthropic](#anthropic) | `anthropic.com` | **32.2M** | ⭐ 3.7 | 2026-12-11 |
-| 36. | [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **31.9M** | ⭐ 2.2 | 2026-09-22 |
+| 36. | [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **32M** | ⭐ 2.2 | 2026-09-22 |
 | 37. | [**Remote Explorer**](vscode:extension/ms-vscode.remote-explorer) | [ms-vscode](#ms-vscode) | `microsoft.com` | **31.6M** | ⭐ 4.5 | 2026-11-30 |
 | 38. | [**YAML**](vscode:extension/redhat.vscode-yaml) | [redhat](#redhat) | `redhat.com` | **30.4M** | ⭐ 3.5 | 2026-12-11 |
 | 39. | [**Gradle for Java**](vscode:extension/vscjava.vscode-gradle) | [vscjava](#vscjava) | `microsoft.com` | **30.3M** | ⭐ 3.2 | 2026-11-11 |
@@ -205,7 +205,7 @@ rating_coverage: 90.3%
 | 48. | [**C# Dev Kit**](vscode:extension/ms-dotnettools.csdevkit) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **19.3M** | ⭐ 2.3 | 2026-12-09 |
 | 49. | [**Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **18.8M** | ⭐ 4.5 | 2026-10-15 |
 | 50. | [**PHP Intelephense**](vscode:extension/bmewburn.vscode-intelephense-client) | [bmewburn](#bmewburn) | `intelephense.com` | **18.3M** | ⭐ 4.2 | 2026-06-21 |
-| 51. | [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | [openai](#openai) | `openai.com` | **17.7M** | ⭐ 2.6 | 2026-12-12 |
+| 51. | [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | [openai](#openai) | `openai.com` | **17.7M** | ⭐ 2.6 | 2026-12-13 |
 | 52. | [**Dart**](vscode:extension/Dart-Code.dart-code) | [Dart-Code](#dart-code) | `dartcode.org` | **16.4M** | ⭐ 4.8 | 2026-12-04 |
 | 53. | [**Japanese Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-ja) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **16.1M** | ⭐ 4.6 | 2026-12-12 |
 | 54. | [**PHP Debug**](vscode:extension/xdebug.php-debug) | [xdebug](#xdebug) | `xdebug.org` | **15.9M** | ⭐ 4.1 | 2026-09-18 |
@@ -220,7 +220,7 @@ rating_coverage: 90.3%
 | 63. | [**[Deprecated] Debugger for Chrome**](vscode:extension/msjsdiag.debugger-for-chrome) | [msjsdiag](#msjsdiag) | `microsoft.com` | **11M** | ⭐ 4.2 | 2021-08-03 |
 | 64. | [**C/C++ DevTools**](vscode:extension/ms-vscode.cpp-devtools) | [ms-vscode](#ms-vscode) | `microsoft.com` | **10.2M** | ⭐ 1.7 | 2026-12-01 |
 | 65. | [**Vue (Official)**](vscode:extension/Vue.volar) | [Vue](#vue) | `vuejs.org` | **10.1M** | ⭐ 3.1 | 2026-12-07 |
-| 66. | [**Vue (Official)**](vscode:extension/Vue.volar) | [Vue](#vue) | `vuejs.org` | **10.1M** | ⭐ 3.1 | 2026-12-07 |
+| 66. | [**SQL Server (mssql)**](vscode:extension/ms-mssql.mssql) | [ms-mssql](#ms-mssql) | `microsoft.com` | **10.1M** | ⭐ 3.2 | 2026-11-30 |
 | 67. | [**Angular Language Service**](vscode:extension/Angular.ng-template) | [Angular](#angular) | `angular.dev` | **10M** | ⭐ 3.2 | 2026-12-11 |
 | 68. | [**Portuguese (Brazil) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **9.9M** | ⭐ 4.7 | 2026-12-12 |
 | 69. | [**(Legacy) Tabnine**](vscode:extension/TabNine.tabnine-vscode) | [TabNine](#tabnine) | `tabnine.com` | **9.7M** | ⭐ 4 | 2026-01-09 |
@@ -229,7 +229,7 @@ rating_coverage: 90.3%
 | 72. | [**GitHub Actions**](vscode:extension/GitHub.vscode-github-actions) | [GitHub](#github) | `github.com` | **9.3M** | ⭐ 3.1 | 2026-07-15 |
 | 73. | [**Azure Account**](vscode:extension/ms-vscode.azure-account) | [ms-vscode](#ms-vscode) | `microsoft.com` | **9.2M** | ⭐ 2.1 | 2025-01-22 |
 | 74. | [**Remote Development**](vscode:extension/ms-vscode-remote.vscode-remote-extensionpack) | [ms-vscode-remote](#ms-vscode-remote) | `microsoft.com` | **9.2M** | ⭐ 4.6 | 2024-10-24 |
-| 75. | [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | `microsoft.com` | **8.8M** | ⭐ 3.1 | 2026-12-02 |
+| 75. | [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | `microsoft.com` | **8.9M** | ⭐ 3.1 | 2026-12-02 |
 | 76. | [**GitHub Codespaces**](vscode:extension/GitHub.codespaces) | [GitHub](#github) | `github.com` | **8.7M** | ⭐ 4.6 | 2026-11-03 |
 | 77. | [**Azure Resources**](vscode:extension/ms-azuretools.vscode-azureresourcegroups) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **8M** | ⭐ 2.1 | 2026-11-09 |
 | 78. | [**Black Formatter**](vscode:extension/ms-python.black-formatter) | [ms-python](#ms-python) | `microsoft.com` | **7.9M** | ⭐ 3.4 | 2026-11-26 |
@@ -243,10 +243,10 @@ rating_coverage: 90.3%
 | 86. | [**GitHub Repositories**](vscode:extension/GitHub.remotehub) | [GitHub](#github) | `github.com` | **7.3M** | ⭐ 4.5 | 2026-10-29 |
 | 87. | [**Spring Initializr Java Support**](vscode:extension/vscjava.vscode-spring-initializr) | [vscjava](#vscjava) | `microsoft.com` | **7.1M** | ⭐ 3.8 | 2026-10-21 |
 | 88. | [**HashiCorp Terraform**](vscode:extension/HashiCorp.terraform) | [HashiCorp](#hashicorp) | `hashicorp.com` | **7M** | ⭐ 2.4 | 2026-11-02 |
-| 89. | [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | `rust-lang.org` | **7M** | ⭐ 4.8 | 2026-12-12 |
+| 89. | [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | `rust-lang.org` | **7M** | ⭐ 4.8 | 2026-12-13 |
 | 90. | [**Remote Repositories**](vscode:extension/ms-vscode.remote-repositories) | [ms-vscode](#ms-vscode) | `microsoft.com` | **6.9M** | ⭐ 4.4 | 2026-10-29 |
 | 91. | [**Composer**](vscode:extension/DEVSENSE.composer-php-vscode) | [DEVSENSE](#devsense) | `devsense.com` | **6.9M** | ⭐ 4.6 | 2026-12-12 |
-| 92. | [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | `oracle.com` | **6.8M** | ⭐ 4.6 | 2026-11-18 |
+| 92. | [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | `oracle.com` | **6.9M** | ⭐ 4.6 | 2026-11-18 |
 | 93. | [**French Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-fr) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **6.8M** | ⭐ 4.4 | 2026-12-12 |
 | 94. | [**Microsoft Edge Tools for VS Code**](vscode:extension/ms-edgedevtools.vscode-edge-devtools) | [ms-edgedevtools](#ms-edgedevtools) | `microsoft.com` | **6.8M** | ⭐ 4.1 | 2026-11-06 |
 | 95. | [**PHP Profiler**](vscode:extension/DEVSENSE.profiler-php-vscode) | [DEVSENSE](#devsense) | `devsense.com` | **6.8M** | ⭐ 5 | 2026-12-12 |
@@ -295,8 +295,8 @@ rating_coverage: 90.3%
 | 138. | [**Polish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pl) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **3.3M** | ⭐ 5 | 2026-12-12 |
 | 139. | [**Red Hat Dependency Analytics**](vscode:extension/redhat.fabric8-analytics) | [redhat](#redhat) | `redhat.com` | **3.2M** | ⭐ 2.6 | 2026-12-03 |
 | 140. | [**MySQL**](vscode:extension/cweijan.vscode-mysql-client2) | [cweijan](#cweijan) | `database-client.com` | **3.1M** | ⭐ 4.2 | 2026-11-23 |
-| 141. | [**Azure Storage**](vscode:extension/ms-azuretools.vscode-azurestorage) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **3M** | ⭐ 2.9 | 2026-05-28 |
-| 142. | [**Codex Audio**](vscode:extension/openai.codex-audio) | [openai](#openai) | `openai.com` | **3M** | ⭐ 1.6 | 2026-12-12 |
+| 141. | [**Codex Audio**](vscode:extension/openai.codex-audio) | [openai](#openai) | `openai.com` | **3M** | ⭐ 1.6 | 2026-12-13 |
+| 142. | [**Azure Storage**](vscode:extension/ms-azuretools.vscode-azurestorage) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **3M** | ⭐ 2.9 | 2026-05-28 |
 | 143. | [**Docker DX**](vscode:extension/docker.docker) | [docker](#docker) | `docker.com` | **2.9M** | ⭐ 2.7 | 2026-12-03 |
 | 144. | [**GraphQL: Language Feature Support**](vscode:extension/GraphQL.vscode-graphql) | [GraphQL](#graphql) | `graphql.org` | **2.9M** | ⭐ 3.2 | 2026-12-04 |
 | 145. | [**GraphQL: Syntax Highlighting**](vscode:extension/GraphQL.vscode-graphql-syntax) | [GraphQL](#graphql) | `graphql.org` | **2.9M** | ⭐ 5 | 2026-12-04 |
@@ -343,8 +343,8 @@ rating_coverage: 90.3%
 | 186. | [**Amazon Q**](vscode:extension/AmazonWebServices.amazon-q-vscode) | [AmazonWebServices](#amazonwebservices) | `amazon.com` | **1.9M** | ⭐ 4 | 2026-12-10 |
 | 187. | [**Rust (deprecated)**](vscode:extension/rust-lang.rust) | [rust-lang](#rust-lang) | `rust-lang.org` | **1.9M** | ⭐ 2.7 | 2022-11-15 |
 | 188. | [**SOQL**](vscode:extension/salesforce.salesforcedx-vscode-soql) | [salesforce](#salesforce) | `salesforce.com` | **1.8M** | ⭐ 1.5 | 2026-12-09 |
-| 189. | [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | [espressif](#espressif) | `espressif.com` | **1.8M** | ⭐ 2.9 | 2026-09-23 |
-| 190. | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | `kilocode.ai` | **1.8M** | ⭐ 3.9 | 2026-12-06 |
+| 189. | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | `kilocode.ai` | **1.8M** | ⭐ 3.9 | 2026-12-06 |
+| 190. | [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | [espressif](#espressif) | `espressif.com` | **1.8M** | ⭐ 2.9 | 2026-09-23 |
 | 191. | [**Azure MCP Server**](vscode:extension/ms-azuretools.vscode-azure-mcp-server) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **1.8M** | ⭐ 4 | 2026-12-03 |
 | 192. | [**Bulgarian Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-bg) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | **1.8M** | ⭐ 5 | 2020-08-12 |
 | 193. | [**Bicep**](vscode:extension/ms-azuretools.vscode-bicep) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **1.8M** | ⭐ 5 | 2026-11-06 |
@@ -364,10 +364,10 @@ rating_coverage: 90.3%
 | 207. | [**ROS**](vscode:extension/ms-iot.vscode-ros) | [ms-iot](#ms-iot) | `microsoft.com` | **1.4M** | ⭐ 4.1 | 2023-11-13 |
 | 208. | [**Database Client**](vscode:extension/cweijan.vscode-database-client2) | [cweijan](#cweijan) | `database-client.com` | **1.4M** | ⭐ 4.1 | 2026-11-23 |
 | 209. | [**Microsoft Terraform**](vscode:extension/ms-azuretools.vscode-azureterraform) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **1.4M** | ⭐ 3.9 | 2026-12-08 |
-| 210. | [**Ansible**](vscode:extension/redhat.ansible) | [redhat](#redhat) | `redhat.com` | **1.3M** | ⭐ 2.9 | 2026-12-02 |
+| 210. | [**Ansible**](vscode:extension/redhat.ansible) | [redhat](#redhat) | `redhat.com` | **1.4M** | ⭐ 2.9 | 2026-12-02 |
 | 211. | [**Lombok Annotations Support for VS Code**](vscode:extension/vscjava.vscode-lombok) | [vscjava](#vscjava) | `microsoft.com` | **1.3M** | ⭐ 4.3 | 2024-07-18 |
-| 212. | [**Apex Log Analyzer**](vscode:extension/financialforce.lana) | [financialforce](#financialforce) | `certinia.com` | **1.3M** | ⭐ 4.8 | 2026-12-08 |
-| 213. | [**Google Antigravity**](vscode:extension/Google.google-antigravity) | [Google](#google) | `google.com` | **1.3M** | ⭐ 3.1 | 2026-12-03 |
+| 212. | [**Google Antigravity**](vscode:extension/Google.google-antigravity) | [Google](#google) | `google.com` | **1.3M** | ⭐ 3.1 | 2026-12-03 |
+| 213. | [**Apex Log Analyzer**](vscode:extension/financialforce.lana) | [financialforce](#financialforce) | `certinia.com` | **1.3M** | ⭐ 4.8 | 2026-12-08 |
 | 214. | [**MDX**](vscode:extension/unifiedjs.vscode-mdx) | [unifiedjs](#unifiedjs) | `unifiedjs.com` | **1.3M** | ⭐ 4.6 | 2026-08-28 |
 | 215. | [**Gitpod Classic Remote**](vscode:extension/gitpod.gitpod-remote-ssh) | [gitpod](#gitpod) | `gitpod.io` | **1.2M** | ⭐ 2 | 2025-06-17 |
 | 216. | [**Mermaid**](vscode:extension/MermaidChart.vscode-mermaid-chart) | [MermaidChart](#mermaidchart) | `mermaid.ai` | **1.2M** | ⭐ 2.6 | 2026-11-02 |
@@ -380,7 +380,7 @@ rating_coverage: 90.3%
 | 223. | [**Oracle SQL Developer for VSCode**](vscode:extension/Oracle.sql-developer) | [Oracle](#oracle) | `oracle.com` | **1.1M** | ⭐ 3.5 | 2026-12-01 |
 | 224. | [**Bazel**](vscode:extension/BazelBuild.vscode-bazel) | [BazelBuild](#bazelbuild) | `bazel.build` | **1.1M** | ⭐ 3.5 | 2026-09-28 |
 | 225. | [**Microsoft Foundry**](vscode:extension/TeamsDevApp.vscode-ai-foundry) | [TeamsDevApp](#teamsdevapp) | `microsoft.com` | **1.1M** | ⭐ 3.7 | 2026-05-20 |
-| 226. | [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | **1M** | ⭐ 4.7 | 2026-12-12 |
+| 226. | [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | **1M** | ⭐ 4.7 | 2026-12-13 |
 | 227. | [**Chat Customizations Evaluations**](vscode:extension/ms-vscode.vscode-chat-customizations-evaluations) | [ms-vscode](#ms-vscode) | `microsoft.com` | **1M** | ⭐ 2.3 | 2026-12-10 |
 | 228. | [**Mypy Type Checker**](vscode:extension/ms-python.mypy-type-checker) | [ms-python](#ms-python) | `microsoft.com` | **1M** | ⭐ 3.3 | 2026-11-26 |
 | 229. | [**GitHub Copilot modernization - upgrade for Java**](vscode:extension/vscjava.vscode-java-upgrade) | [vscjava](#vscjava) | `microsoft.com` | **1M** | ⭐ 2.1 | 2026-05-09 |
@@ -390,23 +390,23 @@ rating_coverage: 90.3%
 | 233. | [**Expo Tools**](vscode:extension/expo.vscode-expo-tools) | [expo](#expo) | `expo.dev` | **983K** | ⭐ 5 | 2026-05-21 |
 | 234. | [**File Downloader**](vscode:extension/mindaro-dev.file-downloader) | [mindaro-dev](#mindaro-dev) | `microsoft.com` | **968K** | ⭐ 5 | 2023-10-16 |
 | 235. | [**Bito AI Code Reviews**](vscode:extension/Bito.Bito) | [Bito](#bito) | `bito.ai` | **956K** | ⭐ 4.2 | 2026-12-04 |
-| 236. | [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | `swift.org` | **951K** | ⭐ 4.9 | 2026-11-20 |
-| 237. | [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | `database-client.com` | **948K** | ⭐ 4 | 2026-11-23 |
+| 236. | [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | `swift.org` | **952K** | ⭐ 4.9 | 2026-11-20 |
+| 237. | [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | `database-client.com` | **949K** | ⭐ 4 | 2026-11-23 |
 | 238. | [**Concourse CI Pipeline Editor**](vscode:extension/vmware.vscode-concourse) | [vmware](#vmware) | `vmware.com` | **932K** | ⭐ 5 | 2026-12-12 |
-| 239. | [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | `sourcegraph.com` | **912K** | ⭐ 4 | 2026-10-15 |
+| 239. | [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | `sourcegraph.com` | **913K** | ⭐ 4 | 2026-10-15 |
 | 240. | [**Salesforce Code Analyzer**](vscode:extension/salesforce.sfdx-code-analyzer-vscode) | [salesforce](#salesforce) | `salesforce.com` | **908K** | ⭐ 3.7 | 2026-12-01 |
 | 241. | [**Biome**](vscode:extension/biomejs.biome) | [biomejs](#biomejs) | `biomejs.dev` | **905K** | ⭐ 3.4 | 2026-11-02 |
 | 242. | [**Marp for VS Code**](vscode:extension/marp-team.marp-vscode) | [marp-team](#marp-team) | `marp.app` | **904K** | ⭐ 5 | 2026-08-11 |
-| 243. | [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | [TypeScriptTeam](#typescriptteam) | `microsoft.com` | **875K** | ⭐ 5 | 2026-11-06 |
-| 244. | [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | `microsoft.com` | **855K** | ⭐ 4.4 | 2026-12-07 |
+| 243. | [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | [TypeScriptTeam](#typescriptteam) | `microsoft.com` | **876K** | ⭐ 5 | 2026-11-06 |
+| 244. | [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | `microsoft.com` | **855K** | ⭐ 4.4 | 2026-12-12 |
 | 245. | [**Azure Load Testing**](vscode:extension/ms-azure-load-testing.microsoft-testing) | [ms-azure-load-testing](#ms-azure-load-testing) | `microsoft.com` | **845K** | ⭐ 5 | 2026-02-05 |
 | 246. | [**MATLAB**](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | `mathworks.com` | **840K** | ⭐ 4.5 | 2026-11-12 |
-| 247. | [**Run on Save**](vscode:extension/emeraldwalk.RunOnSave) | [emeraldwalk](#emeraldwalk) | `emeraldwalk.com` | **837K** | ⭐ 3.7 | 2026-01-09 |
+| 247. | [**Run on Save**](vscode:extension/emeraldwalk.RunOnSave) | [emeraldwalk](#emeraldwalk) | `emeraldwalk.com` | **838K** | ⭐ 3.7 | 2026-01-09 |
 | 248. | [**px to rem & rpx & vw (cssrem)**](vscode:extension/cipchk.cssrem) | [cipchk](#cipchk) | `ng-alain.com` | **826K** | ⭐ 5 | 2025-01-16 |
 | 249. | [**Fitten Code: Fitten Code: Faster and Better AI Assistant**](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | `fittentech.com` | **812K** | ⭐ 4.2 | 2026-08-12 |
 | 250. | [**JSON Crack**](vscode:extension/AykutSarac.jsoncrack-vscode) | [AykutSarac](#aykutsarac) | `jsoncrack.com` | **803K** | ⭐ 4.4 | 2026-04-10 |
-| 251. | [**Runtime Server Protocol UI**](vscode:extension/redhat.vscode-rsp-ui) | [redhat](#redhat) | `redhat.com` | **801K** | ⭐ 2 | 2026-09-17 |
-| 252. | [**Dependi**](vscode:extension/fill-labs.dependi) | [fill-labs](#fill-labs) | `dependi.io` | **801K** | ⭐ 4.4 | 2026-09-15 |
+| 251. | [**Dependi**](vscode:extension/fill-labs.dependi) | [fill-labs](#fill-labs) | `dependi.io` | **801K** | ⭐ 4.4 | 2026-09-15 |
+| 252. | [**Runtime Server Protocol UI**](vscode:extension/redhat.vscode-rsp-ui) | [redhat](#redhat) | `redhat.com` | **801K** | ⭐ 2 | 2026-09-17 |
 | 253. | [**reStructuredText**](vscode:extension/lextudio.restructuredtext) | [lextudio](#lextudio) | `lextudio.com` | **796K** | ⭐ 2.9 | 2026-12-01 |
 | 254. | [**Augment: Coding Agent Built for Large, Complex Codebases**](vscode:extension/augment.vscode-augment) | [augment](#augment) | `augmentcode.com` | **788K** | ⭐ 3.6 | 2026-11-10 |
 | 255. | [**Salesforce Extension Pack (Expanded)**](vscode:extension/salesforce.salesforcedx-vscode-expanded) | [salesforce](#salesforce) | `salesforce.com` | **777K** | ⭐ 3 | 2026-12-09 |
@@ -416,19 +416,19 @@ rating_coverage: 90.3%
 | 259. | [**Apollo GraphQL**](vscode:extension/apollographql.vscode-apollo) | [apollographql](#apollographql) | `apollographql.com` | **734K** | ⭐ 2.5 | 2026-06-09 |
 | 260. | [**Ruby**](vscode:extension/Shopify.ruby-extensions-pack) | [Shopify](#shopify) | `shopify.com` | **727K** | ⭐ 3.8 | 2026-03-18 |
 | 261. | [**Visual Studio Keymap**](vscode:extension/ms-vscode.vs-keybindings) | [ms-vscode](#ms-vscode) | `microsoft.com` | **725K** | ⭐ 4.3 | 2021-04-06 |
-| 262. | [**Competitive Programming Helper (cph)**](vscode:extension/DivyanshuAgrawal.competitive-programming-helper) | [DivyanshuAgrawal](#divyanshuagrawal) | `agrawal-d.com` | **697K** | ⭐ 4.8 | 2026-11-19 |
-| 263. | [**Pyright**](vscode:extension/ms-pyright.pyright) | [ms-pyright](#ms-pyright) | `microsoft.com` | **696K** | ⭐ 4.6 | 2026-09-09 |
+| 262. | [**Pyright**](vscode:extension/ms-pyright.pyright) | [ms-pyright](#ms-pyright) | `microsoft.com` | **697K** | ⭐ 4.6 | 2026-09-09 |
+| 263. | [**Competitive Programming Helper (cph)**](vscode:extension/DivyanshuAgrawal.competitive-programming-helper) | [DivyanshuAgrawal](#divyanshuagrawal) | `agrawal-d.com` | **697K** | ⭐ 4.8 | 2026-11-19 |
 | 264. | [**Catppuccin Icons for VSCode**](vscode:extension/Catppuccin.catppuccin-vsc-icons) | [Catppuccin](#catppuccin) | `catppuccin.com` | **692K** | ⭐ 4.9 | 2025-10-12 |
-| 265. | [**HashiCorp HCL**](vscode:extension/HashiCorp.HCL) | [HashiCorp](#hashicorp) | `hashicorp.com` | **684K** | ⭐ 3.5 | 2024-10-23 |
+| 265. | [**HashiCorp HCL**](vscode:extension/HashiCorp.HCL) | [HashiCorp](#hashicorp) | `hashicorp.com` | **685K** | ⭐ 3.5 | 2024-10-23 |
 | 266. | [**Laravel**](vscode:extension/laravel.vscode-laravel) | [laravel](#laravel) | `laravel.com` | **671K** | ⭐ 4.6 | 2026-09-14 |
 | 267. | [**SARIF Viewer**](vscode:extension/MS-SarifVSCode.sarif-viewer) | [MS-SarifVSCode](#ms-sarifvscode) | `microsoft.com` | **653K** | ⭐ 3.8 | 2025-05-06 |
-| 268. | [**Colab**](vscode:extension/Google.colab) | [Google](#google) | `google.com` | **650K** | ⭐ 4.8 | 2026-10-01 |
+| 268. | [**Colab**](vscode:extension/Google.colab) | [Google](#google) | `google.com` | **651K** | ⭐ 4.8 | 2026-10-01 |
 | 269. | [**Modern Fortran**](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | `fortran-lang.org` | **640K** | ⭐ 4.7 | 2026-01-22 |
 | 270. | [**Community Server Connectors**](vscode:extension/redhat.vscode-community-server-connector) | [redhat](#redhat) | `redhat.com` | **636K** | ⭐ 4.2 | 2026-08-12 |
 | 271. | [**Aura Theme**](vscode:extension/DaltonMenezes.aura-theme) | [DaltonMenezes](#daltonmenezes) | `daltonmenezes.com` | **633K** | ⭐ 5 | 2022-02-19 |
-| 272. | [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | `microsoft.com` | **624K** | ⭐ 5 | 2026-11-18 |
+| 272. | [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | `microsoft.com` | **625K** | ⭐ 5 | 2026-11-18 |
 | 273. | [**Tensorboard**](vscode:extension/ms-toolsai.tensorboard) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **621K** | ⭐ 5 | 2026-12-04 |
-| 274. | [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | `claudecodechat.com` | **612K** | ⭐ 4.2 | 2026-09-30 |
+| 274. | [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | `claudecodechat.com` | **613K** | ⭐ 4.2 | 2026-09-30 |
 | 275. | [**Ionic**](vscode:extension/ionic.ionic) | [ionic](#ionic) | `ionic.io` | **605K** | ⭐ 4.2 | 2025-06-16 |
 | 276. | [**Salesforce Apex Language Server (Typescript)**](vscode:extension/salesforce.apex-language-server-extension) | [salesforce](#salesforce) | `salesforce.com` | **601K** | — | 2026-12-01 |
 | 277. | [**Markdown Theme Kit**](vscode:extension/ms-vscode.Theme-MarkdownKit) | [ms-vscode](#ms-vscode) | `microsoft.com` | **600K** | ⭐ 4.2 | 2017-04-04 |
@@ -437,7 +437,7 @@ rating_coverage: 90.3%
 | 280. | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | `altimate.ai` | **564K** | ⭐ 4.9 | 2026-12-09 |
 | 281. | [**AL Language extension for Microsoft Dynamics 365 Business Central**](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | `microsoft.com` | **555K** | ⭐ 4.3 | 2026-11-26 |
 | 282. | [**Quarto**](vscode:extension/quarto.quarto) | [quarto](#quarto) | `quarto.org` | **554K** | ⭐ 4.9 | 2026-12-10 |
-| 283. | [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | `trysixth.com` | **540K** | ⭐ 3.2 | 2026-12-11 |
+| 283. | [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | `trysixth.com` | **540K** | ⭐ 3.2 | 2026-12-13 |
 | 284. | [**exe Runner**](vscode:extension/brandonfowler.exe-runner) | [brandonfowler](#brandonfowler) | `brandonfowler.me` | **536K** | ⭐ 4.3 | 2026-10-04 |
 | 285. | [**Microsoft 365 Agents Toolkit**](vscode:extension/TeamsDevApp.ms-teams-vscode-extension) | [TeamsDevApp](#teamsdevapp) | `microsoft.com` | **533K** | ⭐ 3.5 | 2026-12-11 |
 | 286. | [**Vira Theme**](vscode:extension/vira.vsc-vira-theme) | [vira](#vira) | `vira.build` | **531K** | ⭐ 3.7 | 2026-11-24 |
@@ -450,17 +450,17 @@ rating_coverage: 90.3%
 | 293. | [**Brazilian Portuguese - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-portuguese-brazilian) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **501K** | ⭐ 4.6 | 2026-11-08 |
 | 294. | [**Bridge to Kubernetes**](vscode:extension/mindaro.mindaro) | [mindaro](#mindaro) | `microsoft.com` | **499K** | ⭐ 4.8 | 2025-01-15 |
 | 295. | [**Apex OpenAPI Specification**](vscode:extension/salesforce.salesforcedx-vscode-apex-oas) | [salesforce](#salesforce) | `salesforce.com` | **499K** | — | 2026-12-09 |
-| 296. | [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | `salesforce.com` | **487K** | — | 2026-12-09 |
+| 296. | [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | `salesforce.com` | **488K** | — | 2026-12-09 |
 | 297. | [**Snyk Security**](vscode:extension/snyk-security.snyk-vulnerability-scanner) | [snyk-security](#snyk-security) | `snyk.io` | **487K** | ⭐ 2.9 | 2026-10-20 |
 | 298. | [**Keil Assistant**](vscode:extension/CL.keil-assistant) | [CL](#cl) | `em-ide.com` | **483K** | ⭐ 4.7 | 2021-01-01 |
-| 299. | [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | `salesforce.com` | **480K** | — | 2026-12-09 |
-| 300. | [**Tools for MicroProfile**](vscode:extension/redhat.vscode-microprofile) | [redhat](#redhat) | `redhat.com` | **480K** | — | 2026-11-27 |
-| 301. | [**Cucumber**](vscode:extension/CucumberOpen.cucumber-official) | [CucumberOpen](#cucumberopen) | `cucumber.io` | **480K** | ⭐ 3.6 | 2026-11-07 |
+| 299. | [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | `salesforce.com` | **481K** | — | 2026-12-09 |
+| 300. | [**Cucumber**](vscode:extension/CucumberOpen.cucumber-official) | [CucumberOpen](#cucumberopen) | `cucumber.io` | **480K** | ⭐ 3.6 | 2026-11-07 |
+| 301. | [**Tools for MicroProfile**](vscode:extension/redhat.vscode-microprofile) | [redhat](#redhat) | `redhat.com` | **480K** | — | 2026-11-27 |
 | 302. | [**MySQL Shell for VS Code**](vscode:extension/Oracle.mysql-shell-for-vs-code) | [Oracle](#oracle) | `oracle.com` | **474K** | ⭐ 3.8 | 2026-06-01 |
 | 303. | [**Databricks**](vscode:extension/databricks.databricks) | [databricks](#databricks) | `databricks.com` | **473K** | ⭐ 3.6 | 2026-12-10 |
 | 304. | [**Material Theme Kit**](vscode:extension/ms-vscode.Theme-MaterialKit) | [ms-vscode](#ms-vscode) | `microsoft.com` | **466K** | ⭐ 3.9 | 2017-04-04 |
-| 305. | [**Inkling**](vscode:extension/ms-inkling.ms-inkling) | [ms-inkling](#ms-inkling) | `microsoft.com` | **464K** | ⭐ 5 | 2022-06-21 |
-| 306. | [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | `oxc.rs` | **464K** | ⭐ 4.6 | 2026-12-09 |
+| 305. | [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | `oxc.rs` | **465K** | ⭐ 4.6 | 2026-12-09 |
+| 306. | [**Inkling**](vscode:extension/ms-inkling.ms-inkling) | [ms-inkling](#ms-inkling) | `microsoft.com` | **464K** | ⭐ 5 | 2022-06-21 |
 | 307. | [**Snowflake**](vscode:extension/snowflake.snowflake-vsc) | [snowflake](#snowflake) | `snowflake.com` | **463K** | ⭐ 4 | 2026-12-08 |
 | 308. | [**.NET MAUI**](vscode:extension/ms-dotnettools.dotnet-maui) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **460K** | ⭐ 3.6 | 2026-12-03 |
 | 309. | [**Spanish - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-spanish) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **457K** | ⭐ 5 | 2026-11-08 |
@@ -471,8 +471,8 @@ rating_coverage: 90.3%
 | 314. | [**Apex Testing**](vscode:extension/salesforce.salesforcedx-vscode-apex-testing) | [salesforce](#salesforce) | `salesforce.com` | **441K** | — | 2026-12-09 |
 | 315. | [**Russian - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-russian) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **435K** | ⭐ 4.5 | 2026-11-08 |
 | 316. | [**STM32CubeIDE for Visual Studio Code**](vscode:extension/stmicroelectronics.stm32-vscode-extension) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **429K** | ⭐ 3.5 | 2026-11-23 |
-| 317. | [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | `robotcode.io` | **423K** | ⭐ 4.8 | 2026-12-11 |
-| 318. | [**Ollama**](vscode:extension/Ollama.ollama) | [Ollama](#ollama) | `ollama.com` | **422K** | ⭐ 3.4 | 2026-10-22 |
+| 317. | [**Ollama**](vscode:extension/Ollama.ollama) | [Ollama](#ollama) | `ollama.com` | **423K** | ⭐ 3.4 | 2026-10-22 |
+| 318. | [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | `robotcode.io` | **423K** | ⭐ 4.8 | 2026-12-13 |
 | 319. | [**GitHub Copilot modernization for .NET**](vscode:extension/ms-dotnettools.vscode-dotnet-modernize) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **410K** | ⭐ 5 | 2026-07-15 |
 | 320. | [**[Deprecated] Node Debug**](vscode:extension/ms-vscode.node-debug2) | [ms-vscode](#ms-vscode) | `microsoft.com` | **405K** | ⭐ 4.7 | 2021-08-03 |
 | 321. | [**Redis**](vscode:extension/cweijan.vscode-redis-client) | [cweijan](#cweijan) | `database-client.com` | **391K** | ⭐ 3.7 | 2026-11-23 |
@@ -497,19 +497,19 @@ rating_coverage: 90.3%
 | 340. | [**anycode**](vscode:extension/ms-vscode.anycode) | [ms-vscode](#ms-vscode) | `microsoft.com` | **323K** | ⭐ 5 | 2025-08-18 |
 | 341. | [**STM32Cube CMake Support**](vscode:extension/stmicroelectronics.stm32cube-ide-build-cmake) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **321K** | — | 2026-11-23 |
 | 342. | [**STM32Cube Core**](vscode:extension/stmicroelectronics.stm32cube-ide-core) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **321K** | — | 2026-11-23 |
-| 343. | [**CodeQL**](vscode:extension/GitHub.vscode-codeql) | [GitHub](#github) | `github.com` | **318K** | ⭐ 3.7 | 2026-07-17 |
+| 343. | [**CodeQL**](vscode:extension/GitHub.vscode-codeql) | [GitHub](#github) | `github.com` | **319K** | ⭐ 3.7 | 2026-07-17 |
 | 344. | [**stylelint-plus**](vscode:extension/hex-ci.stylelint-plus) | [hex-ci](#hex-ci) | `codeigniter.org.cn` | **316K** | ⭐ 4.4 | 2026-03-15 |
 | 345. | [**City Lights theme**](vscode:extension/Yummygum.city-lights-theme) | [Yummygum](#yummygum) | `yummygum.com` | **316K** | ⭐ 4.9 | 2024-02-22 |
-| 346. | [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | [Redis](#redis) | `redis.io` | **315K** | ⭐ 3.6 | 2025-06-05 |
-| 347. | [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **313K** | ⭐ 5 | 2026-11-25 |
-| 348. | [**Azure Data Lake Tools**](vscode:extension/usqlextpublisher.usql-vscode-ext) | [usqlextpublisher](#usqlextpublisher) | `microsoft.com` | **312K** | ⭐ 2.3 | 2023-10-12 |
-| 349. | [**Raspberry Pi Pico**](vscode:extension/raspberry-pi.raspberry-pi-pico) | [raspberry-pi](#raspberry-pi) | `raspberrypi.com` | **312K** | ⭐ 3.7 | 2026-10-06 |
+| 346. | [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | [Redis](#redis) | `redis.io` | **316K** | ⭐ 3.6 | 2025-06-05 |
+| 347. | [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **314K** | ⭐ 5 | 2026-11-25 |
+| 348. | [**Raspberry Pi Pico**](vscode:extension/raspberry-pi.raspberry-pi-pico) | [raspberry-pi](#raspberry-pi) | `raspberrypi.com` | **313K** | ⭐ 3.7 | 2026-10-06 |
+| 349. | [**Azure Data Lake Tools**](vscode:extension/usqlextpublisher.usql-vscode-ext) | [usqlextpublisher](#usqlextpublisher) | `microsoft.com` | **312K** | ⭐ 2.3 | 2023-10-12 |
 | 350. | [**learn-images**](vscode:extension/docsmsft.docs-images) | [docsmsft](#docsmsft) | `microsoft.com` | **310K** | ⭐ 5 | 2025-12-19 |
 | 351. | [**GitHub Classroom**](vscode:extension/GitHub.classroom) | [GitHub](#github) | `github.com` | **310K** | ⭐ 3.4 | 2023-11-02 |
 | 352. | [**Salesforce Apex Log**](vscode:extension/salesforce.salesforcedx-vscode-apex-log) | [salesforce](#salesforce) | `salesforce.com` | **310K** | — | 2026-12-09 |
-| 353. | [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **309K** | — | 2026-11-23 |
+| 353. | [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **310K** | — | 2026-11-23 |
 | 354. | [**STM32Cube Debug Core**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-core) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **309K** | ⭐ 1 | 2026-11-23 |
-| 355. | [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | [TheQtCompany](#theqtcompany) | `qt.io` | **306K** | — | 2026-11-25 |
+| 355. | [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | [TheQtCompany](#theqtcompany) | `qt.io` | **307K** | — | 2026-11-25 |
 | 356. | [**Language Server for Java by Apache NetBeans**](vscode:extension/ASF.apache-netbeans-java) | [ASF](#asf) | `apache.org` | **306K** | ⭐ 4.7 | 2026-11-30 |
 | 357. | [**STM32Cube Debug STLink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-stlink-gdbserver) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **306K** | — | 2026-11-23 |
 | 358. | [**German - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-german) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **306K** | ⭐ 4.8 | 2026-11-08 |
@@ -517,10 +517,10 @@ rating_coverage: 90.3%
 | 360. | [**STM32Cube Debug Jlink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **302K** | — | 2026-11-23 |
 | 361. | [**STM32Cube Registers View**](vscode:extension/stmicroelectronics.stm32cube-ide-registers) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **302K** | — | 2026-11-27 |
 | 362. | [**STM32Cube Build Analyzer**](vscode:extension/stmicroelectronics.stm32cube-ide-build-analyzer) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **301K** | — | 2026-11-23 |
-| 363. | [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **300K** | — | 2026-11-23 |
+| 363. | [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **301K** | — | 2026-11-23 |
 | 364. | [**STM32Cube Bundles Manager**](vscode:extension/stmicroelectronics.stm32cube-ide-bundles-manager) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **300K** | — | 2026-11-23 |
 | 365. | [**STM32Cube Debug Generic GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-generic-gdbserver) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **300K** | — | 2026-11-23 |
-| 366. | [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | [ms-vscode](#ms-vscode) | `microsoft.com` | **299K** | ⭐ 5 | 2025-12-16 |
+| 366. | [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | [ms-vscode](#ms-vscode) | `microsoft.com` | **300K** | ⭐ 5 | 2025-12-16 |
 | 367. | [**Azure Devops Codespaces Authentication**](vscode:extension/ms-codespaces-tools.ado-codespaces-auth) | [ms-codespaces-tools](#ms-codespaces-tools) | `microsoft.com` | **299K** | — | 2024-02-13 |
 | 368. | [**STM32Cube Project Manager**](vscode:extension/stmicroelectronics.stm32cube-ide-project-manager) | [stmicroelectronics](#stmicroelectronics) | `st.com` | **298K** | — | 2026-11-23 |
 | 369. | [**.NET Core Extension Pack**](vscode:extension/doggy8088.netcore-extension-pack) | [doggy8088](#doggy8088) | `duotify.com` | **292K** | ⭐ 5 | 2023-11-23 |
@@ -551,7 +551,7 @@ rating_coverage: 90.3%
 | 394. | [**Application Wizard**](vscode:extension/SAPOS.yeoman-ui) | [SAPOS](#sapos) | `sap.com` | **247K** | ⭐ 5 | 2026-10-11 |
 | 395. | [**Altimate Workspaces**](vscode:extension/altimateai.vscode-altimate-mcp-server) | [altimateai](#altimateai) | `altimate.ai` | **245K** | ⭐ 5 | 2026-12-01 |
 | 396. | [**DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more**](vscode:extension/DBCode.dbcode) | [DBCode](#dbcode) | `dbcode.io` | **244K** | ⭐ 4.8 | 2026-12-10 |
-| 397. | [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | `qt.io` | **243K** | ⭐ 2 | 2026-11-25 |
+| 397. | [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | `qt.io` | **244K** | ⭐ 2 | 2026-11-25 |
 | 398. | [**TypeScript Extension Pack**](vscode:extension/loiane.ts-extension-pack) | [loiane](#loiane) | `loiane.com` | **242K** | ⭐ 5 | 2021-08-18 |
 | 399. | [**Relay GraphQL**](vscode:extension/meta.relay) | [meta](#meta) | `meta.com` | **239K** | ⭐ 5 | 2025-04-23 |
 | 400. | [**MIDL Language Support**](vscode:extension/AlexanderSklarMSFT.midl3-language-server) | [AlexanderSklarMSFT](#alexandersklarmsft) | `asklar.dev` | **236K** | ⭐ 4.8 | 2026-11-14 |
@@ -562,7 +562,7 @@ rating_coverage: 90.3%
 | 405. | [**NativeScript**](vscode:extension/NativeScript.nativescript) | [NativeScript](#nativescript) | `nativescript.org` | **227K** | ⭐ 4 | 2026-11-09 |
 | 406. | [**SAP Fiori Tools - XML Annotation Language Server**](vscode:extension/SAPSE.sap-ux-annotation-modeler-extension) | [SAPSE](#sapse) | `sap.com` | **225K** | — | 2026-10-27 |
 | 407. | [**SAP Business Application Studio toolkit**](vscode:extension/SAPOSS.app-studio-toolkit) | [SAPOSS](#saposs) | `sap.com` | **224K** | ⭐ 5 | 2026-07-27 |
-| 408. | [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | `coder.com` | **222K** | ⭐ 5 | 2026-12-11 |
+| 408. | [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | `coder.com` | **223K** | ⭐ 5 | 2026-12-11 |
 | 409. | [**Qt C++**](vscode:extension/TheQtCompany.qt-cpp) | [TheQtCompany](#theqtcompany) | `qt.io` | **222K** | — | 2026-11-25 |
 | 410. | [**SAP Fiori Tools - Guided Development**](vscode:extension/SAPSE.sap-ux-help-extension) | [SAPSE](#sapse) | `sap.com` | **221K** | — | 2026-10-27 |
 | 411. | [**Tomorrow and Tomorrow Night Theme Kit**](vscode:extension/ms-vscode.Theme-TomorrowKit) | [ms-vscode](#ms-vscode) | `microsoft.com` | **219K** | ⭐ 4.2 | 2017-04-04 |
@@ -571,7 +571,7 @@ rating_coverage: 90.3%
 | 414. | [**Brackets Keymap**](vscode:extension/ms-vscode.brackets-keybindings) | [ms-vscode](#ms-vscode) | `microsoft.com` | **217K** | ⭐ 5 | 2021-02-26 |
 | 415. | [**IBM Z Open Editor**](vscode:extension/IBM.zopeneditor) | [IBM](#ibm) | `ibm.com` | **215K** | ⭐ 4.9 | 2026-12-10 |
 | 416. | [**vscode-smoketest-check**](vscode:extension/ms-vscode.vscode-smoketest-check) | [ms-vscode](#ms-vscode) | `microsoft.com` | **213K** | — | 2021-07-02 |
-| 417. | [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | `qt.io` | **212K** | ⭐ 1 | 2026-11-25 |
+| 417. | [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | `qt.io` | **213K** | ⭐ 1 | 2026-11-25 |
 | 418. | [**SAP Fiori Tools - Extension Pack**](vscode:extension/SAPSE.sap-ux-fiori-tools-extension-pack) | [SAPSE](#sapse) | `sap.com` | **212K** | ⭐ 5 | 2026-10-27 |
 | 419. | [**Remote Access for SAP Business Application Studio**](vscode:extension/SAPOSS.app-studio-remote-access) | [SAPOSS](#saposs) | `sap.com` | **211K** | ⭐ 5 | 2026-07-27 |
 | 420. | [**CodeSandbox (Deprecated)**](vscode:extension/CodeSandbox-io.codesandbox-projects) | [CodeSandbox-io](#codesandbox-io) | `codesandbox.io` | **208K** | ⭐ 3.4 | 2026-06-18 |
@@ -602,10 +602,10 @@ rating_coverage: 90.3%
 | 445. | [**Arm CMSIS Solution**](vscode:extension/Arm.cmsis-csolution) | [Arm](#arm) | `arm.com` | **176K** | — | 2026-11-23 |
 | 446. | [**Stripe**](vscode:extension/Stripe.vscode-stripe) | [Stripe](#stripe) | `stripe.com` | **175K** | ⭐ 2.8 | 2026-11-25 |
 | 447. | [**Shell launcher**](vscode:extension/Tyriar.shell-launcher) | [Tyriar](#tyriar) | `growingwiththeweb.com` | **175K** | ⭐ 4.9 | 2020-01-17 |
-| 448. | [**MPEG-4 Preview**](vscode:extension/analytic-signal.preview-mp4) | [analytic-signal](#analytic-signal) | `analyticsignal.com` | **174K** | ⭐ 4.6 | 2021-08-17 |
-| 449. | [**Endsmart**](vscode:extension/Stripe.endsmart) | [Stripe](#stripe) | `stripe.com` | **174K** | — | 2024-05-20 |
+| 448. | [**Endsmart**](vscode:extension/Stripe.endsmart) | [Stripe](#stripe) | `stripe.com` | **174K** | — | 2024-05-20 |
+| 449. | [**MPEG-4 Preview**](vscode:extension/analytic-signal.preview-mp4) | [analytic-signal](#analytic-signal) | `analyticsignal.com` | **174K** | ⭐ 4.6 | 2021-08-17 |
 | 450. | [**Excel**](vscode:extension/cweijan.vscode-excel) | [cweijan](#cweijan) | `database-client.com` | **174K** | ⭐ 5 | 2025-04-28 |
-| 451. | [**Metadata Visualizer**](vscode:extension/salesforce.salesforcedx-metadata-visualizer-vscode) | [salesforce](#salesforce) | `salesforce.com` | **173K** | ⭐ 5 | 2026-10-29 |
+| 451. | [**Metadata Visualizer**](vscode:extension/salesforce.salesforcedx-metadata-visualizer-vscode) | [salesforce](#salesforce) | `salesforce.com` | **174K** | ⭐ 5 | 2026-10-29 |
 | 452. | [**Supabase**](vscode:extension/Supabase.vscode-supabase-extension) | [Supabase](#supabase) | `supabase.com` | **170K** | ⭐ 4.9 | 2026-01-28 |
 | 453. | [**Arm Keil Studio Pack (MDK v6)**](vscode:extension/Arm.keil-studio-pack) | [Arm](#arm) | `arm.com` | **164K** | ⭐ 3.7 | 2026-11-26 |
 | 454. | [**Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more**](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | `zencoder.ai` | **162K** | ⭐ 4.5 | 2026-12-12 |
@@ -620,7 +620,7 @@ rating_coverage: 90.3%
 | 463. | [**HTML Preview**](vscode:extension/analytic-signal.preview-html) | [analytic-signal](#analytic-signal) | `analyticsignal.com` | **153K** | ⭐ 3.4 | 2021-06-17 |
 | 464. | [**SandDance for VSCode**](vscode:extension/msrvida.vscode-sanddance) | [msrvida](#msrvida) | `microsoft.com` | **153K** | ⭐ 4.7 | 2025-06-28 |
 | 465. | [**Azure PowerShell Tools**](vscode:extension/azps-tools.azps-tools) | [azps-tools](#azps-tools) | `microsoft.com` | **153K** | ⭐ 2 | 2023-09-28 |
-| 466. | [**WebNative**](vscode:extension/WebNative.webnative) | [WebNative](#webnative) | `webnative.dev` | **150K** | ⭐ 4.4 | 2026-10-31 |
+| 466. | [**WebNative**](vscode:extension/WebNative.webnative) | [WebNative](#webnative) | `webnative.dev` | **151K** | ⭐ 4.4 | 2026-10-31 |
 | 467. | [**Portuguese - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-portuguese) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **150K** | ⭐ 5 | 2026-11-08 |
 | 468. | [**Typora**](vscode:extension/cweijan.vscode-typora) | [cweijan](#cweijan) | `database-client.com` | **149K** | ⭐ 4.9 | 2025-04-28 |
 | 469. | [**Salesforce Live Preview**](vscode:extension/salesforce.salesforcedx-vscode-ui-preview) | [salesforce](#salesforce) | `salesforce.com` | **149K** | — | 2026-10-01 |
@@ -628,8 +628,8 @@ rating_coverage: 90.3%
 | 471. | [**JBoss Toolkit**](vscode:extension/redhat.vscode-server-connector) | [redhat](#redhat) | `redhat.com` | **148K** | ⭐ 4 | 2026-09-18 |
 | 472. | [**SAP CDS Language Support**](vscode:extension/SAPSE.vscode-cds) | [SAPSE](#sapse) | `sap.com` | **146K** | ⭐ 5 | 2026-10-22 |
 | 473. | [**Copilot Studio**](vscode:extension/ms-CopilotStudio.vscode-copilotstudio) | [ms-CopilotStudio](#ms-copilotstudio) | `microsoft.com` | **143K** | ⭐ 3.6 | 2026-12-11 |
-| 474. | [**Search by Sourcegraph**](vscode:extension/sourcegraph.sourcegraph) | [sourcegraph](#sourcegraph) | `sourcegraph.com` | **143K** | ⭐ 5 | 2026-09-21 |
-| 475. | [**Qt Extension Pack**](vscode:extension/TheQtCompany.qt) | [TheQtCompany](#theqtcompany) | `qt.io` | **143K** | ⭐ 3.6 | 2026-05-20 |
+| 474. | [**Qt Extension Pack**](vscode:extension/TheQtCompany.qt) | [TheQtCompany](#theqtcompany) | `qt.io` | **143K** | ⭐ 3.6 | 2026-05-20 |
+| 475. | [**Search by Sourcegraph**](vscode:extension/sourcegraph.sourcegraph) | [sourcegraph](#sourcegraph) | `sourcegraph.com` | **143K** | ⭐ 5 | 2026-09-21 |
 | 476. | [**SSH Client**](vscode:extension/cweijan.vscode-ssh) | [cweijan](#cweijan) | `database-client.com` | **141K** | ⭐ 4.5 | 2026-11-23 |
 | 477. | [**Azure Logic Apps (Standard)**](vscode:extension/ms-azuretools.vscode-azurelogicapps) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **140K** | ⭐ 3.8 | 2026-12-04 |
 | 478. | [**Context7 MCP Server**](vscode:extension/Upstash.context7-mcp) | [Upstash](#upstash) | `upstash.com` | **140K** | ⭐ 5 | 2026-06-12 |
@@ -638,7 +638,7 @@ rating_coverage: 90.3%
 | 481. | [**Workbench Themes**](vscode:extension/particle.particle-vscode-theme) | [particle](#particle) | `particle.io` | **135K** | ⭐ 3 | 2026-10-16 |
 | 482. | [**learn-article-templates**](vscode:extension/docsmsft.docs-article-templates) | [docsmsft](#docsmsft) | `microsoft.com` | **134K** | ⭐ 4 | 2025-02-12 |
 | 483. | [**MJML Official**](vscode:extension/mjmlio.vscode-mjml) | [mjmlio](#mjmlio) | `mjml.io` | **133K** | ⭐ 4.7 | 2026-09-21 |
-| 484. | [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | `buf.build` | **132K** | ⭐ 4.6 | 2026-05-26 |
+| 484. | [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | `buf.build` | **133K** | ⭐ 4.6 | 2026-05-26 |
 | 485. | [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | `zoocode.dev` | **132K** | ⭐ 4.9 | 2026-12-12 |
 | 486. | [**JS Debug Value Editor (Experimental)**](vscode:extension/ms-vscode.debug-value-editor) | [ms-vscode](#ms-vscode) | `microsoft.com` | **131K** | — | 2026-12-04 |
 | 487. | [**Jsonnet Language Server**](vscode:extension/Grafana.vscode-jsonnet) | [Grafana](#grafana) | `grafana.com` | **131K** | ⭐ 5 | 2026-02-11 |
@@ -661,8 +661,8 @@ rating_coverage: 90.3%
 | 504. | [**Mojo 🔥**](vscode:extension/modular-mojotools.vscode-mojo) | [modular-mojotools](#modular-mojotools) | `modular.com` | **122K** | ⭐ 5 | 2026-08-03 |
 | 505. | [**Datadog**](vscode:extension/Datadog.datadog-vscode) | [Datadog](#datadog) | `datadoghq.com` | **121K** | ⭐ 5 | 2026-11-06 |
 | 506. | [**Inline Values support for PowerShell**](vscode:extension/TylerLeonhardt.vscode-inline-values-powershell) | [TylerLeonhardt](#tylerleonhardt) | `tylerleonhardt.com` | **119K** | ⭐ 5 | 2022-11-03 |
-| 507. | [**Kubernetes Kind**](vscode:extension/ms-kubernetes-tools.kind-vscode) | [ms-kubernetes-tools](#ms-kubernetes-tools) | `microsoft.com` | **117K** | ⭐ 4 | 2020-03-26 |
-| 508. | [**Pyrefly - Python Language Tooling**](vscode:extension/meta.pyrefly) | [meta](#meta) | `meta.com` | **117K** | ⭐ 5 | 2026-12-09 |
+| 507. | [**Pyrefly - Python Language Tooling**](vscode:extension/meta.pyrefly) | [meta](#meta) | `meta.com` | **117K** | ⭐ 5 | 2026-12-09 |
+| 508. | [**Kubernetes Kind**](vscode:extension/ms-kubernetes-tools.kind-vscode) | [ms-kubernetes-tools](#ms-kubernetes-tools) | `microsoft.com` | **117K** | ⭐ 4 | 2020-03-26 |
 | 509. | [**AWS CloudFormation Snippets**](vscode:extension/dannysteenman.cloudformation-yaml-snippets) | [dannysteenman](#dannysteenman) | `towardsthecloud.com` | **117K** | ⭐ 5 | 2026-12-04 |
 | 510. | [**EchoAPI for VS Code**](vscode:extension/EchoAPI.echoapi-for-vscode) | [EchoAPI](#echoapi) | `echoapi.com` | **116K** | ⭐ 4.5 | 2025-09-17 |
 | 511. | [**ARB Editor**](vscode:extension/Google.arb-editor) | [Google](#google) | `google.com` | **116K** | ⭐ 5 | 2026-09-08 |
@@ -731,16 +731,16 @@ rating_coverage: 90.3%
 | 574. | [**Spark & Hive Tools**](vscode:extension/mshdinsight.azure-hdinsight) | [mshdinsight](#mshdinsight) | `microsoft.com` | **80K** | ⭐ 3 | 2023-01-19 |
 | 575. | [**InterSystems Language Server**](vscode:extension/intersystems.language-server) | [intersystems](#intersystems) | `intersystems.com` | **80K** | ⭐ 5 | 2026-11-06 |
 | 576. | [**Italian - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-italian) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **80K** | ⭐ 3.7 | 2026-11-08 |
-| 577. | [**Epub Reader**](vscode:extension/cweijan.epub-reader) | [cweijan](#cweijan) | `database-client.com` | **80K** | ⭐ 5 | 2021-05-29 |
-| 578. | [**Arm CMSIS Debugger**](vscode:extension/Arm.vscode-cmsis-debugger) | [Arm](#arm) | `arm.com` | **80K** | — | 2026-12-10 |
+| 577. | [**Arm CMSIS Debugger**](vscode:extension/Arm.vscode-cmsis-debugger) | [Arm](#arm) | `arm.com` | **80K** | — | 2026-12-10 |
+| 578. | [**Epub Reader**](vscode:extension/cweijan.epub-reader) | [cweijan](#cweijan) | `database-client.com` | **80K** | ⭐ 5 | 2021-05-29 |
 | 579. | [**ESP-IDF WEB**](vscode:extension/espressif.esp-idf-web) | [espressif](#espressif) | `espressif.com` | **79K** | — | 2026-09-23 |
 | 580. | [**marimo**](vscode:extension/marimo-team.vscode-marimo) | [marimo-team](#marimo-team) | `marimo.io` | **79K** | ⭐ 4.3 | 2026-11-24 |
 | 581. | [**JSON Flow - Graph Explorer**](vscode:extension/imgildev.vscode-json-flow) | [imgildev](#imgildev) | `imgil.dev` | **79K** | ⭐ 4 | 2026-05-24 |
 | 582. | [**Anypoint Code Builder - APIkit Extension**](vscode:extension/salesforce.mule-dx-apikit-component) | [salesforce](#salesforce) | `salesforce.com` | **78K** | ⭐ 5 | 2026-11-16 |
 | 583. | [**BPMN Editor**](vscode:extension/redhat.vscode-extension-bpmn-editor) | [redhat](#redhat) | `redhat.com` | **78K** | ⭐ 3.8 | 2023-04-11 |
-| 584. | [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | `html-validate.org` | **77K** | ⭐ 4 | 2026-12-10 |
-| 585. | [**Dutch - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-dutch) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **76K** | ⭐ 5 | 2026-11-08 |
-| 586. | [**Anypoint Extension Pack**](vscode:extension/salesforce.mule-dx-extension-pack) | [salesforce](#salesforce) | `salesforce.com` | **76K** | ⭐ 3 | 2026-12-04 |
+| 584. | [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | `html-validate.org` | **77K** | ⭐ 4 | 2026-12-13 |
+| 585. | [**Anypoint Extension Pack**](vscode:extension/salesforce.mule-dx-extension-pack) | [salesforce](#salesforce) | `salesforce.com` | **76K** | ⭐ 3 | 2026-12-04 |
+| 586. | [**Dutch - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-dutch) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **76K** | ⭐ 5 | 2026-11-08 |
 | 587. | [**llm-vscode**](vscode:extension/HuggingFace.huggingface-vscode) | [HuggingFace](#huggingface) | `huggingface.co` | **76K** | ⭐ 4.8 | 2024-05-24 |
 | 588. | [**GitLive**](vscode:extension/TeamHub.teamhub) | [TeamHub](#teamhub) | `git.live` | **76K** | ⭐ 4.6 | 2026-05-26 |
 | 589. | [**JSDoc Generator**](vscode:extension/crystal-spider.jsdoc-generator) | [crystal-spider](#crystal-spider) | `crystalnest.it` | **76K** | ⭐ 5 | 2025-08-13 |
@@ -756,11 +756,11 @@ rating_coverage: 90.3%
 | 599. | [**SPFx Debug Configuration**](vscode:extension/eliostruyf.spfx-debug) | [eliostruyf](#eliostruyf) | `elio.codes` | **73K** | ⭐ 5 | 2017-11-07 |
 | 600. | [**Splunk Extension**](vscode:extension/Splunk.splunk) | [Splunk](#splunk) | `splunk.com` | **72K** | ⭐ 4.2 | 2026-09-11 |
 | 601. | [**SVN Blamer**](vscode:extension/beaugust.blamer-vs) | [beaugust](#beaugust) | `opista.com` | **71K** | ⭐ 4.5 | 2026-10-05 |
-| 602. | [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | `mistral.ai` | **71K** | ⭐ 4.5 | 2026-12-11 |
+| 602. | [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | `mistral.ai` | **71K** | ⭐ 4.5 | 2026-12-13 |
 | 603. | [**Chat Copilot**](vscode:extension/cweijan.chat-copilot) | [cweijan](#cweijan) | `database-client.com` | **70K** | ⭐ 3 | 2025-03-30 |
 | 604. | [**VEX Robotics**](vscode:extension/VEXRobotics.vexcode) | [VEXRobotics](#vexrobotics) | `vexrobotics.com` | **70K** | ⭐ 3.6 | 2026-02-05 |
-| 605. | [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | `amiq.com` | **70K** | ⭐ 5 | 2026-11-29 |
-| 606. | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | `jetbrains.com` | **70K** | ⭐ 3.8 | 2026-11-25 |
+| 605. | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | `jetbrains.com` | **70K** | ⭐ 3.8 | 2026-11-25 |
+| 606. | [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | `amiq.com` | **70K** | ⭐ 5 | 2026-11-29 |
 | 607. | [**WASI based WebAssembly Execution Engine**](vscode:extension/ms-vscode.wasm-wasi-core) | [ms-vscode](#ms-vscode) | `microsoft.com` | **70K** | — | 2026-10-19 |
 | 608. | [**Xmind Viewer**](vscode:extension/cweijan.xmind-viewer) | [cweijan](#cweijan) | `database-client.com` | **69K** | ⭐ 3.7 | 2021-05-29 |
 | 609. | [**OpenTofu (official)**](vscode:extension/OpenTofu.vscode-opentofu) | [OpenTofu](#opentofu) | `opentofu.org` | **69K** | ⭐ 4.2 | 2026-07-09 |
@@ -771,8 +771,8 @@ rating_coverage: 90.3%
 | 614. | [**shadowenv**](vscode:extension/Shopify.vscode-shadowenv) | [Shopify](#shopify) | `shopify.com` | **66K** | ⭐ 3 | 2020-06-11 |
 | 615. | [**1Password**](vscode:extension/1Password.op-vscode) | [1Password](#1password) | `1Password.com` | **66K** | ⭐ 3.9 | 2024-07-16 |
 | 616. | [**Toolchain Support for MPLAB**](vscode:extension/Microchip.toolchains) | [Microchip](#microchip) | `microchip.com` | **66K** | ⭐ 5 | 2026-11-12 |
-| 617. | [**IIS and IIS Express extension for Visual Studio Code**](vscode:extension/lextudio.iis) | [lextudio](#lextudio) | `lextudio.com` | **65K** | ⭐ 3 | 2026-05-09 |
-| 618. | [**VEX Robotics Feedback**](vscode:extension/VEXRobotics.vexfeedback) | [VEXRobotics](#vexrobotics) | `vexrobotics.com` | **65K** | — | 2026-07-13 |
+| 617. | [**VEX Robotics Feedback**](vscode:extension/VEXRobotics.vexfeedback) | [VEXRobotics](#vexrobotics) | `vexrobotics.com` | **65K** | — | 2026-07-13 |
+| 618. | [**IIS and IIS Express extension for Visual Studio Code**](vscode:extension/lextudio.iis) | [lextudio](#lextudio) | `lextudio.com` | **65K** | ⭐ 3 | 2026-05-09 |
 | 619. | [**Neon - Serverless Postgres**](vscode:extension/databricks.neon-local-connect) | [databricks](#databricks) | `databricks.com` | **65K** | ⭐ 5 | 2026-01-27 |
 | 620. | [**Rewrap Revived**](vscode:extension/dnut.rewrap-revived) | [dnut](#dnut) | `dnut.dev` | **65K** | ⭐ 4.9 | 2026-10-25 |
 | 621. | [**Debug Adapter for Apache Camel by Red Hat**](vscode:extension/redhat.vscode-debug-adapter-apache-camel) | [redhat](#redhat) | `redhat.com` | **65K** | — | 2025-09-22 |
@@ -804,7 +804,7 @@ rating_coverage: 90.3%
 | 647. | [**Multi (Nightly) – Frontier AI Coding Agent**](vscode:extension/Multi.multi-nightly) | [Multi](#multi) | `multi.dev` | **59K** | ⭐ 4.5 | 2026-12-01 |
 | 648. | [**Graphite: visual Git for stacked PRs**](vscode:extension/Graphite.gti-vscode) | [Graphite](#graphite) | `graphite.com` | **59K** | ⭐ 4.8 | 2026-04-24 |
 | 649. | [**MCUXpresso for VS Code**](vscode:extension/NXPSemiconductors.mcuxpresso) | [NXPSemiconductors](#nxpsemiconductors) | `nxp.com` | **59K** | ⭐ 3 | 2026-11-16 |
-| 650. | [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | `wiz.io` | **58K** | ⭐ 5 | 2026-12-01 |
+| 650. | [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | `wiz.io` | **58K** | ⭐ 5 | 2026-12-13 |
 | 651. | [**Ember Cli in Visual Studio Code**](vscode:extension/EmberTooling.vsc-ember-cli) | [EmberTooling](#embertooling) | `emberjs.com` | **58K** | ⭐ 5 | 2017-03-15 |
 | 652. | [**ABAP Development Tools for VS Code**](vscode:extension/SAPSE.adt-vscode) | [SAPSE](#sapse) | `sap.com` | **58K** | ⭐ 3.2 | 2026-11-12 |
 | 653. | [**Turkish - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-turkish) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **58K** | ⭐ 5 | 2026-11-08 |
@@ -828,8 +828,8 @@ rating_coverage: 90.3%
 | 671. | [**Aspire**](vscode:extension/microsoft-aspire.aspire-vscode) | [microsoft-aspire](#microsoft-aspire) | `microsoft.com` | **54K** | ⭐ 4.8 | 2026-11-17 |
 | 672. | [**SAP HANA Database Explorer**](vscode:extension/SAPSE.hana-database-explorer) | [SAPSE](#sapse) | `sap.com` | **54K** | ⭐ 3.8 | 2026-11-04 |
 | 673. | [**SAP HANA Driver for SQLTools**](vscode:extension/SAPOSS.sap-hana-driver-for-sqltools) | [SAPOSS](#saposs) | `sap.com` | **53K** | ⭐ 4.6 | 2020-08-04 |
-| 674. | [**SCOPE Studio for VS Code**](vscode:extension/ms-ssdevteam.scope-vscode-ext) | [ms-ssdevteam](#ms-ssdevteam) | `microsoft.com` | **53K** | ⭐ 5 | 2026-11-19 |
-| 675. | [**Catppuccin Pack**](vscode:extension/Catppuccin.catppuccin-vsc-pack) | [Catppuccin](#catppuccin) | `catppuccin.com` | **53K** | ⭐ 5 | 2024-03-10 |
+| 674. | [**Catppuccin Pack**](vscode:extension/Catppuccin.catppuccin-vsc-pack) | [Catppuccin](#catppuccin) | `catppuccin.com` | **53K** | ⭐ 5 | 2024-03-10 |
+| 675. | [**SCOPE Studio for VS Code**](vscode:extension/ms-ssdevteam.scope-vscode-ext) | [ms-ssdevteam](#ms-ssdevteam) | `microsoft.com` | **53K** | ⭐ 5 | 2026-11-19 |
 | 676. | [**FlutterFlow: Custom Code Editor**](vscode:extension/FlutterFlow.flutterflow-custom-code-editor) | [FlutterFlow](#flutterflow) | `flutterflow.io` | **53K** | ⭐ 3.8 | 2026-12-08 |
 | 677. | [**NestJS Snippets - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-snippets-extension) | [imgildev](#imgildev) | `imgil.dev` | **53K** | ⭐ 5 | 2025-08-13 |
 | 678. | [**anycode-go**](vscode:extension/ms-vscode.anycode-go) | [ms-vscode](#ms-vscode) | `microsoft.com` | **53K** | — | 2025-03-28 |
@@ -843,100 +843,99 @@ rating_coverage: 90.3%
 | 686. | [**Prompty**](vscode:extension/ms-toolsai.prompty) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **52K** | ⭐ 3.5 | 2025-07-14 |
 | 687. | [**Blue Bazel**](vscode:extension/NVIDIA.bluebazel) | [NVIDIA](#nvidia) | `nvidia.com` | **51K** | ⭐ 5 | 2025-09-26 |
 | 688. | [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | `microsoft.com` | **51K** | ⭐ 5 | 2026-11-30 |
-| 689. | [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | `microsoft.com` | **51K** | ⭐ 5 | 2026-11-30 |
-| 690. | [**Hide Comments**](vscode:extension/eliostruyf.vscode-hide-comments) | [eliostruyf](#eliostruyf) | `elio.codes` | **51K** | ⭐ 4.8 | 2024-09-25 |
-| 691. | [**MS SQL Manager**](vscode:extension/JakubKozera.ms-sql-manager) | [JakubKozera](#jakubkozera) | `jakubkozera.dev` | **51K** | ⭐ 5 | 2026-11-20 |
-| 692. | [**Standard Ruby**](vscode:extension/testdouble.vscode-standard-ruby) | [testdouble](#testdouble) | `testdouble.com` | **51K** | ⭐ 5 | 2026-09-24 |
-| 693. | [**Neo4j for VS Code**](vscode:extension/neo4j-extensions.neo4j-for-vscode) | [neo4j-extensions](#neo4j-extensions) | `neo4j.com` | **51K** | ⭐ 5 | 2026-12-11 |
-| 694. | [**Marquee**](vscode:extension/stateful.marquee) | [stateful](#stateful) | `runme.dev` | **50K** | ⭐ 4.6 | 2023-04-28 |
-| 695. | [**Code Configurator (MCC) for Microchip devices**](vscode:extension/Microchip.mplab-code-configurator) | [Microchip](#microchip) | `microchip.com` | **50K** | ⭐ 5 | 2026-11-11 |
-| 696. | [**MLIR**](vscode:extension/llvm-vs-code-extensions.vscode-mlir) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | **50K** | ⭐ 4 | 2026-04-17 |
-| 697. | [**CL**](vscode:extension/IBM.vscode-clle) | [IBM](#ibm) | `ibm.com` | **50K** | — | 2026-12-01 |
-| 698. | [**Greek - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-greek) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **50K** | ⭐ 5 | 2026-11-08 |
-| 699. | [**watsonx Code Assistant**](vscode:extension/IBM.wca-core) | [IBM](#ibm) | `ibm.com` | **50K** | ⭐ 5 | 2026-10-05 |
-| 700. | [**FastAPI Extension**](vscode:extension/FastAPILabs.fastapi-vscode) | [FastAPILabs](#fastapilabs) | `fastapilabs.com` | **49K** | ⭐ 4.3 | 2026-11-24 |
-| 701. | [**IBM i Debug**](vscode:extension/IBM.ibmidebug) | [IBM](#ibm) | `ibm.com` | **49K** | ⭐ 5 | 2026-10-27 |
-| 702. | [**anycode-typescript**](vscode:extension/ms-vscode.anycode-typescript) | [ms-vscode](#ms-vscode) | `microsoft.com` | **49K** | — | 2025-03-28 |
-| 703. | [**Danish - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-danish) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **49K** | — | 2026-11-08 |
-| 704. | [**Prettier for Handlebars**](vscode:extension/EmberTooling.prettier-for-handlebars-vscode) | [EmberTooling](#embertooling) | `emberjs.com` | **48K** | ⭐ 5 | 2020-10-21 |
-| 705. | [**Azure Stream Analytics Tools**](vscode:extension/ms-bigdatatools.vscode-asa) | [ms-bigdatatools](#ms-bigdatatools) | `microsoft.com` | **48K** | ⭐ 5 | 2026-07-13 |
-| 706. | [**Uno Platform**](vscode:extension/unoplatform.vscode) | [unoplatform](#unoplatform) | `platform.uno` | **48K** | ⭐ 4.5 | 2026-11-13 |
-| 707. | [**Hebrew - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-hebrew) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **47K** | ⭐ 5 | 2026-11-08 |
-| 708. | [**TypeScript Barrel Generator**](vscode:extension/eliostruyf.vscode-typescript-exportallmodules) | [eliostruyf](#eliostruyf) | `elio.codes` | **47K** | ⭐ 5 | 2025-07-06 |
+| 689. | [**Hide Comments**](vscode:extension/eliostruyf.vscode-hide-comments) | [eliostruyf](#eliostruyf) | `elio.codes` | **51K** | ⭐ 4.8 | 2024-09-25 |
+| 690. | [**MS SQL Manager**](vscode:extension/JakubKozera.ms-sql-manager) | [JakubKozera](#jakubkozera) | `jakubkozera.dev` | **51K** | ⭐ 5 | 2026-11-20 |
+| 691. | [**Standard Ruby**](vscode:extension/testdouble.vscode-standard-ruby) | [testdouble](#testdouble) | `testdouble.com` | **51K** | ⭐ 5 | 2026-09-24 |
+| 692. | [**Neo4j for VS Code**](vscode:extension/neo4j-extensions.neo4j-for-vscode) | [neo4j-extensions](#neo4j-extensions) | `neo4j.com` | **51K** | ⭐ 5 | 2026-12-11 |
+| 693. | [**Marquee**](vscode:extension/stateful.marquee) | [stateful](#stateful) | `runme.dev` | **50K** | ⭐ 4.6 | 2023-04-28 |
+| 694. | [**Code Configurator (MCC) for Microchip devices**](vscode:extension/Microchip.mplab-code-configurator) | [Microchip](#microchip) | `microchip.com` | **50K** | ⭐ 5 | 2026-11-11 |
+| 695. | [**MLIR**](vscode:extension/llvm-vs-code-extensions.vscode-mlir) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | **50K** | ⭐ 4 | 2026-04-17 |
+| 696. | [**CL**](vscode:extension/IBM.vscode-clle) | [IBM](#ibm) | `ibm.com` | **50K** | — | 2026-12-01 |
+| 697. | [**Greek - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-greek) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **50K** | ⭐ 5 | 2026-11-08 |
+| 698. | [**watsonx Code Assistant**](vscode:extension/IBM.wca-core) | [IBM](#ibm) | `ibm.com` | **50K** | ⭐ 5 | 2026-10-05 |
+| 699. | [**FastAPI Extension**](vscode:extension/FastAPILabs.fastapi-vscode) | [FastAPILabs](#fastapilabs) | `fastapilabs.com` | **49K** | ⭐ 4.3 | 2026-11-24 |
+| 700. | [**IBM i Debug**](vscode:extension/IBM.ibmidebug) | [IBM](#ibm) | `ibm.com` | **49K** | ⭐ 5 | 2026-10-27 |
+| 701. | [**anycode-typescript**](vscode:extension/ms-vscode.anycode-typescript) | [ms-vscode](#ms-vscode) | `microsoft.com` | **49K** | — | 2025-03-28 |
+| 702. | [**Danish - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-danish) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **49K** | — | 2026-11-08 |
+| 703. | [**Prettier for Handlebars**](vscode:extension/EmberTooling.prettier-for-handlebars-vscode) | [EmberTooling](#embertooling) | `emberjs.com` | **48K** | ⭐ 5 | 2020-10-21 |
+| 704. | [**Azure Stream Analytics Tools**](vscode:extension/ms-bigdatatools.vscode-asa) | [ms-bigdatatools](#ms-bigdatatools) | `microsoft.com` | **48K** | ⭐ 5 | 2026-07-13 |
+| 705. | [**Uno Platform**](vscode:extension/unoplatform.vscode) | [unoplatform](#unoplatform) | `platform.uno` | **48K** | ⭐ 4.5 | 2026-11-13 |
+| 706. | [**Hebrew - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-hebrew) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **47K** | ⭐ 5 | 2026-11-08 |
+| 707. | [**TypeScript Barrel Generator**](vscode:extension/eliostruyf.vscode-typescript-exportallmodules) | [eliostruyf](#eliostruyf) | `elio.codes` | **47K** | ⭐ 5 | 2025-07-06 |
+| 708. | [**Fabric Studio**](vscode:extension/GerhardBrueckl.fabricstudio) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | **47K** | ⭐ 5 | 2026-12-11 |
 | 709. | [**Veracode Scan for VS Code**](vscode:extension/Veracode.veracode-vscode-plugin) | [Veracode](#veracode) | `veracode.com` | **47K** | ⭐ 4.2 | 2026-12-07 |
-| 710. | [**Fabric Studio**](vscode:extension/GerhardBrueckl.fabricstudio) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | **47K** | ⭐ 5 | 2026-12-11 |
-| 711. | [**Code Snippet Tool**](vscode:extension/SAPOSS.code-snippet-tool) | [SAPOSS](#saposs) | `sap.com` | **47K** | — | 2025-11-30 |
-| 712. | [**Terraform AzApi Provider**](vscode:extension/azapi-vscode.azapi) | [azapi-vscode](#azapi-vscode) | `microsoft.com` | **47K** | ⭐ 5 | 2025-07-01 |
+| 710. | [**Code Snippet Tool**](vscode:extension/SAPOSS.code-snippet-tool) | [SAPOSS](#saposs) | `sap.com` | **47K** | — | 2025-11-30 |
+| 711. | [**Terraform AzApi Provider**](vscode:extension/azapi-vscode.azapi) | [azapi-vscode](#azapi-vscode) | `microsoft.com` | **47K** | ⭐ 5 | 2025-07-01 |
+| 712. | [**Odoo**](vscode:extension/Odoo.odoo) | [Odoo](#odoo) | `odoo.com` | **47K** | ⭐ 3.9 | 2026-11-04 |
 | 713. | [**SuiteCloud Extension for Visual Studio Code**](vscode:extension/Oracle.suitecloud-vscode-extension) | [Oracle](#oracle) | `oracle.com` | **47K** | ⭐ 4.3 | 2026-10-08 |
-| 714. | [**Odoo**](vscode:extension/Odoo.odoo) | [Odoo](#odoo) | `odoo.com` | **47K** | ⭐ 3.9 | 2026-11-04 |
-| 715. | [**Mustache Templates - Syntax Highlighting, Snippets & Autocomplete**](vscode:extension/imgildev.vscode-mustache-snippets) | [imgildev](#imgildev) | `imgil.dev` | **47K** | ⭐ 5 | 2025-07-19 |
-| 716. | [**StackSpot AI**](vscode:extension/StackspotAI.StackSpotAI) | [StackspotAI](#stackspotai) | `stackspot.com` | **47K** | ⭐ 4.9 | 2026-04-14 |
-| 717. | [**Service Catalog**](vscode:extension/SAPSE.service-catalog) | [SAPSE](#sapse) | `sap.com` | **47K** | ⭐ 4 | 2026-01-15 |
-| 718. | [**Solidity (Wake)**](vscode:extension/AckeeBlockchain.tools-for-solidity) | [AckeeBlockchain](#ackeeblockchain) | `ackee.xyz` | **46K** | ⭐ 5 | 2025-11-24 |
-| 719. | [**Runme Notebooks for DevOps**](vscode:extension/stateful.runme) | [stateful](#stateful) | `runme.dev` | **46K** | ⭐ 5 | 2026-11-24 |
-| 720. | [**quick-lint-js**](vscode:extension/quick-lint.quick-lint-js) | [quick-lint](#quick-lint) | `quick-lint-js.com` | **46K** | ⭐ 5 | 2024-03-04 |
-| 721. | [**Catalan - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-catalan) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **45K** | ⭐ 5 | 2026-11-08 |
-| 722. | [**Shiny**](vscode:extension/Posit.shiny) | [Posit](#posit) | `posit.co` | **45K** | ⭐ 5 | 2026-11-18 |
-| 723. | [**Swissknife**](vscode:extension/luisfontes19.vscode-swissknife) | [luisfontes19](#luisfontes19) | `thesecurityvault.com` | **45K** | ⭐ 5 | 2026-07-18 |
-| 724. | [**Data Analysis for Copilot**](vscode:extension/ms-vscode.vscode-copilot-data-analysis) | [ms-vscode](#ms-vscode) | `microsoft.com` | **45K** | ⭐ 3.8 | 2024-10-31 |
-| 725. | [**[Deprecated] XML Language Support**](vscode:extension/IBM.XMLLanguageSupport) | [IBM](#ibm) | `ibm.com` | **45K** | ⭐ 2.9 | 2020-06-02 |
-| 726. | [**vscode-openapi-viewer**](vscode:extension/AndrewButson.vscode-openapi-viewer) | [AndrewButson](#andrewbutson) | `arbs.io` | **45K** | ⭐ 5 | 2026-10-05 |
-| 727. | [**Lightrun**](vscode:extension/Lightrun.lightrunplugin-saas) | [Lightrun](#lightrun) | `lightrun.com` | **44K** | ⭐ 5 | 2026-12-02 |
-| 728. | [**Time Travel Debug for C/C++**](vscode:extension/Undo.udb) | [Undo](#undo) | `undo.io` | **44K** | ⭐ 4.7 | 2026-11-26 |
-| 729. | [**Pulumi YAML**](vscode:extension/pulumi.pulumi-lsp-client) | [pulumi](#pulumi) | `pulumi.com` | **43K** | ⭐ 5 | 2024-09-19 |
-| 730. | [**Traycer**](vscode:extension/Traycer.traycer-vscode) | [Traycer](#traycer) | `traycer.ai` | **43K** | ⭐ 4.3 | 2026-10-05 |
-| 731. | [**GN Language Server**](vscode:extension/msedge-dev.gnls) | [msedge-dev](#msedge-dev) | `microsoft.com` | **43K** | ⭐ 5 | 2023-04-16 |
-| 732. | [**Expo Theme**](vscode:extension/expo.vscode-expo-theme) | [expo](#expo) | `expo.dev` | **43K** | ⭐ 5 | 2026-01-22 |
-| 733. | [**Ollama Chat**](vscode:extension/ashishalex.ollama-chat) | [ashishalex](#ashishalex) | `dataformtools.com` | **42K** | — | 2025-02-16 |
-| 734. | [**Tiltfile**](vscode:extension/tilt-dev.Tiltfile) | [tilt-dev](#tilt-dev) | `tilt.dev` | **42K** | ⭐ 5 | 2024-07-24 |
-| 735. | [**[DEPRECATED] LaTeX Language Support**](vscode:extension/ms-vscode.latex) | [ms-vscode](#ms-vscode) | `microsoft.com` | **42K** | ⭐ 3 | 2017-08-09 |
-| 736. | [**IDL for VSCode**](vscode:extension/IDL.idl-for-vscode) | [IDL](#idl) | `nv5geospatialsoftware.com` | **42K** | ⭐ 5 | 2026-09-08 |
-| 737. | [**SPFx Snippets**](vscode:extension/eliostruyf.spfx-snippets) | [eliostruyf](#eliostruyf) | `elio.codes` | **42K** | ⭐ 5 | 2026-01-06 |
-| 738. | [**Croatian - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-croatian) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **41K** | ⭐ 5 | 2026-11-08 |
-| 739. | [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | `gocodeo.com` | **41K** | ⭐ 4.3 | 2025-07-09 |
-| 740. | [**OneLake VSCode**](vscode:extension/GerhardBrueckl.onelake-vscode) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | **41K** | — | 2026-09-22 |
-| 741. | [**Design Líquido - Linguagens em Português**](vscode:extension/designliquido.designliquido-vscode) | [designliquido](#designliquido) | `designliquido.com.br` | **41K** | ⭐ 5 | 2026-12-08 |
-| 742. | [**Minecraft Bedrock Debugger**](vscode:extension/mojang-studios.minecraft-debugger) | [mojang-studios](#mojang-studios) | `minecraft.net` | **41K** | ⭐ 4.2 | 2026-12-09 |
-| 743. | [**RobotCode GherkinParser Support**](vscode:extension/d-biehl.robotcode-gherkin) | [d-biehl](#d-biehl) | `robotcode.io` | **41K** | — | 2024-02-05 |
-| 744. | [**Salesforce Analytics CLI Integration**](vscode:extension/salesforce.analyticsdx-vscode-core) | [salesforce](#salesforce) | `salesforce.com` | **41K** | — | 2024-05-13 |
-| 745. | [**Ember Language Server**](vscode:extension/EmberTooling.vscode-ember) | [EmberTooling](#embertooling) | `emberjs.com` | **40K** | ⭐ 5 | 2026-04-27 |
-| 746. | [**Tekton Pipelines**](vscode:extension/redhat.vscode-tekton-pipelines) | [redhat](#redhat) | `redhat.com` | **40K** | ⭐ 5 | 2022-12-02 |
-| 747. | [**OpenShift Extension Pack**](vscode:extension/redhat.vscode-openshift-extension-pack) | [redhat](#redhat) | `redhat.com` | **40K** | — | 2019-02-26 |
-| 748. | [**COBOL Control Flow**](vscode:extension/broadcomMFD.ccf) | [broadcomMFD](#broadcommfd) | `broadcom.com` | **40K** | ⭐ 4.5 | 2026-06-30 |
-| 749. | [**Power BI VSCode Extension Pack**](vscode:extension/GerhardBrueckl.powerbi-vscode-extensionpack) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | **40K** | ⭐ 5 | 2026-04-08 |
-| 750. | [**Radon IDE**](vscode:extension/swmansion.react-native-ide) | [swmansion](#swmansion) | `swmansion.com` | **39K** | ⭐ 4.5 | 2026-11-05 |
-| 751. | [**STM8 Debugger**](vscode:extension/CL.stm8-debug) | [CL](#cl) | `em-ide.com` | **39K** | — | 2021-08-06 |
-| 752. | [**CodeScene**](vscode:extension/CodeScene.codescene-vscode) | [CodeScene](#codescene) | `codescene.com` | **38K** | ⭐ 5 | 2026-12-09 |
+| 714. | [**Mustache Templates - Syntax Highlighting, Snippets & Autocomplete**](vscode:extension/imgildev.vscode-mustache-snippets) | [imgildev](#imgildev) | `imgil.dev` | **47K** | ⭐ 5 | 2025-07-19 |
+| 715. | [**StackSpot AI**](vscode:extension/StackspotAI.StackSpotAI) | [StackspotAI](#stackspotai) | `stackspot.com` | **47K** | ⭐ 4.9 | 2026-04-14 |
+| 716. | [**Service Catalog**](vscode:extension/SAPSE.service-catalog) | [SAPSE](#sapse) | `sap.com` | **47K** | ⭐ 4 | 2026-01-15 |
+| 717. | [**Solidity (Wake)**](vscode:extension/AckeeBlockchain.tools-for-solidity) | [AckeeBlockchain](#ackeeblockchain) | `ackee.xyz` | **46K** | ⭐ 5 | 2025-11-24 |
+| 718. | [**Runme Notebooks for DevOps**](vscode:extension/stateful.runme) | [stateful](#stateful) | `runme.dev` | **46K** | ⭐ 5 | 2026-11-24 |
+| 719. | [**quick-lint-js**](vscode:extension/quick-lint.quick-lint-js) | [quick-lint](#quick-lint) | `quick-lint-js.com` | **46K** | ⭐ 5 | 2024-03-04 |
+| 720. | [**Catalan - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-catalan) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **45K** | ⭐ 5 | 2026-11-08 |
+| 721. | [**Shiny**](vscode:extension/Posit.shiny) | [Posit](#posit) | `posit.co` | **45K** | ⭐ 5 | 2026-11-18 |
+| 722. | [**Swissknife**](vscode:extension/luisfontes19.vscode-swissknife) | [luisfontes19](#luisfontes19) | `thesecurityvault.com` | **45K** | ⭐ 5 | 2026-07-18 |
+| 723. | [**Data Analysis for Copilot**](vscode:extension/ms-vscode.vscode-copilot-data-analysis) | [ms-vscode](#ms-vscode) | `microsoft.com` | **45K** | ⭐ 3.8 | 2024-10-31 |
+| 724. | [**[Deprecated] XML Language Support**](vscode:extension/IBM.XMLLanguageSupport) | [IBM](#ibm) | `ibm.com` | **45K** | ⭐ 2.9 | 2020-06-02 |
+| 725. | [**vscode-openapi-viewer**](vscode:extension/AndrewButson.vscode-openapi-viewer) | [AndrewButson](#andrewbutson) | `arbs.io` | **45K** | ⭐ 5 | 2026-10-05 |
+| 726. | [**Lightrun**](vscode:extension/Lightrun.lightrunplugin-saas) | [Lightrun](#lightrun) | `lightrun.com` | **44K** | ⭐ 5 | 2026-12-02 |
+| 727. | [**Time Travel Debug for C/C++**](vscode:extension/Undo.udb) | [Undo](#undo) | `undo.io` | **44K** | ⭐ 4.7 | 2026-11-26 |
+| 728. | [**Pulumi YAML**](vscode:extension/pulumi.pulumi-lsp-client) | [pulumi](#pulumi) | `pulumi.com` | **43K** | ⭐ 5 | 2024-09-19 |
+| 729. | [**Traycer**](vscode:extension/Traycer.traycer-vscode) | [Traycer](#traycer) | `traycer.ai` | **43K** | ⭐ 4.3 | 2026-10-05 |
+| 730. | [**GN Language Server**](vscode:extension/msedge-dev.gnls) | [msedge-dev](#msedge-dev) | `microsoft.com` | **43K** | ⭐ 5 | 2023-04-16 |
+| 731. | [**Expo Theme**](vscode:extension/expo.vscode-expo-theme) | [expo](#expo) | `expo.dev` | **43K** | ⭐ 5 | 2026-01-22 |
+| 732. | [**Ollama Chat**](vscode:extension/ashishalex.ollama-chat) | [ashishalex](#ashishalex) | `dataformtools.com` | **42K** | — | 2025-02-16 |
+| 733. | [**Tiltfile**](vscode:extension/tilt-dev.Tiltfile) | [tilt-dev](#tilt-dev) | `tilt.dev` | **42K** | ⭐ 5 | 2024-07-24 |
+| 734. | [**[DEPRECATED] LaTeX Language Support**](vscode:extension/ms-vscode.latex) | [ms-vscode](#ms-vscode) | `microsoft.com` | **42K** | ⭐ 3 | 2017-08-09 |
+| 735. | [**IDL for VSCode**](vscode:extension/IDL.idl-for-vscode) | [IDL](#idl) | `nv5geospatialsoftware.com` | **42K** | ⭐ 5 | 2026-09-08 |
+| 736. | [**SPFx Snippets**](vscode:extension/eliostruyf.spfx-snippets) | [eliostruyf](#eliostruyf) | `elio.codes` | **42K** | ⭐ 5 | 2026-01-06 |
+| 737. | [**Croatian - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-croatian) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **41K** | ⭐ 5 | 2026-11-08 |
+| 738. | [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | `gocodeo.com` | **41K** | ⭐ 4.3 | 2025-07-09 |
+| 739. | [**OneLake VSCode**](vscode:extension/GerhardBrueckl.onelake-vscode) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | **41K** | — | 2026-09-22 |
+| 740. | [**Design Líquido - Linguagens em Português**](vscode:extension/designliquido.designliquido-vscode) | [designliquido](#designliquido) | `designliquido.com.br` | **41K** | ⭐ 5 | 2026-12-08 |
+| 741. | [**Minecraft Bedrock Debugger**](vscode:extension/mojang-studios.minecraft-debugger) | [mojang-studios](#mojang-studios) | `minecraft.net` | **41K** | ⭐ 4.2 | 2026-12-09 |
+| 742. | [**RobotCode GherkinParser Support**](vscode:extension/d-biehl.robotcode-gherkin) | [d-biehl](#d-biehl) | `robotcode.io` | **41K** | — | 2024-02-05 |
+| 743. | [**Salesforce Analytics CLI Integration**](vscode:extension/salesforce.analyticsdx-vscode-core) | [salesforce](#salesforce) | `salesforce.com` | **41K** | — | 2024-05-13 |
+| 744. | [**Ember Language Server**](vscode:extension/EmberTooling.vscode-ember) | [EmberTooling](#embertooling) | `emberjs.com` | **40K** | ⭐ 5 | 2026-04-27 |
+| 745. | [**Tekton Pipelines**](vscode:extension/redhat.vscode-tekton-pipelines) | [redhat](#redhat) | `redhat.com` | **40K** | ⭐ 5 | 2022-12-02 |
+| 746. | [**OpenShift Extension Pack**](vscode:extension/redhat.vscode-openshift-extension-pack) | [redhat](#redhat) | `redhat.com` | **40K** | — | 2019-02-26 |
+| 747. | [**COBOL Control Flow**](vscode:extension/broadcomMFD.ccf) | [broadcomMFD](#broadcommfd) | `broadcom.com` | **40K** | ⭐ 4.5 | 2026-06-30 |
+| 748. | [**Power BI VSCode Extension Pack**](vscode:extension/GerhardBrueckl.powerbi-vscode-extensionpack) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | **40K** | ⭐ 5 | 2026-04-08 |
+| 749. | [**Radon IDE**](vscode:extension/swmansion.react-native-ide) | [swmansion](#swmansion) | `swmansion.com` | **39K** | ⭐ 4.5 | 2026-11-05 |
+| 750. | [**STM8 Debugger**](vscode:extension/CL.stm8-debug) | [CL](#cl) | `em-ide.com` | **39K** | — | 2021-08-06 |
+| 751. | [**CodeScene**](vscode:extension/CodeScene.codescene-vscode) | [CodeScene](#codescene) | `codescene.com` | **38K** | ⭐ 5 | 2026-12-09 |
+| 752. | [**CSpell Bundled Dictionaries - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-cspell-bundled-dictionaries) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **38K** | ⭐ 5 | 2026-11-08 |
 | 753. | [**Azure Event Grid**](vscode:extension/ms-azuretools.vscode-azureeventgrid) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | **38K** | — | 2018-12-17 |
-| 754. | [**CSpell Bundled Dictionaries - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-cspell-bundled-dictionaries) | [streetsidesoftware](#streetsidesoftware) | `streetsidesoftware.com` | **38K** | ⭐ 5 | 2026-11-08 |
-| 755. | [**IBM Cloud CLI**](vscode:extension/IBM.ibm-developer) | [IBM](#ibm) | `ibm.com` | **37K** | ⭐ 5 | 2026-09-14 |
+| 754. | [**IBM Cloud CLI**](vscode:extension/IBM.ibm-developer) | [IBM](#ibm) | `ibm.com` | **37K** | ⭐ 5 | 2026-09-14 |
+| 755. | [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | `jetbrains.com` | **37K** | ⭐ 5 | 2026-12-13 |
 | 756. | [**Microsoft Quantum Development Kit (QDK)**](vscode:extension/quantum.qsharp-lang-vscode) | [quantum](#quantum) | `microsoft.com` | **37K** | ⭐ 5 | 2026-12-10 |
-| 757. | [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | `jetbrains.com` | **37K** | ⭐ 5 | 2026-12-12 |
-| 758. | [**Vetur Plus**](vscode:extension/cweijan.vetur-plus) | [cweijan](#cweijan) | `database-client.com` | **37K** | ⭐ 5 | 2023-08-25 |
-| 759. | [**CodeBlend (Deprecated)**](vscode:extension/CodeBlend.codeblend) | [CodeBlend](#codeblend) | `microsoft.com` | **36K** | ⭐ 3.1 | 2026-10-16 |
-| 760. | [**HashiCorp Sentinel**](vscode:extension/HashiCorp.sentinel) | [HashiCorp](#hashicorp) | `hashicorp.com` | **36K** | ⭐ 5 | 2023-12-05 |
-| 761. | [**Infracost**](vscode:extension/Infracost.infracost) | [Infracost](#infracost) | `infracost.io` | **36K** | ⭐ 4.3 | 2026-12-09 |
-| 762. | [**Checkmarx SAST 9.x**](vscode:extension/checkmarx.cxvscode) | [checkmarx](#checkmarx) | `checkmarx.com` | **36K** | ⭐ 5 | 2026-04-13 |
-| 763. | [**BrowserStack**](vscode:extension/browserstackcom.browserstack-vscode) | [browserstackcom](#browserstackcom) | `browserstack.com` | **36K** | ⭐ 5 | 2026-11-11 |
-| 764. | [**dprint - Code Formatter**](vscode:extension/dprint.dprint) | [dprint](#dprint) | `dprint.dev` | **35K** | ⭐ 4.8 | 2026-12-11 |
-| 765. | [**Salesforce Industries & Omnistudio (Vlocity)**](vscode:extension/curlybracket.vlocode) | [curlybracket](#curlybracket) | `curlybracket.nl` | **35K** | ⭐ 3.6 | 2026-11-26 |
-| 766. | [**Telerik UI for Blazor Productivity Tools**](vscode:extension/TelerikInc.blazortemplatewizard) | [TelerikInc](#telerikinc) | `telerik.com` | **35K** | ⭐ 5 | 2026-12-02 |
-| 767. | [**VHDL for Professionals**](vscode:extension/ViDE-Software.v4pvhdlforprofessionals) | [ViDE-Software](#vide-software) | `vide-software.at` | **35K** | ⭐ 4.9 | 2026-12-05 |
-| 768. | [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | `mistral.ai` | **34K** | ⭐ 4 | 2026-09-09 |
-| 769. | [**Tooltitude for Go (Golang)**](vscode:extension/tooltitudeteam.tooltitude) | [tooltitudeteam](#tooltitudeteam) | `tooltitude.com` | **34K** | ⭐ 4.8 | 2026-11-27 |
-| 770. | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | `purecode.ai` | **34K** | ⭐ 4.8 | 2026-09-18 |
-| 771. | [**HLASM Language Support**](vscode:extension/broadcomMFD.hlasm-language-support) | [broadcomMFD](#broadcommfd) | `broadcom.com` | **34K** | ⭐ 5 | 2026-09-29 |
-| 772. | [**Anypoint Code Builder - Runtime Extension**](vscode:extension/salesforce.mule-dx-runtime) | [salesforce](#salesforce) | `salesforce.com` | **34K** | — | 2026-12-04 |
-| 773. | [**DeepScan**](vscode:extension/DeepScan.vscode-deepscan) | [DeepScan](#deepscan) | `deepscan.io` | **34K** | ⭐ 5 | 2026-07-27 |
-| 774. | [**NestJS File Generator - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-generator) | [imgildev](#imgildev) | `imgil.dev` | **34K** | ⭐ 5 | 2026-05-30 |
-| 775. | [**Telerik UI for ASP.NET Core Productivity Tools**](vscode:extension/TelerikInc.aspnetcoretemplatewizard) | [TelerikInc](#telerikinc) | `telerik.com` | **34K** | ⭐ 5 | 2026-12-02 |
-| 776. | [**DMN Editor**](vscode:extension/redhat.vscode-extension-dmn-editor) | [redhat](#redhat) | `redhat.com` | **34K** | ⭐ 4.9 | 2022-12-21 |
-| 777. | [**IBM i Project Explorer**](vscode:extension/IBM.vscode-ibmi-projectexplorer) | [IBM](#ibm) | `ibm.com` | **34K** | ⭐ 5 | 2026-11-18 |
-| 778. | [**Spanish (Spain) language support for VS Code Speech**](vscode:extension/ms-vscode.vscode-speech-language-pack-es-es) | [ms-vscode](#ms-vscode) | `microsoft.com` | **34K** | — | 2024-10-31 |
-| 779. | [**Kendo UI Productivity Tools**](vscode:extension/KendoUI.kendotemplatewizard) | [KendoUI](#kendoui) | `telerik.com` | **33K** | ⭐ 5 | 2026-12-02 |
-| 780. | [**Emoji Log**](vscode:extension/ahmadawais.emoji-log-vscode) | [ahmadawais](#ahmadawais) | `ahmadawais.com` | **33K** | ⭐ 4.9 | 2023-02-15 |
-| 781. | [**Workspace**](vscode:extension/Fooxly.workspace) | [Fooxly](#fooxly) | `fooxly.com` | **33K** | ⭐ 4.5 | 2025-04-01 |
-| 782. | [**Code Sight (Security)**](vscode:extension/blackduck.code-sight-vscode) | [blackduck](#blackduck) | `blackduck.com` | **33K** | ⭐ 4.5 | 2026-11-24 |
+| 757. | [**Vetur Plus**](vscode:extension/cweijan.vetur-plus) | [cweijan](#cweijan) | `database-client.com` | **37K** | ⭐ 5 | 2023-08-25 |
+| 758. | [**CodeBlend (Deprecated)**](vscode:extension/CodeBlend.codeblend) | [CodeBlend](#codeblend) | `microsoft.com` | **36K** | ⭐ 3.1 | 2026-10-16 |
+| 759. | [**HashiCorp Sentinel**](vscode:extension/HashiCorp.sentinel) | [HashiCorp](#hashicorp) | `hashicorp.com` | **36K** | ⭐ 5 | 2023-12-05 |
+| 760. | [**Infracost**](vscode:extension/Infracost.infracost) | [Infracost](#infracost) | `infracost.io` | **36K** | ⭐ 4.3 | 2026-12-09 |
+| 761. | [**Checkmarx SAST 9.x**](vscode:extension/checkmarx.cxvscode) | [checkmarx](#checkmarx) | `checkmarx.com` | **36K** | ⭐ 5 | 2026-04-13 |
+| 762. | [**BrowserStack**](vscode:extension/browserstackcom.browserstack-vscode) | [browserstackcom](#browserstackcom) | `browserstack.com` | **36K** | ⭐ 5 | 2026-11-11 |
+| 763. | [**dprint - Code Formatter**](vscode:extension/dprint.dprint) | [dprint](#dprint) | `dprint.dev` | **35K** | ⭐ 4.8 | 2026-12-11 |
+| 764. | [**Salesforce Industries & Omnistudio (Vlocity)**](vscode:extension/curlybracket.vlocode) | [curlybracket](#curlybracket) | `curlybracket.nl` | **35K** | ⭐ 3.6 | 2026-11-26 |
+| 765. | [**Telerik UI for Blazor Productivity Tools**](vscode:extension/TelerikInc.blazortemplatewizard) | [TelerikInc](#telerikinc) | `telerik.com` | **35K** | ⭐ 5 | 2026-12-02 |
+| 766. | [**VHDL for Professionals**](vscode:extension/ViDE-Software.v4pvhdlforprofessionals) | [ViDE-Software](#vide-software) | `vide-software.at` | **35K** | ⭐ 4.9 | 2026-12-05 |
+| 767. | [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | `mistral.ai` | **35K** | ⭐ 4 | 2026-09-09 |
+| 768. | [**Tooltitude for Go (Golang)**](vscode:extension/tooltitudeteam.tooltitude) | [tooltitudeteam](#tooltitudeteam) | `tooltitude.com` | **34K** | ⭐ 4.8 | 2026-11-27 |
+| 769. | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | `purecode.ai` | **34K** | ⭐ 4.8 | 2026-09-18 |
+| 770. | [**HLASM Language Support**](vscode:extension/broadcomMFD.hlasm-language-support) | [broadcomMFD](#broadcommfd) | `broadcom.com` | **34K** | ⭐ 5 | 2026-09-29 |
+| 771. | [**Anypoint Code Builder - Runtime Extension**](vscode:extension/salesforce.mule-dx-runtime) | [salesforce](#salesforce) | `salesforce.com` | **34K** | — | 2026-12-04 |
+| 772. | [**DeepScan**](vscode:extension/DeepScan.vscode-deepscan) | [DeepScan](#deepscan) | `deepscan.io` | **34K** | ⭐ 5 | 2026-07-27 |
+| 773. | [**NestJS File Generator - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-generator) | [imgildev](#imgildev) | `imgil.dev` | **34K** | ⭐ 5 | 2026-05-30 |
+| 774. | [**Telerik UI for ASP.NET Core Productivity Tools**](vscode:extension/TelerikInc.aspnetcoretemplatewizard) | [TelerikInc](#telerikinc) | `telerik.com` | **34K** | ⭐ 5 | 2026-12-02 |
+| 775. | [**DMN Editor**](vscode:extension/redhat.vscode-extension-dmn-editor) | [redhat](#redhat) | `redhat.com` | **34K** | ⭐ 4.9 | 2022-12-21 |
+| 776. | [**IBM i Project Explorer**](vscode:extension/IBM.vscode-ibmi-projectexplorer) | [IBM](#ibm) | `ibm.com` | **34K** | ⭐ 5 | 2026-11-18 |
+| 777. | [**Spanish (Spain) language support for VS Code Speech**](vscode:extension/ms-vscode.vscode-speech-language-pack-es-es) | [ms-vscode](#ms-vscode) | `microsoft.com` | **34K** | — | 2024-10-31 |
+| 778. | [**Kendo UI Productivity Tools**](vscode:extension/KendoUI.kendotemplatewizard) | [KendoUI](#kendoui) | `telerik.com` | **33K** | ⭐ 5 | 2026-12-02 |
+| 779. | [**Emoji Log**](vscode:extension/ahmadawais.emoji-log-vscode) | [ahmadawais](#ahmadawais) | `ahmadawais.com` | **33K** | ⭐ 4.9 | 2023-02-15 |
+| 780. | [**Workspace**](vscode:extension/Fooxly.workspace) | [Fooxly](#fooxly) | `fooxly.com` | **33K** | ⭐ 4.5 | 2025-04-01 |
+| 781. | [**Code Sight (Security)**](vscode:extension/blackduck.code-sight-vscode) | [blackduck](#blackduck) | `blackduck.com` | **33K** | ⭐ 4.5 | 2026-11-24 |
 
 </details>
 
@@ -973,12 +972,12 @@ rating_coverage: 90.3%
 | 22. | [**File Downloader**](vscode:extension/mindaro-dev.file-downloader) | [mindaro-dev](#mindaro-dev) | `microsoft.com` | **⭐ 5** | 968K | — |
 | 23. | [**Concourse CI Pipeline Editor**](vscode:extension/vmware.vscode-concourse) | [vmware](#vmware) | `vmware.com` | **⭐ 5** | 932K | — |
 | 24. | [**Marp for VS Code**](vscode:extension/marp-team.marp-vscode) | [marp-team](#marp-team) | `marp.app` | **⭐ 5** | 904K | — |
-| 25. | [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | [TypeScriptTeam](#typescriptteam) | `microsoft.com` | **⭐ 5** | 875K | — |
+| 25. | [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | [TypeScriptTeam](#typescriptteam) | `microsoft.com` | **⭐ 5** | 876K | — |
 | 26. | [**Azure Load Testing**](vscode:extension/ms-azure-load-testing.microsoft-testing) | [ms-azure-load-testing](#ms-azure-load-testing) | `microsoft.com` | **⭐ 5** | 845K | — |
 | 27. | [**px to rem & rpx & vw (cssrem)**](vscode:extension/cipchk.cssrem) | [cipchk](#cipchk) | `ng-alain.com` | **⭐ 5** | 826K | — |
 | 28. | [**HTMLHint**](vscode:extension/HTMLHint.vscode-htmlhint) | [HTMLHint](#htmlhint) | `htmlhint.com` | **⭐ 5** | 761K | — |
 | 29. | [**Aura Theme**](vscode:extension/DaltonMenezes.aura-theme) | [DaltonMenezes](#daltonmenezes) | `daltonmenezes.com` | **⭐ 5** | 633K | — |
-| 30. | [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | `microsoft.com` | **⭐ 5** | 624K | — |
+| 30. | [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | `microsoft.com` | **⭐ 5** | 625K | — |
 | 31. | [**Tensorboard**](vscode:extension/ms-toolsai.tensorboard) | [ms-toolsai](#ms-toolsai) | `microsoft.com` | **⭐ 5** | 621K | — |
 | 32. | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | `go.dev` | **⭐ 5** | 582K | — |
 | 33. | [**Polaris for VS Code**](vscode:extension/Shopify.polaris-for-vscode) | [Shopify](#shopify) | `shopify.com` | **⭐ 5** | 527K | — |
@@ -994,9 +993,9 @@ rating_coverage: 90.3%
 | 43. | [**Luna Paint — Image Editor**](vscode:extension/Tyriar.luna-paint) | [Tyriar](#tyriar) | `growingwiththeweb.com` | **⭐ 5** | 348K | — |
 | 44. | [**Embedded IDE**](vscode:extension/CL.eide) | [CL](#cl) | `em-ide.com` | **⭐ 5** | 328K | — |
 | 45. | [**anycode**](vscode:extension/ms-vscode.anycode) | [ms-vscode](#ms-vscode) | `microsoft.com` | **⭐ 5** | 323K | — |
-| 46. | [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **⭐ 5** | 313K | — |
+| 46. | [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | **⭐ 5** | 314K | — |
 | 47. | [**learn-images**](vscode:extension/docsmsft.docs-images) | [docsmsft](#docsmsft) | `microsoft.com` | **⭐ 5** | 310K | — |
-| 48. | [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | [ms-vscode](#ms-vscode) | `microsoft.com` | **⭐ 5** | 299K | — |
+| 48. | [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | [ms-vscode](#ms-vscode) | `microsoft.com` | **⭐ 5** | 300K | — |
 | 49. | [**.NET Core Extension Pack**](vscode:extension/doggy8088.netcore-extension-pack) | [doggy8088](#doggy8088) | `duotify.com` | **⭐ 5** | 292K | — |
 | 50. | [**XML Toolkit**](vscode:extension/SAPOSS.xml-toolkit) | [SAPOSS](#saposs) | `sap.com` | **⭐ 5** | 284K | — |
 
@@ -1009,8 +1008,20 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Domain | Last Updated | Version | Installs |
 |-----------|-----------|--------|:------------:|:-------:|:--------:|
+| [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | 2026-12-13 | `0.7.20261213` | 1M |
+| [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | `wiz.io` | 2026-12-13 | `2.11.8` | 58K |
+| [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | `robotcode.io` | 2026-12-13 | `2.8.100354` | 423K |
+| [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | `mistral.ai` | 2026-12-13 | `1.30.627` | 71K |
+| [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | `html-validate.org` | 2026-12-13 | `2.20.4` | 77K |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | `trysixth.com` | 2026-12-13 | `0.5.7` | 540K |
+| [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | `jetbrains.com` | 2026-12-13 | `1.0.231` | 37K |
+| [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | [openai](#openai) | `openai.com` | 2026-12-13 | `26.51209.41427` | 17.7M |
+| [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | `rust-lang.org` | 2026-12-13 | `0.4.3152` | 7M |
+| [**Codex Audio**](vscode:extension/openai.codex-audio) | [openai](#openai) | `openai.com` | 2026-12-13 | `26.1209.41427` | 3M |
+| [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | `microsoft.com` | 2026-12-12 | `1.36.0` | 855K |
+| [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | `zoocode.dev` | 2026-12-12 | `3.103.100853` | 132K |
 | [**Portuguese (Brazil) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 9.9M |
-| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 57.8M |
+| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 57.9M |
 | [**Chinese (Traditional) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hant) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 5.4M |
 | [**Italian Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-it) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 3.8M |
 | [**Korean Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-ko) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 7.4M |
@@ -1020,38 +1031,29 @@ rating_coverage: 90.3%
 | [**Polish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pl) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 3.3M |
 | [**French Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-fr) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 6.8M |
 | [**Pseudo Language Language Pack**](vscode:extension/MS-CEINTL.vscode-language-pack-qps-ploc) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 63K |
-| [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | `zoocode.dev` | 2026-12-12 | `3.103.100852` | 132K |
 | [**German Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-de) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 5.9M |
 | [**Czech Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-cs) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 2.7M |
 | [**Spanish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-es) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 12.5M |
-| [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | 2026-12-12 | `0.7.20261212` | 1M |
 | [**GitLens — Git supercharged**](vscode:extension/eamodio.gitlens) | [eamodio](#eamodio) | `gitkraken.com` | 2026-12-12 | `2026.12.120409` | 54.4M |
 | [**CodeRabbit**](vscode:extension/CodeRabbit.coderabbit-vscode) | [CodeRabbit](#coderabbit) | `coderabbit.ai` | 2026-12-12 | `0.28.0` | 205K |
-| [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | [openai](#openai) | `openai.com` | 2026-12-12 | `26.51209.32027` | 17.7M |
-| [**Codex Audio**](vscode:extension/openai.codex-audio) | [openai](#openai) | `openai.com` | 2026-12-12 | `26.1209.32027` | 3M |
-| [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | `jetbrains.com` | 2026-12-12 | `1.0.228` | 37K |
 | [**CodeGPT: AI Coding Agents & Chat**](vscode:extension/DanielSanMedium.dscodegpt) | [DanielSanMedium](#danielsanmedium) | `codegpt.co` | 2026-12-12 | `3.24.91` | 2.6M |
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | `devsense.com` | 2026-12-12 | `1.76.19641` | 7.3M |
 | [**PHP Profiler**](vscode:extension/DEVSENSE.profiler-php-vscode) | [DEVSENSE](#devsense) | `devsense.com` | 2026-12-12 | `1.76.19641` | 6.8M |
 | [**Composer**](vscode:extension/DEVSENSE.composer-php-vscode) | [DEVSENSE](#devsense) | `devsense.com` | 2026-12-12 | `1.76.19641` | 6.9M |
 | [**Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more**](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | `zencoder.ai` | 2026-12-12 | `3.89.9006` | 162K |
 | [**Spring Boot Tools**](vscode:extension/vmware.vscode-spring-boot) | [vmware](#vmware) | `vmware.com` | 2026-12-12 | `2.6.2026121200` | 6.1M |
-| [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | `rust-lang.org` | 2026-12-12 | `0.4.3151` | 7M |
 | [**Agentforce Vibes**](vscode:extension/salesforce.salesforcedx-einstein-gpt) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-12 | `4.46.0` | 985K |
 | [**Cloudfoundry Manifest YML Support**](vscode:extension/vmware.vscode-manifest-yaml) | [vmware](#vmware) | `vmware.com` | 2026-12-12 | `2.0.2026121200` | 997K |
 | [**Concourse CI Pipeline Editor**](vscode:extension/vmware.vscode-concourse) | [vmware](#vmware) | `vmware.com` | 2026-12-12 | `2.0.2026121200` | 932K |
 | [**Turbo Console Log**](vscode:extension/ChakrounAnas.turbo-console-log) | [ChakrounAnas](#chakrounanas) | `turboconsolelog.io` | 2026-12-12 | `3.31.0` | 2.2M |
 | [**JavaScript Debugger (Nightly)**](vscode:extension/ms-vscode.js-debug-nightly) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-11 | `2026.12.1115` | 3.5M |
-| [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | `mistral.ai` | 2026-12-11 | `1.30.625` | 71K |
 | [**dprint - Code Formatter**](vscode:extension/dprint.dprint) | [dprint](#dprint) | `dprint.dev` | 2026-12-11 | `0.19.1` | 35K |
 | [**Claude Code for VS Code**](vscode:extension/anthropic.claude-code) | [anthropic](#anthropic) | `anthropic.com` | 2026-12-11 | `2.1.346` | 32.2M |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | `trysixth.com` | 2026-12-11 | `0.5.6` | 540K |
 | [**Fabric Studio**](vscode:extension/GerhardBrueckl.fabricstudio) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | 2026-12-11 | `2.31.0` | 47K |
 | [**Copilot Studio**](vscode:extension/ms-CopilotStudio.vscode-copilotstudio) | [ms-CopilotStudio](#ms-copilotstudio) | `microsoft.com` | 2026-12-11 | `1.11.11` | 143K |
 | [**Angular Language Service**](vscode:extension/Angular.ng-template) | [Angular](#angular) | `angular.dev` | 2026-12-11 | `22.3.0` | 10M |
-| [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | `coder.com` | 2026-12-11 | `1.18.6` | 222K |
+| [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | `coder.com` | 2026-12-11 | `1.18.6` | 223K |
 | [**Redocly OpenAPI**](vscode:extension/Redocly.openapi-vs-code) | [Redocly](#redocly) | `redocly.com` | 2026-12-11 | `0.18.7` | 95K |
-| [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | `robotcode.io` | 2026-12-11 | `2.8.100345` | 423K |
 | [**Google Cloud Data Agent Kit**](vscode:extension/GoogleCloudTools.datacloud) | [GoogleCloudTools](#googlecloudtools) | `google.com` | 2026-12-11 | `1.4.0` | 154K |
 | [**GitLab**](vscode:extension/GitLab.gitlab-workflow) | [GitLab](#gitlab) | `gitlab.com` | 2026-12-11 | `7.12.0` | 3.6M |
 | [**GitHub Pull Requests**](vscode:extension/GitHub.vscode-pull-request-github) | [GitHub](#github) | `github.com` | 2026-12-11 | `0.187.2026121110` | 37.9M |
@@ -1076,14 +1078,13 @@ rating_coverage: 90.3%
 | [**Astro**](vscode:extension/astro-build.astro-vscode) | [astro-build](#astro-build) | `astro.build` | 2026-12-10 | `2.17.7` | 1.7M |
 | [**Dev Containers**](vscode:extension/ms-vscode-remote.remote-containers) | [ms-vscode-remote](#ms-vscode-remote) | `microsoft.com` | 2026-12-10 | `0.490.0` | 43.1M |
 | [**Arm Debugger**](vscode:extension/Arm.arm-debugger) | [Arm](#arm) | `arm.com` | 2026-12-10 | `3.0.0` | 105K |
-| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `2026.15.2026121001` | 248.9M |
-| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `1.47.2026121001` | 68.5M |
+| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `2026.15.2026121001` | 249M |
+| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `1.47.2026121001` | 68.6M |
 | [**Databricks**](vscode:extension/databricks.databricks) | [databricks](#databricks) | `databricks.com` | 2026-12-10 | `3.3.0` | 473K |
 | [**XML**](vscode:extension/redhat.vscode-xml) | [redhat](#redhat) | `redhat.com` | 2026-12-10 | `0.31.2026121009` | 11.1M |
 | [**DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more**](vscode:extension/DBCode.dbcode) | [DBCode](#dbcode) | `dbcode.io` | 2026-12-10 | `1.40.0` | 244K |
 | [**AL Object ID Ninja**](vscode:extension/vjeko.vjeko-al-objid) | [vjeko](#vjeko) | `vjeko.com` | 2026-12-10 | `3.4.8` | 99K |
 | [**Chat Customizations Evaluations**](vscode:extension/ms-vscode.vscode-chat-customizations-evaluations) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-10 | `1.1.2026121006` | 1M |
-| [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | `html-validate.org` | 2026-12-10 | `2.20.3` | 77K |
 | [**Microsoft Quantum Development Kit (QDK)**](vscode:extension/quantum.qsharp-lang-vscode) | [quantum](#quantum) | `microsoft.com` | 2026-12-10 | `1.35.0` | 37K |
 | [**GitHub Theme**](vscode:extension/GitHub.github-vscode-theme) | [GitHub](#github) | `github.com` | 2026-12-10 | `6.6.1` | 20.9M |
 | [**Kubernetes**](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | `microsoft.com` | 2026-12-10 | `2.0.0` | 7.7M |
@@ -1091,12 +1092,12 @@ rating_coverage: 90.3%
 | [**SAS**](vscode:extension/SAS.sas-lsp) | [SAS](#sas) | `sas.com` | 2026-12-09 | `1.22.0` | 110K |
 | [**C# Dev Kit**](vscode:extension/ms-dotnettools.csdevkit) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-12-09 | `11.15.36` | 19.3M |
 | [**C#**](vscode:extension/ms-dotnettools.csharp) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-12-09 | `11.13.5` | 44.9M |
-| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 480K |
+| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 481K |
 | [**Apex**](vscode:extension/salesforce.salesforcedx-vscode-apex) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.4M |
 | [**Lightning Web Components**](vscode:extension/salesforce.salesforcedx-vscode-lwc) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
 | [**Aura Components**](vscode:extension/salesforce.salesforcedx-vscode-lightning) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
 | [**Apex Interactive Debugger**](vscode:extension/salesforce.salesforcedx-vscode-apex-debugger) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 1.8M |
-| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 487K |
+| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 488K |
 | [**Salesforce CLI**](vscode:extension/salesforce.salesforcedx-vscode-core) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.7M |
 | [**SOQL**](vscode:extension/salesforce.salesforcedx-vscode-soql) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 1.8M |
 | [**Visualforce**](vscode:extension/salesforce.salesforcedx-vscode-visualforce) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
@@ -1107,16 +1108,26 @@ rating_coverage: 90.3%
 | [**Apex Replay Debugger**](vscode:extension/salesforce.salesforcedx-vscode-apex-replay-debugger) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
 | [**Apex OpenAPI Specification**](vscode:extension/salesforce.salesforcedx-vscode-apex-oas) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 499K |
 | [**Salesforce Apex Log**](vscode:extension/salesforce.salesforcedx-vscode-apex-log) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 310K |
-| [**Salesforce Extension Pack (Expanded)**](vscode:extension/salesforce.salesforcedx-vscode-expanded) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 777K |
-| [**Zig Language**](vscode:extension/ziglang.vscode-zig) | [ziglang](#ziglang) | `ziglang.org` | 2026-12-09 | `0.7.1` | 267K |
 
 <details>
-<summary><strong>📂 View all 286 recently updated extensions</strong></summary>
+<summary><strong>📂 View all 281 recently updated extensions</strong></summary>
 
 | Extension | Publisher | Domain | Last Updated | Version | Installs |
 |-----------|-----------|--------|:------------:|:-------:|:--------:|
+| [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | 2026-12-13 | `0.7.20261213` | 1M |
+| [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | `wiz.io` | 2026-12-13 | `2.11.8` | 58K |
+| [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | `robotcode.io` | 2026-12-13 | `2.8.100354` | 423K |
+| [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | `mistral.ai` | 2026-12-13 | `1.30.627` | 71K |
+| [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | `html-validate.org` | 2026-12-13 | `2.20.4` | 77K |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | `trysixth.com` | 2026-12-13 | `0.5.7` | 540K |
+| [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | `jetbrains.com` | 2026-12-13 | `1.0.231` | 37K |
+| [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | [openai](#openai) | `openai.com` | 2026-12-13 | `26.51209.41427` | 17.7M |
+| [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | `rust-lang.org` | 2026-12-13 | `0.4.3152` | 7M |
+| [**Codex Audio**](vscode:extension/openai.codex-audio) | [openai](#openai) | `openai.com` | 2026-12-13 | `26.1209.41427` | 3M |
+| [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | `microsoft.com` | 2026-12-12 | `1.36.0` | 855K |
+| [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | `zoocode.dev` | 2026-12-12 | `3.103.100853` | 132K |
 | [**Portuguese (Brazil) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 9.9M |
-| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 57.8M |
+| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 57.9M |
 | [**Chinese (Traditional) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hant) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 5.4M |
 | [**Italian Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-it) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 3.8M |
 | [**Korean Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-ko) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 7.4M |
@@ -1126,38 +1137,29 @@ rating_coverage: 90.3%
 | [**Polish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pl) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 3.3M |
 | [**French Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-fr) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 6.8M |
 | [**Pseudo Language Language Pack**](vscode:extension/MS-CEINTL.vscode-language-pack-qps-ploc) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 63K |
-| [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | `zoocode.dev` | 2026-12-12 | `3.103.100852` | 132K |
 | [**German Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-de) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 5.9M |
 | [**Czech Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-cs) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 2.7M |
 | [**Spanish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-es) | [MS-CEINTL](#ms-ceintl) | `microsoft.com` | 2026-12-12 | `1.148.2026121217` | 12.5M |
-| [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | `llvm.org` | 2026-12-12 | `0.7.20261212` | 1M |
 | [**GitLens — Git supercharged**](vscode:extension/eamodio.gitlens) | [eamodio](#eamodio) | `gitkraken.com` | 2026-12-12 | `2026.12.120409` | 54.4M |
 | [**CodeRabbit**](vscode:extension/CodeRabbit.coderabbit-vscode) | [CodeRabbit](#coderabbit) | `coderabbit.ai` | 2026-12-12 | `0.28.0` | 205K |
-| [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | [openai](#openai) | `openai.com` | 2026-12-12 | `26.51209.32027` | 17.7M |
-| [**Codex Audio**](vscode:extension/openai.codex-audio) | [openai](#openai) | `openai.com` | 2026-12-12 | `26.1209.32027` | 3M |
-| [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | `jetbrains.com` | 2026-12-12 | `1.0.228` | 37K |
 | [**CodeGPT: AI Coding Agents & Chat**](vscode:extension/DanielSanMedium.dscodegpt) | [DanielSanMedium](#danielsanmedium) | `codegpt.co` | 2026-12-12 | `3.24.91` | 2.6M |
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | `devsense.com` | 2026-12-12 | `1.76.19641` | 7.3M |
 | [**PHP Profiler**](vscode:extension/DEVSENSE.profiler-php-vscode) | [DEVSENSE](#devsense) | `devsense.com` | 2026-12-12 | `1.76.19641` | 6.8M |
 | [**Composer**](vscode:extension/DEVSENSE.composer-php-vscode) | [DEVSENSE](#devsense) | `devsense.com` | 2026-12-12 | `1.76.19641` | 6.9M |
 | [**Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more**](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | `zencoder.ai` | 2026-12-12 | `3.89.9006` | 162K |
 | [**Spring Boot Tools**](vscode:extension/vmware.vscode-spring-boot) | [vmware](#vmware) | `vmware.com` | 2026-12-12 | `2.6.2026121200` | 6.1M |
-| [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | `rust-lang.org` | 2026-12-12 | `0.4.3151` | 7M |
 | [**Agentforce Vibes**](vscode:extension/salesforce.salesforcedx-einstein-gpt) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-12 | `4.46.0` | 985K |
 | [**Cloudfoundry Manifest YML Support**](vscode:extension/vmware.vscode-manifest-yaml) | [vmware](#vmware) | `vmware.com` | 2026-12-12 | `2.0.2026121200` | 997K |
 | [**Concourse CI Pipeline Editor**](vscode:extension/vmware.vscode-concourse) | [vmware](#vmware) | `vmware.com` | 2026-12-12 | `2.0.2026121200` | 932K |
 | [**Turbo Console Log**](vscode:extension/ChakrounAnas.turbo-console-log) | [ChakrounAnas](#chakrounanas) | `turboconsolelog.io` | 2026-12-12 | `3.31.0` | 2.2M |
 | [**JavaScript Debugger (Nightly)**](vscode:extension/ms-vscode.js-debug-nightly) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-11 | `2026.12.1115` | 3.5M |
-| [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | `mistral.ai` | 2026-12-11 | `1.30.625` | 71K |
 | [**dprint - Code Formatter**](vscode:extension/dprint.dprint) | [dprint](#dprint) | `dprint.dev` | 2026-12-11 | `0.19.1` | 35K |
 | [**Claude Code for VS Code**](vscode:extension/anthropic.claude-code) | [anthropic](#anthropic) | `anthropic.com` | 2026-12-11 | `2.1.346` | 32.2M |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | `trysixth.com` | 2026-12-11 | `0.5.6` | 540K |
 | [**Fabric Studio**](vscode:extension/GerhardBrueckl.fabricstudio) | [GerhardBrueckl](#gerhardbrueckl) | `gbrueckl.at` | 2026-12-11 | `2.31.0` | 47K |
 | [**Copilot Studio**](vscode:extension/ms-CopilotStudio.vscode-copilotstudio) | [ms-CopilotStudio](#ms-copilotstudio) | `microsoft.com` | 2026-12-11 | `1.11.11` | 143K |
 | [**Angular Language Service**](vscode:extension/Angular.ng-template) | [Angular](#angular) | `angular.dev` | 2026-12-11 | `22.3.0` | 10M |
-| [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | `coder.com` | 2026-12-11 | `1.18.6` | 222K |
+| [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | `coder.com` | 2026-12-11 | `1.18.6` | 223K |
 | [**Redocly OpenAPI**](vscode:extension/Redocly.openapi-vs-code) | [Redocly](#redocly) | `redocly.com` | 2026-12-11 | `0.18.7` | 95K |
-| [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | `robotcode.io` | 2026-12-11 | `2.8.100345` | 423K |
 | [**Google Cloud Data Agent Kit**](vscode:extension/GoogleCloudTools.datacloud) | [GoogleCloudTools](#googlecloudtools) | `google.com` | 2026-12-11 | `1.4.0` | 154K |
 | [**GitLab**](vscode:extension/GitLab.gitlab-workflow) | [GitLab](#gitlab) | `gitlab.com` | 2026-12-11 | `7.12.0` | 3.6M |
 | [**GitHub Pull Requests**](vscode:extension/GitHub.vscode-pull-request-github) | [GitHub](#github) | `github.com` | 2026-12-11 | `0.187.2026121110` | 37.9M |
@@ -1182,14 +1184,13 @@ rating_coverage: 90.3%
 | [**Astro**](vscode:extension/astro-build.astro-vscode) | [astro-build](#astro-build) | `astro.build` | 2026-12-10 | `2.17.7` | 1.7M |
 | [**Dev Containers**](vscode:extension/ms-vscode-remote.remote-containers) | [ms-vscode-remote](#ms-vscode-remote) | `microsoft.com` | 2026-12-10 | `0.490.0` | 43.1M |
 | [**Arm Debugger**](vscode:extension/Arm.arm-debugger) | [Arm](#arm) | `arm.com` | 2026-12-10 | `3.0.0` | 105K |
-| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `2026.15.2026121001` | 248.9M |
-| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `1.47.2026121001` | 68.5M |
+| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `2026.15.2026121001` | 249M |
+| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-10 | `1.47.2026121001` | 68.6M |
 | [**Databricks**](vscode:extension/databricks.databricks) | [databricks](#databricks) | `databricks.com` | 2026-12-10 | `3.3.0` | 473K |
 | [**XML**](vscode:extension/redhat.vscode-xml) | [redhat](#redhat) | `redhat.com` | 2026-12-10 | `0.31.2026121009` | 11.1M |
 | [**DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more**](vscode:extension/DBCode.dbcode) | [DBCode](#dbcode) | `dbcode.io` | 2026-12-10 | `1.40.0` | 244K |
 | [**AL Object ID Ninja**](vscode:extension/vjeko.vjeko-al-objid) | [vjeko](#vjeko) | `vjeko.com` | 2026-12-10 | `3.4.8` | 99K |
 | [**Chat Customizations Evaluations**](vscode:extension/ms-vscode.vscode-chat-customizations-evaluations) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-10 | `1.1.2026121006` | 1M |
-| [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | `html-validate.org` | 2026-12-10 | `2.20.3` | 77K |
 | [**Microsoft Quantum Development Kit (QDK)**](vscode:extension/quantum.qsharp-lang-vscode) | [quantum](#quantum) | `microsoft.com` | 2026-12-10 | `1.35.0` | 37K |
 | [**GitHub Theme**](vscode:extension/GitHub.github-vscode-theme) | [GitHub](#github) | `github.com` | 2026-12-10 | `6.6.1` | 20.9M |
 | [**Kubernetes**](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | `microsoft.com` | 2026-12-10 | `2.0.0` | 7.7M |
@@ -1197,12 +1198,12 @@ rating_coverage: 90.3%
 | [**SAS**](vscode:extension/SAS.sas-lsp) | [SAS](#sas) | `sas.com` | 2026-12-09 | `1.22.0` | 110K |
 | [**C# Dev Kit**](vscode:extension/ms-dotnettools.csdevkit) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-12-09 | `11.15.36` | 19.3M |
 | [**C#**](vscode:extension/ms-dotnettools.csharp) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-12-09 | `11.13.5` | 44.9M |
-| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 480K |
+| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 481K |
 | [**Apex**](vscode:extension/salesforce.salesforcedx-vscode-apex) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.4M |
 | [**Lightning Web Components**](vscode:extension/salesforce.salesforcedx-vscode-lwc) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
 | [**Aura Components**](vscode:extension/salesforce.salesforcedx-vscode-lightning) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
 | [**Apex Interactive Debugger**](vscode:extension/salesforce.salesforcedx-vscode-apex-debugger) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 1.8M |
-| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 487K |
+| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 488K |
 | [**Salesforce CLI**](vscode:extension/salesforce.salesforcedx-vscode-core) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.7M |
 | [**SOQL**](vscode:extension/salesforce.salesforcedx-vscode-soql) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 1.8M |
 | [**Visualforce**](vscode:extension/salesforce.salesforcedx-vscode-visualforce) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-09 | `68.19.8` | 2.3M |
@@ -1221,7 +1222,7 @@ rating_coverage: 90.3%
 | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | `altimate.ai` | 2026-12-09 | `0.73.0` | 564K |
 | [**Fabric Data Engineering VS Code**](vscode:extension/SynapseVSCode.synapse) | [SynapseVSCode](#synapsevscode) | `microsoft.com` | 2026-12-09 | `1.28.3` | 130K |
 | [**Foundry Toolkit for VS Code**](vscode:extension/ms-windows-ai-studio.windows-ai-studio) | [ms-windows-ai-studio](#ms-windows-ai-studio) | `microsoft.com` | 2026-12-09 | `1.6.24` | 1.6M |
-| [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | `oxc.rs` | 2026-12-09 | `1.64.2` | 464K |
+| [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | `oxc.rs` | 2026-12-09 | `1.64.2` | 465K |
 | [**Wallaby.js**](vscode:extension/WallabyJs.wallaby-vscode) | [WallabyJs](#wallabyjs) | `wallabyjs.com` | 2026-12-09 | `1.0.504` | 346K |
 | [**Console Ninja**](vscode:extension/WallabyJs.console-ninja) | [WallabyJs](#wallabyjs) | `wallabyjs.com` | 2026-12-09 | `1.0.550` | 1.5M |
 | [**Spring Boot Dashboard**](vscode:extension/vscjava.vscode-spring-boot-dashboard) | [vscjava](#vscjava) | `microsoft.com` | 2026-12-09 | `0.15.2026120900` | 5.5M |
@@ -1239,13 +1240,11 @@ rating_coverage: 90.3%
 | [**AWS Toolkit**](vscode:extension/AmazonWebServices.aws-toolkit-vscode) | [AmazonWebServices](#amazonwebservices) | `amazon.com` | 2026-12-08 | `4.21.0` | 5.4M |
 | [**Quokka.js**](vscode:extension/WallabyJs.quokka-vscode) | [WallabyJs](#wallabyjs) | `wallabyjs.com` | 2026-12-08 | `1.0.771` | 4.5M |
 | [**Atlassian: Jira, Rovo Dev, Bitbucket**](vscode:extension/Atlassian.atlascode) | [Atlassian](#atlassian) | `atlassian.com` | 2026-12-08 | `4.1.208` | 3.5M |
-| [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | `microsoft.com` | 2026-12-07 | `1.35.1` | 855K |
 | [**Zowe Explorer**](vscode:extension/Zowe.vscode-extension-for-zowe) | [Zowe](#zowe) | `zowe.org` | 2026-12-07 | `3.7.0` | 278K |
 | [**SonarQube for IDE**](vscode:extension/SonarSource.sonarlint-vscode) | [SonarSource](#sonarsource) | `sonarsource.com` | 2026-12-07 | `6.5.0` | 4.8M |
 | [**GitHub Copilot modernization**](vscode:extension/vscjava.migrate-java-to-azure) | [vscjava](#vscjava) | `microsoft.com` | 2026-12-07 | `1.25.26120701` | 2M |
 | [**MongoDB for VS Code**](vscode:extension/mongodb.mongodb-vscode) | [mongodb](#mongodb) | `mongodb.com` | 2026-12-07 | `1.18.4` | 3.3M |
 | [**Veracode Scan for VS Code**](vscode:extension/Veracode.veracode-vscode-plugin) | [Veracode](#veracode) | `veracode.com` | 2026-12-07 | `1.16.6` | 47K |
-| [**Vue (Official)**](vscode:extension/Vue.volar) | [Vue](#vue) | `vuejs.org` | 2026-12-07 | `3.4.1` | 10.1M |
 | [**Vue (Official)**](vscode:extension/Vue.volar) | [Vue](#vue) | `vuejs.org` | 2026-12-07 | `3.4.1` | 10.1M |
 | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | `kilocode.ai` | 2026-12-06 | `7.8.44` | 1.8M |
 | [**JFrog**](vscode:extension/JFrog.jfrog-vscode-extension) | [JFrog](#jfrog) | `jfrog.com` | 2026-12-06 | `2.16.2` | 101K |
@@ -1280,29 +1279,28 @@ rating_coverage: 90.3%
 | [**Web Search for Copilot**](vscode:extension/ms-vscode.vscode-websearchforcopilot) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-03 | `0.2.2026120301` | 191K |
 | [**CMake Tools**](vscode:extension/ms-vscode.cmake-tools) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-03 | `1.26.1` | 65.9M |
 | [**.NET MAUI**](vscode:extension/ms-dotnettools.dotnet-maui) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-12-03 | `11.0.179` | 460K |
-| [**Ansible**](vscode:extension/redhat.ansible) | [redhat](#redhat) | `redhat.com` | 2026-12-02 | `26.13.0` | 1.3M |
+| [**Ansible**](vscode:extension/redhat.ansible) | [redhat](#redhat) | `redhat.com` | 2026-12-02 | `26.13.0` | 1.4M |
 | [**Power Platform Tools**](vscode:extension/microsoft-IsvExpTools.powerplatform-vscode) | [microsoft-IsvExpTools](#microsoft-isvexptools) | `microsoft.com` | 2026-12-02 | `2.0.168` | 390K |
 | [**Kendo UI Productivity Tools**](vscode:extension/KendoUI.kendotemplatewizard) | [KendoUI](#kendoui) | `telerik.com` | 2026-12-02 | `2.30.2` | 33K |
 | [**Telerik UI for ASP.NET Core Productivity Tools**](vscode:extension/TelerikInc.aspnetcoretemplatewizard) | [TelerikInc](#telerikinc) | `telerik.com` | 2026-12-02 | `2.27.2` | 34K |
 | [**Telerik UI for Blazor Productivity Tools**](vscode:extension/TelerikInc.blazortemplatewizard) | [TelerikInc](#telerikinc) | `telerik.com` | 2026-12-02 | `2.26.2` | 35K |
-| [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-02 | `2026.7.13361004` | 8.8M |
+| [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | `microsoft.com` | 2026-12-02 | `2026.7.13361004` | 8.9M |
 | [**Lightrun**](vscode:extension/Lightrun.lightrunplugin-saas) | [Lightrun](#lightrun) | `lightrun.com` | 2026-12-02 | `1.99.1` | 44K |
 | [**Multi (Nightly) – Frontier AI Coding Agent**](vscode:extension/Multi.multi-nightly) | [Multi](#multi) | `multi.dev` | 2026-12-01 | `0.0.142` | 59K |
 | [**Shopify Liquid**](vscode:extension/Shopify.theme-check-vscode) | [Shopify](#shopify) | `shopify.com` | 2026-12-01 | `3.12.1` | 377K |
 | [**reStructuredText**](vscode:extension/lextudio.restructuredtext) | [lextudio](#lextudio) | `lextudio.com` | 2026-12-01 | `190.4.16` | 796K |
-| [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | `wiz.io` | 2026-12-01 | `2.11.7` | 58K |
 | [**Salesforce Code Analyzer**](vscode:extension/salesforce.sfdx-code-analyzer-vscode) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-01 | `1.23.0` | 908K |
 | [**Oracle SQL Developer for VSCode**](vscode:extension/Oracle.sql-developer) | [Oracle](#oracle) | `oracle.com` | 2026-12-01 | `26.3.2` | 1.1M |
 | [**CL**](vscode:extension/IBM.vscode-clle) | [IBM](#ibm) | `ibm.com` | 2026-12-01 | `1.2.9` | 50K |
 | [**Salesforce Apex Language Server (Typescript)**](vscode:extension/salesforce.apex-language-server-extension) | [salesforce](#salesforce) | `salesforce.com` | 2026-12-01 | `0.12.0` | 601K |
 | [**C/C++ DevTools**](vscode:extension/ms-vscode.cpp-devtools) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-12-01 | `0.9.0` | 10.2M |
 | [**Altimate Workspaces**](vscode:extension/altimateai.vscode-altimate-mcp-server) | [altimateai](#altimateai) | `altimate.ai` | 2026-12-01 | `0.18.1` | 245K |
+| [**SQL Server (mssql)**](vscode:extension/ms-mssql.mssql) | [ms-mssql](#ms-mssql) | `microsoft.com` | 2026-11-30 | `1.48.1` | 10.1M |
 | [**Svelte for VS Code**](vscode:extension/svelte.svelte-vscode) | [svelte](#svelte) | `svelte.dev` | 2026-11-30 | `110.3.4` | 2.8M |
 | [**C/C++**](vscode:extension/ms-vscode.cpptools) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-11-30 | `1.36.0` | 108.1M |
 | [**Language Server for Java by Apache NetBeans**](vscode:extension/ASF.apache-netbeans-java) | [ASF](#asf) | `apache.org` | 2026-11-30 | `32.0.1` | 306K |
 | [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | `microsoft.com` | 2026-11-30 | `1.9.0` | 51K |
-| [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | `microsoft.com` | 2026-11-30 | `1.9.0` | 51K |
-| [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | `microsoft.com` | 2026-11-30 | `2026.7.13341010` | 154.3M |
+| [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | `microsoft.com` | 2026-11-30 | `2026.7.13341010` | 154.4M |
 | [**Live Preview**](vscode:extension/ms-vscode.live-server) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-11-30 | `0.5.2026113001` | 14.3M |
 | [**Remote Explorer**](vscode:extension/ms-vscode.remote-explorer) | [ms-vscode](#ms-vscode) | `microsoft.com` | 2026-11-30 | `0.6.2026113009` | 31.6M |
 | [**Postman**](vscode:extension/Postman.postman-for-vscode) | [Postman](#postman) | `postman.com` | 2026-11-30 | `1.19.4` | 2.8M |
@@ -1326,13 +1324,13 @@ rating_coverage: 90.3%
 | [**ERD Editor**](vscode:extension/dineug.vuerd-vscode) | [dineug](#dineug) | `erd-editor.io` | 2026-11-26 | `4.3.1` | 200K |
 | [**markdownlint**](vscode:extension/DavidAnson.vscode-markdownlint) | [DavidAnson](#davidanson) | `dlaa.me` | 2026-11-26 | `0.63.1` | 12.7M |
 | [**Stripe**](vscode:extension/Stripe.vscode-stripe) | [Stripe](#stripe) | `stripe.com` | 2026-11-25 | `4.2.1` | 175K |
-| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-11-25 | `1.1.866` | 313K |
+| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | `microsoft.com` | 2026-11-25 | `1.1.866` | 314K |
 | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | `jetbrains.com` | 2026-11-25 | `0.0.162` | 70K |
-| [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 306K |
+| [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 307K |
 | [**Qt Python**](vscode:extension/TheQtCompany.qt-python) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 55K |
 | [**Qt C++**](vscode:extension/TheQtCompany.qt-cpp) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 222K |
-| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 212K |
-| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 243K |
+| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 213K |
+| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | `qt.io` | 2026-11-25 | `1.17.2` | 244K |
 | [**marimo**](vscode:extension/marimo-team.vscode-marimo) | [marimo-team](#marimo-team) | `marimo.io` | 2026-11-24 | `0.19.2` | 79K |
 | [**Open file**](vscode:extension/Fr43nk.seito-openfile) | [Fr43nk](#fr43nk) | `seito.de` | 2026-11-24 | `2.3.4` | 55K |
 | [**Runme Notebooks for DevOps**](vscode:extension/stateful.runme) | [stateful](#stateful) | `runme.dev` | 2026-11-24 | `3.17.1795547468` | 46K |
@@ -1346,13 +1344,13 @@ rating_coverage: 90.3%
 | [**STM32Cube Bundles Manager**](vscode:extension/stmicroelectronics.stm32cube-ide-bundles-manager) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 300K |
 | [**STM32Cube Debug Core**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-core) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 309K |
 | [**STM32Cube Core**](vscode:extension/stmicroelectronics.stm32cube-ide-core) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 321K |
-| [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 300K |
+| [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 301K |
 | [**STM32Cube Debug STLink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-stlink-gdbserver) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 306K |
 | [**STM32Cube Debug Jlink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 302K |
 | [**STM32Cube CMake Support**](vscode:extension/stmicroelectronics.stm32cube-ide-build-cmake) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.48.0` | 321K |
 | [**STM32Cube Project Manager**](vscode:extension/stmicroelectronics.stm32cube-ide-project-manager) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 298K |
 | [**STM32Cube Debug Generic GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-generic-gdbserver) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.6.0` | 300K |
-| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.2.0` | 309K |
+| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `1.2.0` | 310K |
 | [**STM32CubeIDE for Visual Studio Code**](vscode:extension/stmicroelectronics.stm32-vscode-extension) | [stmicroelectronics](#stmicroelectronics) | `st.com` | 2026-11-23 | `3.12.0` | 429K |
 | [**Thunder Client**](vscode:extension/rangav.vscode-thunder-client) | [rangav](#rangav) | `thunderclient.com` | 2026-11-23 | `3.2.7` | 7.8M |
 | [**Bruno**](vscode:extension/bruno-api-client.bruno) | [bruno-api-client](#bruno-api-client) | `usebruno.com` | 2026-11-23 | `6.1.0` | 266K |
@@ -1361,12 +1359,12 @@ rating_coverage: 90.3%
 | [**Redis**](vscode:extension/cweijan.vscode-redis-client) | [cweijan](#cweijan) | `database-client.com` | 2026-11-23 | `9.0.3` | 391K |
 | [**Database Client**](vscode:extension/cweijan.vscode-database-client2) | [cweijan](#cweijan) | `database-client.com` | 2026-11-23 | `9.0.3` | 1.4M |
 | [**SSH Client**](vscode:extension/cweijan.vscode-ssh) | [cweijan](#cweijan) | `database-client.com` | 2026-11-23 | `9.0.3` | 141K |
-| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | `database-client.com` | 2026-11-23 | `9.0.3` | 948K |
+| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | `database-client.com` | 2026-11-23 | `9.0.3` | 949K |
 | [**ChatGPT - Unfold AI**](vscode:extension/TalDennis-UnfoldAI-ChatGPT-Copilot.unfoldai) | [TalDennis-UnfoldAI-ChatGPT-Copilot](#taldennis-unfoldai-chatgpt-copilot) | `unfoldai.io` | 2026-11-22 | `5.1.1` | 104K |
 | [**Julia**](vscode:extension/julialang.language-julia) | [julialang](#julialang) | `julia-vscode.org` | 2026-11-22 | `1.252.1` | 1.1M |
 | [**Debugger for Mainframe**](vscode:extension/broadcomMFD.debugger-for-mainframe) | [broadcomMFD](#broadcommfd) | `broadcom.com` | 2026-11-20 | `1.14.6` | 177K |
 | [**MS SQL Manager**](vscode:extension/JakubKozera.ms-sql-manager) | [JakubKozera](#jakubkozera) | `jakubkozera.dev` | 2026-11-20 | `0.22.0` | 51K |
-| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | `swift.org` | 2026-11-20 | `2.19.20261118` | 951K |
+| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | `swift.org` | 2026-11-20 | `2.19.20261118` | 952K |
 | [**Remote - Kubernetes**](vscode:extension/okteto.remote-kubernetes) | [okteto](#okteto) | `okteto.com` | 2026-11-19 | `0.6.1` | 88K |
 | [**Competitive Programming Helper (cph)**](vscode:extension/DivyanshuAgrawal.competitive-programming-helper) | [DivyanshuAgrawal](#divyanshuagrawal) | `agrawal-d.com` | 2026-11-19 | `2026.11.1795106943` | 697K |
 | [**SCOPE Studio for VS Code**](vscode:extension/ms-ssdevteam.scope-vscode-ext) | [ms-ssdevteam](#ms-ssdevteam) | `microsoft.com` | 2026-11-19 | `2.0.3` | 53K |
@@ -1374,10 +1372,10 @@ rating_coverage: 90.3%
 | [**IBM i Project Explorer**](vscode:extension/IBM.vscode-ibmi-projectexplorer) | [IBM](#ibm) | `ibm.com` | 2026-11-18 | `2.12.7` | 34K |
 | [**Google Cloud Code**](vscode:extension/GoogleCloudTools.cloudcode) | [GoogleCloudTools](#googlecloudtools) | `google.com` | 2026-11-18 | `2.43.0` | 2.2M |
 | [**CircleCI**](vscode:extension/circleci.circleci) | [circleci](#circleci) | `circleci.com` | 2026-11-18 | `2.21.2` | 113K |
-| [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | `microsoft.com` | 2026-11-18 | `3.38.0` | 624K |
+| [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | `microsoft.com` | 2026-11-18 | `3.38.0` | 625K |
 | [**Shiny**](vscode:extension/Posit.shiny) | [Posit](#posit) | `posit.co` | 2026-11-18 | `1.5.1` | 45K |
 | [**Nx Console**](vscode:extension/nrwl.angular-console) | [nrwl](#nrwl) | `nx.dev` | 2026-11-18 | `18.104.0` | 2.4M |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | `oracle.com` | 2026-11-18 | `27.0.1` | 6.8M |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | `oracle.com` | 2026-11-18 | `27.0.1` | 6.9M |
 | [**TMDL**](vscode:extension/analysis-services.TMDL) | [analysis-services](#analysis-services) | `microsoft.com` | 2026-11-18 | `1.2611.0` | 75K |
 | [**Aspire**](vscode:extension/microsoft-aspire.aspire-vscode) | [microsoft-aspire](#microsoft-aspire) | `microsoft.com` | 2026-11-17 | `1.26.0` | 54K |
 | [**Azure Functions**](vscode:extension/ms-azuretools.vscode-azurefunctions) | [ms-azuretools](#ms-azuretools) | `microsoft.com` | 2026-11-17 | `1.23.0` | 6.4M |
@@ -1397,10 +1395,6 @@ rating_coverage: 90.3%
 | [**Avalonia for VSCode**](vscode:extension/AvaloniaTeam.vscode-avalonia) | [AvaloniaTeam](#avaloniateam) | `avaloniaui.net` | 2026-11-16 | `12.5.0` | 130K |
 | [**MIDL Language Support**](vscode:extension/AlexanderSklarMSFT.midl3-language-server) | [AlexanderSklarMSFT](#alexandersklarmsft) | `asklar.dev` | 2026-11-14 | `0.1.19` | 236K |
 | [**Uno Platform**](vscode:extension/unoplatform.vscode) | [unoplatform](#unoplatform) | `platform.uno` | 2026-11-13 | `0.26.10` | 48K |
-| [**Nsight Visual Studio Code Edition**](vscode:extension/NVIDIA.nsight-vscode-edition) | [NVIDIA](#nvidia) | `nvidia.com` | 2026-11-12 | `2026.2.39292080` | 291K |
-| [**MATLAB**](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | `mathworks.com` | 2026-11-12 | `1.3.16` | 840K |
-| [**ABAP Development Tools for VS Code**](vscode:extension/SAPSE.adt-vscode) | [SAPSE](#sapse) | `sap.com` | 2026-11-12 | `1.2.1` | 58K |
-| [**Toolchain Support for MPLAB**](vscode:extension/Microchip.toolchains) | [Microchip](#microchip) | `microchip.com` | 2026-11-12 | `1.11.3` | 66K |
 
 </details>
 
@@ -1416,25 +1410,25 @@ rating_coverage: 90.3%
 
 | Category | Extensions | Top Extension |
 |----------|:----------:|---------------|
-| [AI](#category-ai) | 75 | GitHub Copilot Chat (79.7M) |
-| [Azure](#category-azure) | 52 | Container Tools (20.4M) |
-| [Chat](#category-chat) | 61 | GitHub Copilot Chat (79.7M) |
-| [Data Science](#category-data-science) | 42 | Python (248.9M) |
-| [Debuggers](#category-debuggers) | 122 | Python (248.9M) |
+| [AI](#category-ai) | 74 | GitHub Copilot Chat (79.7M) |
+| [Azure](#category-azure) | 53 | Container Tools (20.4M) |
+| [Chat](#category-chat) | 60 | GitHub Copilot Chat (79.7M) |
+| [Data Science](#category-data-science) | 42 | Python (249M) |
+| [Debuggers](#category-debuggers) | 122 | Python (249M) |
 | [Education](#category-education) | 33 | WakaTime (23.1M) |
 | [Extension Packs](#category-extension-packs) | 49 | Jupyter (112.2M) |
 | [Formatters](#category-formatters) | 95 | C/C++ (108.1M) |
 | [Keymaps](#category-keymaps) | 11 | MySQL (3.1M) |
-| [Language Packs](#category-language-packs) | 21 | Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code (57.8M) |
+| [Language Packs](#category-language-packs) | 21 | Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code (57.9M) |
 | [Linters](#category-linters) | 148 | C/C++ (108.1M) |
-| [Machine Learning](#category-machine-learning) | 64 | Python (248.9M) |
+| [Machine Learning](#category-machine-learning) | 64 | Python (249M) |
 | [Notebooks](#category-notebooks) | 26 | Jupyter (112.2M) |
-| [Other](#category-other) | 180 | Python Environments (68.5M) |
-| [Programming Languages](#category-programming-languages) | 319 | Python (248.9M) |
+| [Other](#category-other) | 180 | Python Environments (68.6M) |
+| [Programming Languages](#category-programming-languages) | 319 | Python (249M) |
 | [SCM Providers](#category-scm-providers) | 7 | GitLens — Git supercharged (54.4M) |
 | [Snippets](#category-snippets) | 135 | C/C++ (108.1M) |
 | [Testing](#category-testing) | 62 | Test Runner for Java (48.9M) |
-| [Themes](#category-themes) | 27 | C/C++ Themes (62.3M) |
+| [Themes](#category-themes) | 27 | C/C++ Themes (62.4M) |
 | [Visualization](#category-visualization) | 45 | Jupyter (112.2M) |
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -1443,7 +1437,7 @@ rating_coverage: 90.3%
 
 ### <a id="category-ai"></a>📂 AI
 <details>
-<summary><strong>75 extensions in this category</strong></summary>
+<summary><strong>74 extensions in this category</strong></summary>
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
@@ -1472,16 +1466,16 @@ rating_coverage: 90.3%
 | [**Microsoft Foundry**](vscode:extension/TeamsDevApp.vscode-ai-foundry) | [TeamsDevApp](#teamsdevapp) | 1.1M | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-ai-foundry "View on Marketplace") |
 | [**GitHub Copilot modernization - upgrade for Java**](vscode:extension/vscjava.vscode-java-upgrade) | [vscjava](#vscjava) | 1M | ⭐ 2.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-upgrade "View on Marketplace") |
 | [**Agentforce Vibes**](vscode:extension/salesforce.salesforcedx-einstein-gpt) | [salesforce](#salesforce) | 985K | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-einstein-gpt "View on Marketplace") |
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 912K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 913K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
 | [**Azure Load Testing**](vscode:extension/ms-azure-load-testing.microsoft-testing) | [ms-azure-load-testing](#ms-azure-load-testing) | 845K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing "View on Marketplace") |
 | [**Augment: Coding Agent Built for Large, Complex Codebases**](vscode:extension/augment.vscode-augment) | [augment](#augment) | 788K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
-| [**Ollama**](vscode:extension/Ollama.ollama) | [Ollama](#ollama) | 422K | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=Ollama.ollama "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Ollama**](vscode:extension/Ollama.ollama) | [Ollama](#ollama) | 423K | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=Ollama.ollama "View on Marketplace") |
 | [**GitHub Copilot modernization for .NET**](vscode:extension/ms-dotnettools.vscode-dotnet-modernize) | [ms-dotnettools](#ms-dotnettools) | 410K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize "View on Marketplace") |
 | [**Power Platform Tools**](vscode:extension/microsoft-IsvExpTools.powerplatform-vscode) | [microsoft-IsvExpTools](#microsoft-isvexptools) | 390K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode "View on Marketplace") |
 | [**Wallaby.js**](vscode:extension/WallabyJs.wallaby-vscode) | [WallabyJs](#wallabyjs) | 346K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.wallaby-vscode "View on Marketplace") |
-| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | 313K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") |
+| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | 314K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") |
 | [**Power BI Authoring MCP Server**](vscode:extension/analysis-services.powerbi-modeling-mcp) | [analysis-services](#analysis-services) | 291K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp "View on Marketplace") |
 | [**DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more**](vscode:extension/DBCode.dbcode) | [DBCode](#dbcode) | 244K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode "View on Marketplace") |
 | [**CodeRabbit**](vscode:extension/CodeRabbit.coderabbit-vscode) | [CodeRabbit](#coderabbit) | 205K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodeRabbit.coderabbit-vscode "View on Marketplace") |
@@ -1510,7 +1504,6 @@ rating_coverage: 90.3%
 | [**SCOPE Studio for VS Code**](vscode:extension/ms-ssdevteam.scope-vscode-ext) | [ms-ssdevteam](#ms-ssdevteam) | 53K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext "View on Marketplace") |
 | [**Python Data Science**](vscode:extension/ms-toolsai.python-ds-extension-pack) | [ms-toolsai](#ms-toolsai) | 53K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.python-ds-extension-pack "View on Marketplace") |
 | [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | 51K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") |
-| [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | 51K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") |
 | [**watsonx Code Assistant**](vscode:extension/IBM.wca-core) | [IBM](#ibm) | 50K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.wca-core "View on Marketplace") |
 | [**Data Analysis for Copilot**](vscode:extension/ms-vscode.vscode-copilot-data-analysis) | [ms-vscode](#ms-vscode) | 45K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis "View on Marketplace") |
 | [**Time Travel Debug for C/C++**](vscode:extension/Undo.udb) | [Undo](#undo) | 44K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=Undo.udb "View on Marketplace") |
@@ -1518,7 +1511,7 @@ rating_coverage: 90.3%
 | [**IDL for VSCode**](vscode:extension/IDL.idl-for-vscode) | [IDL](#idl) | 42K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=IDL.idl-for-vscode "View on Marketplace") |
 | [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | 41K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") |
 | [**Telerik UI for Blazor Productivity Tools**](vscode:extension/TelerikInc.blazortemplatewizard) | [TelerikInc](#telerikinc) | 35K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TelerikInc.blazortemplatewizard "View on Marketplace") |
-| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 34K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
+| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 35K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
 | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | 34K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=PurecodeAI.purecode-ai "View on Marketplace") |
 | [**Telerik UI for ASP.NET Core Productivity Tools**](vscode:extension/TelerikInc.aspnetcoretemplatewizard) | [TelerikInc](#telerikinc) | 34K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TelerikInc.aspnetcoretemplatewizard "View on Marketplace") |
 | [**Kendo UI Productivity Tools**](vscode:extension/KendoUI.kendotemplatewizard) | [KendoUI](#kendoui) | 33K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=KendoUI.kendotemplatewizard "View on Marketplace") |
@@ -1531,11 +1524,12 @@ rating_coverage: 90.3%
 
 ### <a id="category-azure"></a>📂 Azure
 <details>
-<summary><strong>52 extensions in this category</strong></summary>
+<summary><strong>53 extensions in this category</strong></summary>
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
 | [**Container Tools**](vscode:extension/ms-azuretools.vscode-containers) | [ms-azuretools](#ms-azuretools) | 20.4M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers "View on Marketplace") |
+| [**SQL Server (mssql)**](vscode:extension/ms-mssql.mssql) | [ms-mssql](#ms-mssql) | 10.1M | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql "View on Marketplace") |
 | [**Azure Account**](vscode:extension/ms-vscode.azure-account) | [ms-vscode](#ms-vscode) | 9.2M | ⭐ 2.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-account "View on Marketplace") |
 | [**Azure Resources**](vscode:extension/ms-azuretools.vscode-azureresourcegroups) | [ms-azuretools](#ms-azuretools) | 8M | ⭐ 2.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups "View on Marketplace") |
 | [**Kubernetes**](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | 7.7M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools "View on Marketplace") |
@@ -1596,7 +1590,7 @@ rating_coverage: 90.3%
 
 ### <a id="category-chat"></a>📂 Chat
 <details>
-<summary><strong>61 extensions in this category</strong></summary>
+<summary><strong>60 extensions in this category</strong></summary>
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
@@ -1622,14 +1616,14 @@ rating_coverage: 90.3%
 | [**Google Antigravity**](vscode:extension/Google.google-antigravity) | [Google](#google) | 1.3M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity "View on Marketplace") |
 | [**GitHub Copilot modernization - upgrade for Java**](vscode:extension/vscjava.vscode-java-upgrade) | [vscjava](#vscjava) | 1M | ⭐ 2.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-upgrade "View on Marketplace") |
 | [**Agentforce Vibes**](vscode:extension/salesforce.salesforcedx-einstein-gpt) | [salesforce](#salesforce) | 985K | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-einstein-gpt "View on Marketplace") |
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 912K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 913K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
 | [**Augment: Coding Agent Built for Large, Complex Codebases**](vscode:extension/augment.vscode-augment) | [augment](#augment) | 788K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**GitHub Copilot modernization for .NET**](vscode:extension/ms-dotnettools.vscode-dotnet-modernize) | [ms-dotnettools](#ms-dotnettools) | 410K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize "View on Marketplace") |
 | [**Power Platform Tools**](vscode:extension/microsoft-IsvExpTools.powerplatform-vscode) | [microsoft-IsvExpTools](#microsoft-isvexptools) | 390K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode "View on Marketplace") |
 | [**Wallaby.js**](vscode:extension/WallabyJs.wallaby-vscode) | [WallabyJs](#wallabyjs) | 346K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.wallaby-vscode "View on Marketplace") |
-| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | 313K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") |
+| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | 314K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") |
 | [**Power BI Authoring MCP Server**](vscode:extension/analysis-services.powerbi-modeling-mcp) | [analysis-services](#analysis-services) | 291K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp "View on Marketplace") |
 | [**DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more**](vscode:extension/DBCode.dbcode) | [DBCode](#dbcode) | 244K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode "View on Marketplace") |
 | [**Parallels Desktop**](vscode:extension/ParallelsDesktop.parallels-desktop) | [ParallelsDesktop](#parallelsdesktop) | 204K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ParallelsDesktop.parallels-desktop "View on Marketplace") |
@@ -1654,12 +1648,11 @@ rating_coverage: 90.3%
 | [**Multi (Nightly) – Frontier AI Coding Agent**](vscode:extension/Multi.multi-nightly) | [Multi](#multi) | 59K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Multi.multi-nightly "View on Marketplace") |
 | [**SCOPE Studio for VS Code**](vscode:extension/ms-ssdevteam.scope-vscode-ext) | [ms-ssdevteam](#ms-ssdevteam) | 53K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext "View on Marketplace") |
 | [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | 51K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") |
-| [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | 51K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") |
 | [**watsonx Code Assistant**](vscode:extension/IBM.wca-core) | [IBM](#ibm) | 50K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.wca-core "View on Marketplace") |
 | [**Data Analysis for Copilot**](vscode:extension/ms-vscode.vscode-copilot-data-analysis) | [ms-vscode](#ms-vscode) | 45K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis "View on Marketplace") |
 | [**Traycer**](vscode:extension/Traycer.traycer-vscode) | [Traycer](#traycer) | 43K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=Traycer.traycer-vscode "View on Marketplace") |
 | [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | 41K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") |
-| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 34K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
+| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 35K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
 | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | 34K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=PurecodeAI.purecode-ai "View on Marketplace") |
 
 </details>
@@ -1674,7 +1667,7 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 248.9M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
+| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 249M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
 | [**Jupyter**](vscode:extension/ms-toolsai.jupyter) | [ms-toolsai](#ms-toolsai) | 112.2M | ⭐ 2.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter "View on Marketplace") |
 | [**Jupyter Notebook Renderers**](vscode:extension/ms-toolsai.jupyter-renderers) | [ms-toolsai](#ms-toolsai) | 91M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers "View on Marketplace") |
 | [**Azure Cosmos DB**](vscode:extension/ms-azuretools.vscode-cosmosdb) | [ms-azuretools](#ms-azuretools) | 3.7M | ⭐ 3.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb "View on Marketplace") |
@@ -1686,7 +1679,7 @@ rating_coverage: 90.3%
 | [**Julia**](vscode:extension/julialang.language-julia) | [julialang](#julialang) | 1.1M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia "View on Marketplace") |
 | [**Jupyter PowerToys**](vscode:extension/ms-toolsai.vscode-jupyter-powertoys) | [ms-toolsai](#ms-toolsai) | 1M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-powertoys "View on Marketplace") |
 | [**Fitten Code: Fitten Code: Faster and Better AI Assistant**](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | 812K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
-| [**Colab**](vscode:extension/Google.colab) | [Google](#google) | 650K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
+| [**Colab**](vscode:extension/Google.colab) | [Google](#google) | 651K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
 | [**Tensorboard**](vscode:extension/ms-toolsai.tensorboard) | [ms-toolsai](#ms-toolsai) | 621K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.tensorboard "View on Marketplace") |
 | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | 564K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
 | [**Quarto**](vscode:extension/quarto.quarto) | [quarto](#quarto) | 554K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=quarto.quarto "View on Marketplace") |
@@ -1729,8 +1722,8 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 248.9M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
-| [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | 154.3M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy "View on Marketplace") |
+| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 249M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
+| [**Python Debugger**](vscode:extension/ms-python.debugpy) | [ms-python](#ms-python) | 154.4M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy "View on Marketplace") |
 | [**C/C++**](vscode:extension/ms-vscode.cpptools) | [ms-vscode](#ms-vscode) | 108.1M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools "View on Marketplace") |
 | [**CMake Tools**](vscode:extension/ms-vscode.cmake-tools) | [ms-vscode](#ms-vscode) | 65.9M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools "View on Marketplace") |
 | [**Debugger for Java**](vscode:extension/vscjava.vscode-java-debug) | [vscjava](#vscjava) | 54.4M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug "View on Marketplace") |
@@ -1747,7 +1740,7 @@ rating_coverage: 90.3%
 | [**Kubernetes**](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | 7.7M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools "View on Marketplace") |
 | [**PlatformIO IDE**](vscode:extension/platformio.platformio-ide) | [platformio](#platformio) | 7.6M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide "View on Marketplace") |
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | 7.3M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode "View on Marketplace") |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.8M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
 | [**Microsoft Edge Tools for VS Code**](vscode:extension/ms-edgedevtools.vscode-edge-devtools) | [ms-edgedevtools](#ms-edgedevtools) | 6.8M | ⭐ 4.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools "View on Marketplace") |
 | [**PHP Profiler**](vscode:extension/DEVSENSE.profiler-php-vscode) | [DEVSENSE](#devsense) | 6.8M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.profiler-php-vscode "View on Marketplace") |
 | [**React Native Tools**](vscode:extension/msjsdiag.vscode-react-native) | [msjsdiag](#msjsdiag) | 6.3M | ⭐ 4.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native "View on Marketplace") |
@@ -1770,12 +1763,12 @@ rating_coverage: 90.3%
 | [**Bazel**](vscode:extension/BazelBuild.vscode-bazel) | [BazelBuild](#bazelbuild) | 1.1M | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=BazelBuild.vscode-bazel "View on Marketplace") |
 | [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | 1M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.lldb-dap "View on Marketplace") |
 | [**Expo Tools**](vscode:extension/expo.vscode-expo-tools) | [expo](#expo) | 983K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=expo.vscode-expo-tools "View on Marketplace") |
-| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 951K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
+| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 952K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
 | [**MATLAB**](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | 840K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab "View on Marketplace") |
 | [**Modern Fortran**](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | 640K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
 | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | 582K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
 | [**AL Language extension for Microsoft Dynamics 365 Business Central**](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | 555K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**Cordova Tools**](vscode:extension/msjsdiag.cordova-tools) | [msjsdiag](#msjsdiag) | 528K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=msjsdiag.cordova-tools "View on Marketplace") |
 | [**Bridge to Kubernetes**](vscode:extension/mindaro.mindaro) | [mindaro](#mindaro) | 499K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=mindaro.mindaro "View on Marketplace") |
 | [**.NET MAUI**](vscode:extension/ms-dotnettools.dotnet-maui) | [ms-dotnettools](#ms-dotnettools) | 460K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui "View on Marketplace") |
@@ -1789,10 +1782,10 @@ rating_coverage: 90.3%
 | [**Bun for Visual Studio Code**](vscode:extension/oven.bun-vscode) | [oven](#oven) | 303K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=oven.bun-vscode "View on Marketplace") |
 | [**STM32Cube Debug Jlink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver) | [stmicroelectronics](#stmicroelectronics) | 302K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver "View on Marketplace") |
 | [**STM32Cube Registers View**](vscode:extension/stmicroelectronics.stm32cube-ide-registers) | [stmicroelectronics](#stmicroelectronics) | 302K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-registers "View on Marketplace") |
-| [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | [stmicroelectronics](#stmicroelectronics) | 300K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-rtos "View on Marketplace") |
+| [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | [stmicroelectronics](#stmicroelectronics) | 301K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-rtos "View on Marketplace") |
 | [**Nsight Visual Studio Code Edition**](vscode:extension/NVIDIA.nsight-vscode-edition) | [NVIDIA](#nvidia) | 291K | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=NVIDIA.nsight-vscode-edition "View on Marketplace") |
 | [**Azure IoT Edge**](vscode:extension/vsciot-vscode.azure-iot-edge) | [vsciot-vscode](#vsciot-vscode) | 266K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-edge "View on Marketplace") |
-| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 243K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
+| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 244K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
 | [**[Deprecated] Node Debug (legacy)**](vscode:extension/ms-vscode.node-debug) | [ms-vscode](#ms-vscode) | 233K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.node-debug "View on Marketplace") |
 | [**Calva: Clojure & ClojureScript Interactive Programming**](vscode:extension/betterthantomorrow.calva) | [betterthantomorrow](#betterthantomorrow) | 233K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva "View on Marketplace") |
 | [**NativeScript**](vscode:extension/NativeScript.nativescript) | [NativeScript](#nativescript) | 227K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=NativeScript.nativescript "View on Marketplace") |
@@ -1875,10 +1868,10 @@ rating_coverage: 90.3%
 | [**Amazon Q**](vscode:extension/AmazonWebServices.amazon-q-vscode) | [AmazonWebServices](#amazonwebservices) | 1.9M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode "View on Marketplace") |
 | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | 1.8M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code "View on Marketplace") |
 | [**Bito AI Code Reviews**](vscode:extension/Bito.Bito) | [Bito](#bito) | 956K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Bito.Bito "View on Marketplace") |
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 912K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 913K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
 | [**Fitten Code: Fitten Code: Faster and Better AI Assistant**](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | 812K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**GitHub Classroom**](vscode:extension/GitHub.classroom) | [GitHub](#github) | 310K | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.classroom "View on Marketplace") |
 | [**Guided Answers extension by SAP**](vscode:extension/SAPOSS.sap-guided-answers-extension) | [SAPOSS](#saposs) | 193K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPOSS.sap-guided-answers-extension "View on Marketplace") |
 | [**Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more**](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | 162K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ZencoderAI.zencoder "View on Marketplace") |
@@ -1887,8 +1880,8 @@ rating_coverage: 90.3%
 | [**CodeViz ∣ Visual codebase maps**](vscode:extension/CodeViz.codeviz) | [CodeViz](#codeviz) | 90K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodeViz.codeviz "View on Marketplace") |
 | [**Codebuddy — AI Coding Assistant with Multi-File Diffs**](vscode:extension/CodebuddyAI.codebuddy-ai) | [CodebuddyAI](#codebuddyai) | 82K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodebuddyAI.codebuddy-ai "View on Marketplace") |
 | [**VEX Robotics**](vscode:extension/VEXRobotics.vexcode) | [VEXRobotics](#vexrobotics) | 70K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexcode "View on Marketplace") |
-| [**IIS and IIS Express extension for Visual Studio Code**](vscode:extension/lextudio.iis) | [lextudio](#lextudio) | 65K | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.iis "View on Marketplace") |
 | [**VEX Robotics Feedback**](vscode:extension/VEXRobotics.vexfeedback) | [VEXRobotics](#vexrobotics) | 65K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexfeedback "View on Marketplace") |
+| [**IIS and IIS Express extension for Visual Studio Code**](vscode:extension/lextudio.iis) | [lextudio](#lextudio) | 65K | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.iis "View on Marketplace") |
 | [**Kombai - Your AI design engineer**](vscode:extension/Kombai.kombai) | [Kombai](#kombai) | 64K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Kombai.kombai "View on Marketplace") |
 | [**Refact – Open-Source AI Agent, Code Generator & Chat for JavaScript, Python, TypeScript, Java, PHP, Go, and more.**](vscode:extension/smallcloud.codify) | [smallcloud](#smallcloud) | 62K | ⭐ 4.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=smallcloud.codify "View on Marketplace") |
 | [**Frontier: Figma to React, leveraging your own design system and components**](vscode:extension/AnimaApp.vscode-anima) | [AnimaApp](#animaapp) | 62K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=AnimaApp.vscode-anima "View on Marketplace") |
@@ -1922,7 +1915,7 @@ rating_coverage: 90.3%
 | [**.NET Extension Pack**](vscode:extension/ms-dotnettools.vscode-dotnet-pack) | [ms-dotnettools](#ms-dotnettools) | 1.6M | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack "View on Marketplace") |
 | [**Salesforce Extension Pack (Expanded)**](vscode:extension/salesforce.salesforcedx-vscode-expanded) | [salesforce](#salesforce) | 777K | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-expanded "View on Marketplace") |
 | [**Ruby**](vscode:extension/Shopify.ruby-extensions-pack) | [Shopify](#shopify) | 727K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-extensions-pack "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**Microsoft 365 Agents Toolkit**](vscode:extension/TeamsDevApp.ms-teams-vscode-extension) | [TeamsDevApp](#teamsdevapp) | 533K | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension "View on Marketplace") |
 | [**Angular Extension Pack**](vscode:extension/loiane.angular-extension-pack) | [loiane](#loiane) | 507K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.angular-extension-pack "View on Marketplace") |
 | [**STM32CubeIDE for Visual Studio Code**](vscode:extension/stmicroelectronics.stm32-vscode-extension) | [stmicroelectronics](#stmicroelectronics) | 429K | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32-vscode-extension "View on Marketplace") |
@@ -1987,12 +1980,12 @@ rating_coverage: 90.3%
 | [**Flutter**](vscode:extension/Dart-Code.flutter) | [Dart-Code](#dart-code) | 15.3M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter "View on Marketplace") |
 | [**markdownlint**](vscode:extension/DavidAnson.vscode-markdownlint) | [DavidAnson](#davidanson) | 12.7M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint "View on Marketplace") |
 | [**XML**](vscode:extension/redhat.vscode-xml) | [redhat](#redhat) | 11.1M | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml "View on Marketplace") |
-| [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | 8.8M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8 "View on Marketplace") |
+| [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | 8.9M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8 "View on Marketplace") |
 | [**Black Formatter**](vscode:extension/ms-python.black-formatter) | [ms-python](#ms-python) | 7.9M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter "View on Marketplace") |
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | 7.3M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode "View on Marketplace") |
 | [**HashiCorp Terraform**](vscode:extension/HashiCorp.terraform) | [HashiCorp](#hashicorp) | 7M | ⭐ 2.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") |
 | [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | 7M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer "View on Marketplace") |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.8M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
 | [**Ruff**](vscode:extension/charliermarsh.ruff) | [charliermarsh](#charliermarsh) | 5.2M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff "View on Marketplace") |
 | [**clangd**](vscode:extension/llvm-vs-code-extensions.vscode-clangd) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | 3.3M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd "View on Marketplace") |
 | [**Svelte for VS Code**](vscode:extension/svelte.svelte-vscode) | [svelte](#svelte) | 2.8M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode "View on Marketplace") |
@@ -2009,30 +2002,30 @@ rating_coverage: 90.3%
 | [**px to rem & rpx & vw (cssrem)**](vscode:extension/cipchk.cssrem) | [cipchk](#cipchk) | 826K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=cipchk.cssrem "View on Marketplace") |
 | [**Fitten Code: Fitten Code: Faster and Better AI Assistant**](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | 812K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
 | [**Modern Fortran**](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | 640K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
 | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | 582K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
 | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | 564K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
 | [**AL Language extension for Microsoft Dynamics 365 Business Central**](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | 555K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al "View on Marketplace") |
 | [**Cucumber**](vscode:extension/CucumberOpen.cucumber-official) | [CucumberOpen](#cucumberopen) | 480K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=CucumberOpen.cucumber-official "View on Marketplace") |
-| [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | 464K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode "View on Marketplace") |
+| [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | 465K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode "View on Marketplace") |
 | [**AHK++ (AutoHotkey Plus Plus)**](vscode:extension/mark-wiemer.vscode-autohotkey-plus-plus) | [mark-wiemer](#mark-wiemer) | 454K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=mark-wiemer.vscode-autohotkey-plus-plus "View on Marketplace") |
 | [**Solidity**](vscode:extension/NomicFoundation.hardhat-solidity) | [NomicFoundation](#nomicfoundation) | 442K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=NomicFoundation.hardhat-solidity "View on Marketplace") |
 | [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | 423K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=d-biehl.robotcode "View on Marketplace") |
 | [**CSharpier - Code formatter**](vscode:extension/csharpier.csharpier-vscode) | [csharpier](#csharpier) | 371K | ⭐ 4.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=csharpier.csharpier-vscode "View on Marketplace") |
 | [**IBM Db2 for z/OS Developer Extension**](vscode:extension/IBM.db2forzosdeveloperextension) | [IBM](#ibm) | 347K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.db2forzosdeveloperextension "View on Marketplace") |
 | [**stylelint-plus**](vscode:extension/hex-ci.stylelint-plus) | [hex-ci](#hex-ci) | 316K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=hex-ci.stylelint-plus "View on Marketplace") |
-| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | 309K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") |
-| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 243K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
+| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | 310K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") |
+| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 244K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
 | [**MIDL Language Support**](vscode:extension/AlexanderSklarMSFT.midl3-language-server) | [AlexanderSklarMSFT](#alexandersklarmsft) | 236K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=AlexanderSklarMSFT.midl3-language-server "View on Marketplace") |
 | [**Calva: Clojure & ClojureScript Interactive Programming**](vscode:extension/betterthantomorrow.calva) | [betterthantomorrow](#betterthantomorrow) | 233K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva "View on Marketplace") |
 | [**Qt C++**](vscode:extension/TheQtCompany.qt-cpp) | [TheQtCompany](#theqtcompany) | 222K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-cpp "View on Marketplace") |
-| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | 212K | ⭐ 1 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") |
+| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | 213K | ⭐ 1 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") |
 | [**Puppet**](vscode:extension/puppet.puppet-vscode) | [puppet](#puppet) | 191K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=puppet.puppet-vscode "View on Marketplace") |
 | [**Endsmart**](vscode:extension/Stripe.endsmart) | [Stripe](#stripe) | 174K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=Stripe.endsmart "View on Marketplace") |
 | [**SAP CDS Language Support**](vscode:extension/SAPSE.vscode-cds) | [SAPSE](#sapse) | 146K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPSE.vscode-cds "View on Marketplace") |
 | [**Qt Extension Pack**](vscode:extension/TheQtCompany.qt) | [TheQtCompany](#theqtcompany) | 143K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt "View on Marketplace") |
 | [**MJML Official**](vscode:extension/mjmlio.vscode-mjml) | [mjmlio](#mjmlio) | 133K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=mjmlio.vscode-mjml "View on Marketplace") |
-| [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | 132K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") |
+| [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | 133K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") |
 | [**Jsonnet Language Server**](vscode:extension/Grafana.vscode-jsonnet) | [Grafana](#grafana) | 131K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Grafana.vscode-jsonnet "View on Marketplace") |
 | [**Rocket MV BASIC**](vscode:extension/RocketSoftware.rocket-mvbasic) | [RocketSoftware](#rocketsoftware) | 124K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-mvbasic "View on Marketplace") |
 | [**Mojo 🔥**](vscode:extension/modular-mojotools.vscode-mojo) | [modular-mojotools](#modular-mojotools) | 122K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=modular-mojotools.vscode-mojo "View on Marketplace") |
@@ -2047,8 +2040,8 @@ rating_coverage: 90.3%
 | [**Services for MPLAB**](vscode:extension/Microchip.mplab-extensions-core) | [Microchip](#microchip) | 74K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extensions-core "View on Marketplace") |
 | [**Splunk Extension**](vscode:extension/Splunk.splunk) | [Splunk](#splunk) | 72K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk "View on Marketplace") |
 | [**Chat Copilot**](vscode:extension/cweijan.chat-copilot) | [cweijan](#cweijan) | 70K | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.chat-copilot "View on Marketplace") |
-| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | 70K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") |
+| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**OpenTofu (official)**](vscode:extension/OpenTofu.vscode-opentofu) | [OpenTofu](#opentofu) | 69K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=OpenTofu.vscode-opentofu "View on Marketplace") |
 | [**Rewrap Revived**](vscode:extension/dnut.rewrap-revived) | [dnut](#dnut) | 65K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=dnut.rewrap-revived "View on Marketplace") |
 | [**Language Support for MPLAB**](vscode:extension/Microchip.mplab-clangd) | [Microchip](#microchip) | 59K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-clangd "View on Marketplace") |
@@ -2085,7 +2078,7 @@ rating_coverage: 90.3%
 | [**Sublime Text Keymap and Settings Importer**](vscode:extension/ms-vscode.sublime-keybindings) | [ms-vscode](#ms-vscode) | 2.4M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings "View on Marketplace") |
 | [**Database Client**](vscode:extension/cweijan.vscode-database-client2) | [cweijan](#cweijan) | 1.4M | ⭐ 4.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-database-client2 "View on Marketplace") |
 | [**Atom Keymap**](vscode:extension/ms-vscode.atom-keybindings) | [ms-vscode](#ms-vscode) | 1.2M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings "View on Marketplace") |
-| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | 948K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-postgresql-client2 "View on Marketplace") |
+| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | 949K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-postgresql-client2 "View on Marketplace") |
 | [**Visual Studio Keymap**](vscode:extension/ms-vscode.vs-keybindings) | [ms-vscode](#ms-vscode) | 725K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vs-keybindings "View on Marketplace") |
 | [**Redis**](vscode:extension/cweijan.vscode-redis-client) | [cweijan](#cweijan) | 391K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-redis-client "View on Marketplace") |
 | [**Brackets Keymap**](vscode:extension/ms-vscode.brackets-keybindings) | [ms-vscode](#ms-vscode) | 217K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings "View on Marketplace") |
@@ -2104,7 +2097,7 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | 57.8M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans "View on Marketplace") |
+| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | 57.9M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans "View on Marketplace") |
 | [**Japanese Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-ja) | [MS-CEINTL](#ms-ceintl) | 16.1M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja "View on Marketplace") |
 | [**Spanish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-es) | [MS-CEINTL](#ms-ceintl) | 12.5M | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es "View on Marketplace") |
 | [**Portuguese (Brazil) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | [MS-CEINTL](#ms-ceintl) | 9.9M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR "View on Marketplace") |
@@ -2160,7 +2153,7 @@ rating_coverage: 90.3%
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | 7.3M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode "View on Marketplace") |
 | [**HashiCorp Terraform**](vscode:extension/HashiCorp.terraform) | [HashiCorp](#hashicorp) | 7M | ⭐ 2.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") |
 | [**Composer**](vscode:extension/DEVSENSE.composer-php-vscode) | [DEVSENSE](#devsense) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.composer-php-vscode "View on Marketplace") |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.8M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
 | [**Spring Boot Tools**](vscode:extension/vmware.vscode-spring-boot) | [vmware](#vmware) | 6.1M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-spring-boot "View on Marketplace") |
 | [**AWS Toolkit**](vscode:extension/AmazonWebServices.aws-toolkit-vscode) | [AmazonWebServices](#amazonwebservices) | 5.4M | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.aws-toolkit-vscode "View on Marketplace") |
 | [**Ruff**](vscode:extension/charliermarsh.ruff) | [charliermarsh](#charliermarsh) | 5.2M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff "View on Marketplace") |
@@ -2195,13 +2188,13 @@ rating_coverage: 90.3%
 | [**HTMLHint**](vscode:extension/HTMLHint.vscode-htmlhint) | [HTMLHint](#htmlhint) | 761K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint "View on Marketplace") |
 | [**Apollo GraphQL**](vscode:extension/apollographql.vscode-apollo) | [apollographql](#apollographql) | 734K | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=apollographql.vscode-apollo "View on Marketplace") |
 | [**Modern Fortran**](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | 640K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
 | [**Salesforce Apex Language Server (Typescript)**](vscode:extension/salesforce.apex-language-server-extension) | [salesforce](#salesforce) | 601K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.apex-language-server-extension "View on Marketplace") |
 | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | 582K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
 | [**Brazilian Portuguese - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-portuguese-brazilian) | [streetsidesoftware](#streetsidesoftware) | 501K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-portuguese-brazilian "View on Marketplace") |
 | [**Snyk Security**](vscode:extension/snyk-security.snyk-vulnerability-scanner) | [snyk-security](#snyk-security) | 487K | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner "View on Marketplace") |
 | [**Cucumber**](vscode:extension/CucumberOpen.cucumber-official) | [CucumberOpen](#cucumberopen) | 480K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=CucumberOpen.cucumber-official "View on Marketplace") |
-| [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | 464K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode "View on Marketplace") |
+| [**Oxc**](vscode:extension/oxc.oxc-vscode) | [oxc](#oxc) | 465K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode "View on Marketplace") |
 | [**.NET MAUI**](vscode:extension/ms-dotnettools.dotnet-maui) | [ms-dotnettools](#ms-dotnettools) | 460K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui "View on Marketplace") |
 | [**Spanish - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-spanish) | [streetsidesoftware](#streetsidesoftware) | 457K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-spanish "View on Marketplace") |
 | [**Solidity**](vscode:extension/NomicFoundation.hardhat-solidity) | [NomicFoundation](#nomicfoundation) | 442K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=NomicFoundation.hardhat-solidity "View on Marketplace") |
@@ -2209,7 +2202,7 @@ rating_coverage: 90.3%
 | [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | 423K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=d-biehl.robotcode "View on Marketplace") |
 | [**Shopify Liquid**](vscode:extension/Shopify.theme-check-vscode) | [Shopify](#shopify) | 377K | ⭐ 3.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.theme-check-vscode "View on Marketplace") |
 | [**stylelint-plus**](vscode:extension/hex-ci.stylelint-plus) | [hex-ci](#hex-ci) | 316K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=hex-ci.stylelint-plus "View on Marketplace") |
-| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | 309K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") |
+| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | 310K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") |
 | [**German - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-german) | [streetsidesoftware](#streetsidesoftware) | 306K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-german "View on Marketplace") |
 | [**nRF DeviceTree**](vscode:extension/nordic-semiconductor.nrf-devicetree) | [nordic-semiconductor](#nordic-semiconductor) | 279K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=nordic-semiconductor.nrf-devicetree "View on Marketplace") |
 | [**nRF Kconfig**](vscode:extension/nordic-semiconductor.nrf-kconfig) | [nordic-semiconductor](#nordic-semiconductor) | 272K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=nordic-semiconductor.nrf-kconfig "View on Marketplace") |
@@ -2221,7 +2214,7 @@ rating_coverage: 90.3%
 | [**dbt**](vscode:extension/dbtLabsInc.dbt) | [dbtLabsInc](#dbtlabsinc) | 162K | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=dbtLabsInc.dbt "View on Marketplace") |
 | [**Portuguese - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-portuguese) | [streetsidesoftware](#streetsidesoftware) | 150K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-portuguese "View on Marketplace") |
 | [**MJML Official**](vscode:extension/mjmlio.vscode-mjml) | [mjmlio](#mjmlio) | 133K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=mjmlio.vscode-mjml "View on Marketplace") |
-| [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | 132K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") |
+| [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | 133K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") |
 | [**Jsonnet Language Server**](vscode:extension/Grafana.vscode-jsonnet) | [Grafana](#grafana) | 131K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Grafana.vscode-jsonnet "View on Marketplace") |
 | [**Avalonia for VSCode**](vscode:extension/AvaloniaTeam.vscode-avalonia) | [AvaloniaTeam](#avaloniateam) | 130K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.vscode-avalonia "View on Marketplace") |
 | [**Rocket MV BASIC**](vscode:extension/RocketSoftware.rocket-mvbasic) | [RocketSoftware](#rocketsoftware) | 124K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-mvbasic "View on Marketplace") |
@@ -2245,8 +2238,8 @@ rating_coverage: 90.3%
 | [**DevSkim**](vscode:extension/MS-CST-E.vscode-devskim) | [MS-CST-E](#ms-cst-e) | 74K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim "View on Marketplace") |
 | [**Splunk Extension**](vscode:extension/Splunk.splunk) | [Splunk](#splunk) | 72K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk "View on Marketplace") |
 | [**Chat Copilot**](vscode:extension/cweijan.chat-copilot) | [cweijan](#cweijan) | 70K | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.chat-copilot "View on Marketplace") |
-| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | 70K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") |
+| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**OpenTofu (official)**](vscode:extension/OpenTofu.vscode-opentofu) | [OpenTofu](#opentofu) | 69K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=OpenTofu.vscode-opentofu "View on Marketplace") |
 | [**Persian - Code Spell Checker**](vscode:extension/streetsidesoftware.code-spell-checker-persian) | [streetsidesoftware](#streetsidesoftware) | 64K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-persian "View on Marketplace") |
 | [**Kconfig for MPLAB**](vscode:extension/Microchip.mplab-kconfig) | [Microchip](#microchip) | 63K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-kconfig "View on Marketplace") |
@@ -2299,7 +2292,7 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 248.9M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
+| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 249M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
 | [**Jupyter**](vscode:extension/ms-toolsai.jupyter) | [ms-toolsai](#ms-toolsai) | 112.2M | ⭐ 2.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter "View on Marketplace") |
 | [**Jupyter Notebook Renderers**](vscode:extension/ms-toolsai.jupyter-renderers) | [ms-toolsai](#ms-toolsai) | 91M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers "View on Marketplace") |
 | [**GitHub Copilot Chat**](vscode:extension/GitHub.copilot-chat) | [GitHub](#github) | 79.7M | ⭐ 2.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat "View on Marketplace") |
@@ -2319,14 +2312,14 @@ rating_coverage: 90.3%
 | [**Jupyter PowerToys**](vscode:extension/ms-toolsai.vscode-jupyter-powertoys) | [ms-toolsai](#ms-toolsai) | 1M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-powertoys "View on Marketplace") |
 | [**Agentforce Vibes**](vscode:extension/salesforce.salesforcedx-einstein-gpt) | [salesforce](#salesforce) | 985K | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-einstein-gpt "View on Marketplace") |
 | [**Bito AI Code Reviews**](vscode:extension/Bito.Bito) | [Bito](#bito) | 956K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Bito.Bito "View on Marketplace") |
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 912K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 913K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
 | [**Fitten Code: Fitten Code: Faster and Better AI Assistant**](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | 812K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
 | [**Augment: Coding Agent Built for Large, Complex Codebases**](vscode:extension/augment.vscode-augment) | [augment](#augment) | 788K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment "View on Marketplace") |
-| [**Colab**](vscode:extension/Google.colab) | [Google](#google) | 650K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
+| [**Colab**](vscode:extension/Google.colab) | [Google](#google) | 651K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
 | [**Tensorboard**](vscode:extension/ms-toolsai.tensorboard) | [ms-toolsai](#ms-toolsai) | 621K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.tensorboard "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
 | [**Quarto**](vscode:extension/quarto.quarto) | [quarto](#quarto) | 554K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=quarto.quarto "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**Databricks**](vscode:extension/databricks.databricks) | [databricks](#databricks) | 473K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=databricks.databricks "View on Marketplace") |
 | [**JupyterHub**](vscode:extension/ms-toolsai.jupyter-hub) | [ms-toolsai](#ms-toolsai) | 354K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-hub "View on Marketplace") |
 | [**CodeRabbit**](vscode:extension/CodeRabbit.coderabbit-vscode) | [CodeRabbit](#coderabbit) | 205K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodeRabbit.coderabbit-vscode "View on Marketplace") |
@@ -2361,7 +2354,7 @@ rating_coverage: 90.3%
 | [**Data Analysis for Copilot**](vscode:extension/ms-vscode.vscode-copilot-data-analysis) | [ms-vscode](#ms-vscode) | 45K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis "View on Marketplace") |
 | [**Traycer**](vscode:extension/Traycer.traycer-vscode) | [Traycer](#traycer) | 43K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=Traycer.traycer-vscode "View on Marketplace") |
 | [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | 41K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") |
-| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 34K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
+| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 35K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
 | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | 34K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=PurecodeAI.purecode-ai "View on Marketplace") |
 
 </details>
@@ -2387,7 +2380,7 @@ rating_coverage: 90.3%
 | [**.NET Extension Pack**](vscode:extension/ms-dotnettools.vscode-dotnet-pack) | [ms-dotnettools](#ms-dotnettools) | 1.6M | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack "View on Marketplace") |
 | [**Julia**](vscode:extension/julialang.language-julia) | [julialang](#julialang) | 1.1M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia "View on Marketplace") |
 | [**Jupyter PowerToys**](vscode:extension/ms-toolsai.vscode-jupyter-powertoys) | [ms-toolsai](#ms-toolsai) | 1M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-powertoys "View on Marketplace") |
-| [**Colab**](vscode:extension/Google.colab) | [Google](#google) | 650K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
+| [**Colab**](vscode:extension/Google.colab) | [Google](#google) | 651K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
 | [**Tensorboard**](vscode:extension/ms-toolsai.tensorboard) | [ms-toolsai](#ms-toolsai) | 621K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.tensorboard "View on Marketplace") |
 | [**Quarto**](vscode:extension/quarto.quarto) | [quarto](#quarto) | 554K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=quarto.quarto "View on Marketplace") |
 | [**JupyterHub**](vscode:extension/ms-toolsai.jupyter-hub) | [ms-toolsai](#ms-toolsai) | 354K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-hub "View on Marketplace") |
@@ -2415,7 +2408,7 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | 68.5M | ⭐ 1.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs "View on Marketplace") |
+| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | [ms-python](#ms-python) | 68.6M | ⭐ 1.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs "View on Marketplace") |
 | [**IntelliCode**](vscode:extension/VisualStudioExptTeam.vscodeintellicode) | [VisualStudioExptTeam](#visualstudioexptteam) | 62.8M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode "View on Marketplace") |
 | [**Docker**](vscode:extension/ms-azuretools.vscode-docker) | [ms-azuretools](#ms-azuretools) | 53.5M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker "View on Marketplace") |
 | [**Project Manager for Java**](vscode:extension/vscjava.vscode-java-dependency) | [vscjava](#vscjava) | 48.5M | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-dependency "View on Marketplace") |
@@ -2423,7 +2416,7 @@ rating_coverage: 90.3%
 | [**Dev Containers**](vscode:extension/ms-vscode-remote.remote-containers) | [ms-vscode-remote](#ms-vscode-remote) | 43.1M | ⭐ 4.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers "View on Marketplace") |
 | [**WSL**](vscode:extension/ms-vscode-remote.remote-wsl) | [ms-vscode-remote](#ms-vscode-remote) | 41.6M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl "View on Marketplace") |
 | [**Remote - SSH**](vscode:extension/ms-vscode-remote.remote-ssh) | [ms-vscode-remote](#ms-vscode-remote) | 39.2M | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh "View on Marketplace") |
-| [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | 31.9M | ⭐ 2.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime "View on Marketplace") |
+| [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | 32M | ⭐ 2.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime "View on Marketplace") |
 | [**Remote Explorer**](vscode:extension/ms-vscode.remote-explorer) | [ms-vscode](#ms-vscode) | 31.6M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer "View on Marketplace") |
 | [**Live Share**](vscode:extension/MS-vsliveshare.vsliveshare) | [MS-vsliveshare](#ms-vsliveshare) | 24.6M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare "View on Marketplace") |
 | [**Live Preview**](vscode:extension/ms-vscode.live-server) | [ms-vscode](#ms-vscode) | 14.3M | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server "View on Marketplace") |
@@ -2453,7 +2446,7 @@ rating_coverage: 90.3%
 | [**Red Hat Commons**](vscode:extension/redhat.vscode-commons) | [redhat](#redhat) | 2.4M | ⭐ 2.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-commons "View on Marketplace") |
 | [**Nx Console**](vscode:extension/nrwl.angular-console) | [nrwl](#nrwl) | 2.4M | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=nrwl.angular-console "View on Marketplace") |
 | [**VS Code Speech**](vscode:extension/ms-vscode.vscode-speech) | [ms-vscode](#ms-vscode) | 1.5M | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech "View on Marketplace") |
-| [**Ansible**](vscode:extension/redhat.ansible) | [redhat](#redhat) | 1.3M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.ansible "View on Marketplace") |
+| [**Ansible**](vscode:extension/redhat.ansible) | [redhat](#redhat) | 1.4M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.ansible "View on Marketplace") |
 | [**Lombok Annotations Support for VS Code**](vscode:extension/vscjava.vscode-lombok) | [vscjava](#vscjava) | 1.3M | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok "View on Marketplace") |
 | [**Apex Log Analyzer**](vscode:extension/financialforce.lana) | [financialforce](#financialforce) | 1.3M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=financialforce.lana "View on Marketplace") |
 | [**Gitpod Classic Remote**](vscode:extension/gitpod.gitpod-remote-ssh) | [gitpod](#gitpod) | 1.2M | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-remote-ssh "View on Marketplace") |
@@ -2461,23 +2454,23 @@ rating_coverage: 90.3%
 | [**Lorem ipsum**](vscode:extension/Tyriar.lorem-ipsum) | [Tyriar](#tyriar) | 1.1M | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=Tyriar.lorem-ipsum "View on Marketplace") |
 | [**File Downloader**](vscode:extension/mindaro-dev.file-downloader) | [mindaro-dev](#mindaro-dev) | 968K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader "View on Marketplace") |
 | [**Marp for VS Code**](vscode:extension/marp-team.marp-vscode) | [marp-team](#marp-team) | 904K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode "View on Marketplace") |
-| [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | [TypeScriptTeam](#typescriptteam) | 875K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview "View on Marketplace") |
-| [**Run on Save**](vscode:extension/emeraldwalk.RunOnSave) | [emeraldwalk](#emeraldwalk) | 837K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave "View on Marketplace") |
+| [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | [TypeScriptTeam](#typescriptteam) | 876K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview "View on Marketplace") |
+| [**Run on Save**](vscode:extension/emeraldwalk.RunOnSave) | [emeraldwalk](#emeraldwalk) | 838K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave "View on Marketplace") |
 | [**Runtime Server Protocol UI**](vscode:extension/redhat.vscode-rsp-ui) | [redhat](#redhat) | 801K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-rsp-ui "View on Marketplace") |
 | [**Print**](vscode:extension/pdconsec.vscode-print) | [pdconsec](#pdconsec) | 766K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print "View on Marketplace") |
 | [**Competitive Programming Helper (cph)**](vscode:extension/DivyanshuAgrawal.competitive-programming-helper) | [DivyanshuAgrawal](#divyanshuagrawal) | 697K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=DivyanshuAgrawal.competitive-programming-helper "View on Marketplace") |
 | [**Laravel**](vscode:extension/laravel.vscode-laravel) | [laravel](#laravel) | 671K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=laravel.vscode-laravel "View on Marketplace") |
 | [**SARIF Viewer**](vscode:extension/MS-SarifVSCode.sarif-viewer) | [MS-SarifVSCode](#ms-sarifvscode) | 653K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer "View on Marketplace") |
 | [**Community Server Connectors**](vscode:extension/redhat.vscode-community-server-connector) | [redhat](#redhat) | 636K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-community-server-connector "View on Marketplace") |
-| [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | 624K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite "View on Marketplace") |
+| [**Azurite**](vscode:extension/Azurite.azurite) | [Azurite](#azurite) | 625K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite "View on Marketplace") |
 | [**Ionic**](vscode:extension/ionic.ionic) | [ionic](#ionic) | 605K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ionic.ionic "View on Marketplace") |
 | [**IntelliCode Completions**](vscode:extension/VisualStudioExptTeam.vscodeintellicode-completions) | [VisualStudioExptTeam](#visualstudioexptteam) | 567K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode-completions "View on Marketplace") |
 | [**exe Runner**](vscode:extension/brandonfowler.exe-runner) | [brandonfowler](#brandonfowler) | 536K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=brandonfowler.exe-runner "View on Marketplace") |
 | [**yarn**](vscode:extension/gamunu.vscode-yarn) | [gamunu](#gamunu) | 531K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=gamunu.vscode-yarn "View on Marketplace") |
 | [**Polaris for VS Code**](vscode:extension/Shopify.polaris-for-vscode) | [Shopify](#shopify) | 527K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.polaris-for-vscode "View on Marketplace") |
 | [**learn-markdown**](vscode:extension/docsmsft.docs-markdown) | [docsmsft](#docsmsft) | 512K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-markdown "View on Marketplace") |
-| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | 487K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-org "View on Marketplace") |
-| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | 480K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-services "View on Marketplace") |
+| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | [salesforce](#salesforce) | 488K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-org "View on Marketplace") |
+| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | [salesforce](#salesforce) | 481K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-services "View on Marketplace") |
 | [**Apex Testing**](vscode:extension/salesforce.salesforcedx-vscode-apex-testing) | [salesforce](#salesforce) | 441K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex-testing "View on Marketplace") |
 | [**PDF Preview**](vscode:extension/analytic-signal.preview-pdf) | [analytic-signal](#analytic-signal) | 389K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=analytic-signal.preview-pdf "View on Marketplace") |
 | [**Wokwi Simulator**](vscode:extension/Wokwi.wokwi-vscode) | [Wokwi](#wokwi) | 371K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=Wokwi.wokwi-vscode "View on Marketplace") |
@@ -2500,7 +2493,7 @@ rating_coverage: 90.3%
 | [**Application Wizard**](vscode:extension/SAPOS.yeoman-ui) | [SAPOS](#sapos) | 247K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPOS.yeoman-ui "View on Marketplace") |
 | [**Altimate Workspaces**](vscode:extension/altimateai.vscode-altimate-mcp-server) | [altimateai](#altimateai) | 245K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=altimateai.vscode-altimate-mcp-server "View on Marketplace") |
 | [**SAP Business Application Studio toolkit**](vscode:extension/SAPOSS.app-studio-toolkit) | [SAPOSS](#saposs) | 224K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPOSS.app-studio-toolkit "View on Marketplace") |
-| [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | 222K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=coder.coder-remote "View on Marketplace") |
+| [**Coder**](vscode:extension/coder.coder-remote) | [coder](#coder) | 223K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=coder.coder-remote "View on Marketplace") |
 | [**vscode-smoketest-check**](vscode:extension/ms-vscode.vscode-smoketest-check) | [ms-vscode](#ms-vscode) | 213K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-smoketest-check "View on Marketplace") |
 | [**Remote Access for SAP Business Application Studio**](vscode:extension/SAPOSS.app-studio-remote-access) | [SAPOSS](#saposs) | 211K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPOSS.app-studio-remote-access "View on Marketplace") |
 | [**CodeSandbox (Deprecated)**](vscode:extension/CodeSandbox-io.codesandbox-projects) | [CodeSandbox-io](#codesandbox-io) | 208K | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodeSandbox-io.codesandbox-projects "View on Marketplace") |
@@ -2520,7 +2513,7 @@ rating_coverage: 90.3%
 | [**Google Cloud Data Agent Kit**](vscode:extension/GoogleCloudTools.datacloud) | [GoogleCloudTools](#googlecloudtools) | 154K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.datacloud "View on Marketplace") |
 | [**vscode-dev-azurecloudshell-helper**](vscode:extension/ms-azuretools.vscode-dev-azurecloudshell-helper) | [ms-azuretools](#ms-azuretools) | 154K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper "View on Marketplace") |
 | [**HTML Preview**](vscode:extension/analytic-signal.preview-html) | [analytic-signal](#analytic-signal) | 153K | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=analytic-signal.preview-html "View on Marketplace") |
-| [**WebNative**](vscode:extension/WebNative.webnative) | [WebNative](#webnative) | 150K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=WebNative.webnative "View on Marketplace") |
+| [**WebNative**](vscode:extension/WebNative.webnative) | [WebNative](#webnative) | 151K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=WebNative.webnative "View on Marketplace") |
 | [**Agentforce Vibes Autocomplete**](vscode:extension/salesforce.agentforce-vibes-autocomplete) | [salesforce](#salesforce) | 149K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.agentforce-vibes-autocomplete "View on Marketplace") |
 | [**JBoss Toolkit**](vscode:extension/redhat.vscode-server-connector) | [redhat](#redhat) | 148K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-server-connector "View on Marketplace") |
 | [**Search by Sourcegraph**](vscode:extension/sourcegraph.sourcegraph) | [sourcegraph](#sourcegraph) | 143K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.sourcegraph "View on Marketplace") |
@@ -2608,7 +2601,7 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 248.9M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
+| [**Python**](vscode:extension/ms-python.python) | [ms-python](#ms-python) | 249M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") |
 | [**Pylance**](vscode:extension/ms-python.vscode-pylance) | [ms-python](#ms-python) | 215.5M | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance "View on Marketplace") |
 | [**C/C++**](vscode:extension/ms-vscode.cpptools) | [ms-vscode](#ms-vscode) | 108.1M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools "View on Marketplace") |
 | [**GitHub Copilot Chat**](vscode:extension/GitHub.copilot-chat) | [GitHub](#github) | 79.7M | ⭐ 2.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat "View on Marketplace") |
@@ -2635,10 +2628,10 @@ rating_coverage: 90.3%
 | [**XML**](vscode:extension/redhat.vscode-xml) | [redhat](#redhat) | 11.1M | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml "View on Marketplace") |
 | [**Makefile Tools**](vscode:extension/ms-vscode.makefile-tools) | [ms-vscode](#ms-vscode) | 11.1M | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools "View on Marketplace") |
 | [**Vue (Official)**](vscode:extension/Vue.volar) | [Vue](#vue) | 10.1M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") |
-| [**Vue (Official)**](vscode:extension/Vue.volar) | [Vue](#vue) | 10.1M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") |
+| [**SQL Server (mssql)**](vscode:extension/ms-mssql.mssql) | [ms-mssql](#ms-mssql) | 10.1M | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql "View on Marketplace") |
 | [**Angular Language Service**](vscode:extension/Angular.ng-template) | [Angular](#angular) | 10M | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template "View on Marketplace") |
 | [**(Legacy) Tabnine**](vscode:extension/TabNine.tabnine-vscode) | [TabNine](#tabnine) | 9.7M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode "View on Marketplace") |
-| [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | 8.8M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8 "View on Marketplace") |
+| [**autopep8**](vscode:extension/ms-python.autopep8) | [ms-python](#ms-python) | 8.9M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8 "View on Marketplace") |
 | [**Black Formatter**](vscode:extension/ms-python.black-formatter) | [ms-python](#ms-python) | 7.9M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter "View on Marketplace") |
 | [**Thunder Client**](vscode:extension/rangav.vscode-thunder-client) | [rangav](#rangav) | 7.8M | ⭐ 2.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client "View on Marketplace") |
 | [**PlatformIO IDE**](vscode:extension/platformio.platformio-ide) | [platformio](#platformio) | 7.6M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide "View on Marketplace") |
@@ -2646,7 +2639,7 @@ rating_coverage: 90.3%
 | [**HashiCorp Terraform**](vscode:extension/HashiCorp.terraform) | [HashiCorp](#hashicorp) | 7M | ⭐ 2.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") |
 | [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | [rust-lang](#rust-lang) | 7M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer "View on Marketplace") |
 | [**Composer**](vscode:extension/DEVSENSE.composer-php-vscode) | [DEVSENSE](#devsense) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.composer-php-vscode "View on Marketplace") |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.8M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
 | [**PHP Profiler**](vscode:extension/DEVSENSE.profiler-php-vscode) | [DEVSENSE](#devsense) | 6.8M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.profiler-php-vscode "View on Marketplace") |
 | [**Cline**](vscode:extension/saoudrizwan.claude-dev) | [saoudrizwan](#saoudrizwan) | 6.2M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev "View on Marketplace") |
 | [**IntelliPHP - AI Suggestions for PHP**](vscode:extension/DEVSENSE.intelli-php-vscode) | [DEVSENSE](#devsense) | 6.2M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.intelli-php-vscode "View on Marketplace") |
@@ -2685,8 +2678,8 @@ rating_coverage: 90.3%
 | [**Amazon Q**](vscode:extension/AmazonWebServices.amazon-q-vscode) | [AmazonWebServices](#amazonwebservices) | 1.9M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode "View on Marketplace") |
 | [**Rust (deprecated)**](vscode:extension/rust-lang.rust) | [rust-lang](#rust-lang) | 1.9M | ⭐ 2.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust "View on Marketplace") |
 | [**SOQL**](vscode:extension/salesforce.salesforcedx-vscode-soql) | [salesforce](#salesforce) | 1.8M | ⭐ 1.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-soql "View on Marketplace") |
-| [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | [espressif](#espressif) | 1.8M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension "View on Marketplace") |
 | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | 1.8M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code "View on Marketplace") |
+| [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | [espressif](#espressif) | 1.8M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension "View on Marketplace") |
 | [**Bicep**](vscode:extension/ms-azuretools.vscode-bicep) | [ms-azuretools](#ms-azuretools) | 1.8M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep "View on Marketplace") |
 | [**Output Colorizer**](vscode:extension/IBM.output-colorizer) | [IBM](#ibm) | 1.7M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer "View on Marketplace") |
 | [**OpenAPI (Swagger) Editor**](vscode:extension/42Crunch.vscode-openapi) | [42Crunch](#42crunch) | 1.7M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=42Crunch.vscode-openapi "View on Marketplace") |
@@ -2705,10 +2698,10 @@ rating_coverage: 90.3%
 | [**Mypy Type Checker**](vscode:extension/ms-python.mypy-type-checker) | [ms-python](#ms-python) | 1M | ⭐ 3.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker "View on Marketplace") |
 | [**Cloudfoundry Manifest YML Support**](vscode:extension/vmware.vscode-manifest-yaml) | [vmware](#vmware) | 997K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-manifest-yaml "View on Marketplace") |
 | [**Bito AI Code Reviews**](vscode:extension/Bito.Bito) | [Bito](#bito) | 956K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Bito.Bito "View on Marketplace") |
-| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 951K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
-| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | 948K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-postgresql-client2 "View on Marketplace") |
+| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 952K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
+| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | [cweijan](#cweijan) | 949K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-postgresql-client2 "View on Marketplace") |
 | [**Concourse CI Pipeline Editor**](vscode:extension/vmware.vscode-concourse) | [vmware](#vmware) | 932K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-concourse "View on Marketplace") |
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 912K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 913K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
 | [**Salesforce Code Analyzer**](vscode:extension/salesforce.sfdx-code-analyzer-vscode) | [salesforce](#salesforce) | 908K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.sfdx-code-analyzer-vscode "View on Marketplace") |
 | [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | 855K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql "View on Marketplace") |
 | [**MATLAB**](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | 840K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab "View on Marketplace") |
@@ -2720,22 +2713,22 @@ rating_coverage: 90.3%
 | [**HTMLHint**](vscode:extension/HTMLHint.vscode-htmlhint) | [HTMLHint](#htmlhint) | 761K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint "View on Marketplace") |
 | [**Apollo GraphQL**](vscode:extension/apollographql.vscode-apollo) | [apollographql](#apollographql) | 734K | ⭐ 2.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=apollographql.vscode-apollo "View on Marketplace") |
 | [**Ruby**](vscode:extension/Shopify.ruby-extensions-pack) | [Shopify](#shopify) | 727K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-extensions-pack "View on Marketplace") |
-| [**Pyright**](vscode:extension/ms-pyright.pyright) | [ms-pyright](#ms-pyright) | 696K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright "View on Marketplace") |
-| [**HashiCorp HCL**](vscode:extension/HashiCorp.HCL) | [HashiCorp](#hashicorp) | 684K | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.HCL "View on Marketplace") |
+| [**Pyright**](vscode:extension/ms-pyright.pyright) | [ms-pyright](#ms-pyright) | 697K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright "View on Marketplace") |
+| [**HashiCorp HCL**](vscode:extension/HashiCorp.HCL) | [HashiCorp](#hashicorp) | 685K | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.HCL "View on Marketplace") |
 | [**Modern Fortran**](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | 640K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
 | [**Salesforce Apex Language Server (Typescript)**](vscode:extension/salesforce.apex-language-server-extension) | [salesforce](#salesforce) | 601K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.apex-language-server-extension "View on Marketplace") |
 | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | 582K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
 | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | 564K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
 | [**AL Language extension for Microsoft Dynamics 365 Business Central**](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | 555K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al "View on Marketplace") |
 | [**Quarto**](vscode:extension/quarto.quarto) | [quarto](#quarto) | 554K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=quarto.quarto "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**learn-yaml**](vscode:extension/docsmsft.docs-yaml) | [docsmsft](#docsmsft) | 507K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml "View on Marketplace") |
 | [**Apex OpenAPI Specification**](vscode:extension/salesforce.salesforcedx-vscode-apex-oas) | [salesforce](#salesforce) | 499K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex-oas "View on Marketplace") |
 | [**Snyk Security**](vscode:extension/snyk-security.snyk-vulnerability-scanner) | [snyk-security](#snyk-security) | 487K | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner "View on Marketplace") |
 | [**Keil Assistant**](vscode:extension/CL.keil-assistant) | [CL](#cl) | 483K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=CL.keil-assistant "View on Marketplace") |
-| [**Tools for MicroProfile**](vscode:extension/redhat.vscode-microprofile) | [redhat](#redhat) | 480K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-microprofile "View on Marketplace") |
 | [**Cucumber**](vscode:extension/CucumberOpen.cucumber-official) | [CucumberOpen](#cucumberopen) | 480K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=CucumberOpen.cucumber-official "View on Marketplace") |
+| [**Tools for MicroProfile**](vscode:extension/redhat.vscode-microprofile) | [redhat](#redhat) | 480K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-microprofile "View on Marketplace") |
 | [**MySQL Shell for VS Code**](vscode:extension/Oracle.mysql-shell-for-vs-code) | [Oracle](#oracle) | 474K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.mysql-shell-for-vs-code "View on Marketplace") |
 | [**Inkling**](vscode:extension/ms-inkling.ms-inkling) | [ms-inkling](#ms-inkling) | 464K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling "View on Marketplace") |
 | [**Snowflake**](vscode:extension/snowflake.snowflake-vsc) | [snowflake](#snowflake) | 463K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=snowflake.snowflake-vsc "View on Marketplace") |
@@ -2751,11 +2744,11 @@ rating_coverage: 90.3%
 | [**Embedded IDE**](vscode:extension/CL.eide) | [CL](#cl) | 328K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=CL.eide "View on Marketplace") |
 | [**anycode**](vscode:extension/ms-vscode.anycode) | [ms-vscode](#ms-vscode) | 323K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode "View on Marketplace") |
 | [**STM32Cube CMake Support**](vscode:extension/stmicroelectronics.stm32cube-ide-build-cmake) | [stmicroelectronics](#stmicroelectronics) | 321K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-build-cmake "View on Marketplace") |
-| [**CodeQL**](vscode:extension/GitHub.vscode-codeql) | [GitHub](#github) | 318K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql "View on Marketplace") |
-| [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | [Redis](#redis) | 315K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode "View on Marketplace") |
+| [**CodeQL**](vscode:extension/GitHub.vscode-codeql) | [GitHub](#github) | 319K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql "View on Marketplace") |
+| [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | [Redis](#redis) | 316K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode "View on Marketplace") |
 | [**Azure Data Lake Tools**](vscode:extension/usqlextpublisher.usql-vscode-ext) | [usqlextpublisher](#usqlextpublisher) | 312K | ⭐ 2.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext "View on Marketplace") |
-| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | 309K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") |
-| [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | [TheQtCompany](#theqtcompany) | 306K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-core "View on Marketplace") |
+| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | [stmicroelectronics](#stmicroelectronics) | 310K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") |
+| [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | [TheQtCompany](#theqtcompany) | 307K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-core "View on Marketplace") |
 | [**Language Server for Java by Apache NetBeans**](vscode:extension/ASF.apache-netbeans-java) | [ASF](#asf) | 306K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ASF.apache-netbeans-java "View on Marketplace") |
 | [**Bun for Visual Studio Code**](vscode:extension/oven.bun-vscode) | [oven](#oven) | 303K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=oven.bun-vscode "View on Marketplace") |
 | [**STM32Cube Build Analyzer**](vscode:extension/stmicroelectronics.stm32cube-ide-build-analyzer) | [stmicroelectronics](#stmicroelectronics) | 301K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-build-analyzer "View on Marketplace") |
@@ -2773,7 +2766,7 @@ rating_coverage: 90.3%
 | [**Bruno**](vscode:extension/bruno-api-client.bruno) | [bruno-api-client](#bruno-api-client) | 266K | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=bruno-api-client.bruno "View on Marketplace") |
 | [**Azure IoT Edge**](vscode:extension/vsciot-vscode.azure-iot-edge) | [vsciot-vscode](#vsciot-vscode) | 266K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-edge "View on Marketplace") |
 | [**Prisma - Insider**](vscode:extension/Prisma.prisma-insider) | [Prisma](#prisma) | 264K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma-insider "View on Marketplace") |
-| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 243K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
+| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 244K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
 | [**TypeScript Extension Pack**](vscode:extension/loiane.ts-extension-pack) | [loiane](#loiane) | 242K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.ts-extension-pack "View on Marketplace") |
 | [**Relay GraphQL**](vscode:extension/meta.relay) | [meta](#meta) | 239K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.relay "View on Marketplace") |
 | [**MIDL Language Support**](vscode:extension/AlexanderSklarMSFT.midl3-language-server) | [AlexanderSklarMSFT](#alexandersklarmsft) | 236K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=AlexanderSklarMSFT.midl3-language-server "View on Marketplace") |
@@ -2785,7 +2778,7 @@ rating_coverage: 90.3%
 | [**SAP Fiori Tools - Service Modeler**](vscode:extension/SAPSE.sap-ux-service-modeler-extension) | [SAPSE](#sapse) | 219K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPSE.sap-ux-service-modeler-extension "View on Marketplace") |
 | [**ty**](vscode:extension/astral-sh.ty) | [astral-sh](#astral-sh) | 218K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=astral-sh.ty "View on Marketplace") |
 | [**IBM Z Open Editor**](vscode:extension/IBM.zopeneditor) | [IBM](#ibm) | 215K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.zopeneditor "View on Marketplace") |
-| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | 212K | ⭐ 1 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") |
+| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | 213K | ⭐ 1 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") |
 | [**CodeRabbit**](vscode:extension/CodeRabbit.coderabbit-vscode) | [CodeRabbit](#coderabbit) | 205K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodeRabbit.coderabbit-vscode "View on Marketplace") |
 | [**UI5 Language Assistant**](vscode:extension/SAPOSS.vscode-ui5-language-assistant) | [SAPOSS](#saposs) | 203K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPOSS.vscode-ui5-language-assistant "View on Marketplace") |
 | [**Puppet**](vscode:extension/puppet.puppet-vscode) | [puppet](#puppet) | 191K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=puppet.puppet-vscode "View on Marketplace") |
@@ -2801,7 +2794,7 @@ rating_coverage: 90.3%
 | [**Qt Extension Pack**](vscode:extension/TheQtCompany.qt) | [TheQtCompany](#theqtcompany) | 143K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt "View on Marketplace") |
 | [**SSH Client**](vscode:extension/cweijan.vscode-ssh) | [cweijan](#cweijan) | 141K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-ssh "View on Marketplace") |
 | [**MJML Official**](vscode:extension/mjmlio.vscode-mjml) | [mjmlio](#mjmlio) | 133K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=mjmlio.vscode-mjml "View on Marketplace") |
-| [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | 132K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") |
+| [**Buf**](vscode:extension/bufbuild.vscode-buf) | [bufbuild](#bufbuild) | 133K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") |
 | [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | 132K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code "View on Marketplace") |
 | [**Jsonnet Language Server**](vscode:extension/Grafana.vscode-jsonnet) | [Grafana](#grafana) | 131K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Grafana.vscode-jsonnet "View on Marketplace") |
 | [**Avalonia for VSCode**](vscode:extension/AvaloniaTeam.vscode-avalonia) | [AvaloniaTeam](#avaloniateam) | 130K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.vscode-avalonia "View on Marketplace") |
@@ -2851,8 +2844,8 @@ rating_coverage: 90.3%
 | [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | 71K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-vibe-code "View on Marketplace") |
 | [**Chat Copilot**](vscode:extension/cweijan.chat-copilot) | [cweijan](#cweijan) | 70K | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.chat-copilot "View on Marketplace") |
 | [**VEX Robotics**](vscode:extension/VEXRobotics.vexcode) | [VEXRobotics](#vexrobotics) | 70K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexcode "View on Marketplace") |
-| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | 70K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") |
+| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**OpenTofu (official)**](vscode:extension/OpenTofu.vscode-opentofu) | [OpenTofu](#opentofu) | 69K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=OpenTofu.vscode-opentofu "View on Marketplace") |
 | [**Toolchain Support for MPLAB**](vscode:extension/Microchip.toolchains) | [Microchip](#microchip) | 66K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.toolchains "View on Marketplace") |
 | [**VEX Robotics Feedback**](vscode:extension/VEXRobotics.vexfeedback) | [VEXRobotics](#vexrobotics) | 65K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexfeedback "View on Marketplace") |
@@ -2917,12 +2910,12 @@ rating_coverage: 90.3%
 | [**Ember Language Server**](vscode:extension/EmberTooling.vscode-ember) | [EmberTooling](#embertooling) | 40K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.vscode-ember "View on Marketplace") |
 | [**Radon IDE**](vscode:extension/swmansion.react-native-ide) | [swmansion](#swmansion) | 39K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=swmansion.react-native-ide "View on Marketplace") |
 | [**CodeScene**](vscode:extension/CodeScene.codescene-vscode) | [CodeScene](#codescene) | 38K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=CodeScene.codescene-vscode "View on Marketplace") |
-| [**Microsoft Quantum Development Kit (QDK)**](vscode:extension/quantum.qsharp-lang-vscode) | [quantum](#quantum) | 37K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=quantum.qsharp-lang-vscode "View on Marketplace") |
 | [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | 37K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.intellij-server "View on Marketplace") |
+| [**Microsoft Quantum Development Kit (QDK)**](vscode:extension/quantum.qsharp-lang-vscode) | [quantum](#quantum) | 37K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=quantum.qsharp-lang-vscode "View on Marketplace") |
 | [**Vetur Plus**](vscode:extension/cweijan.vetur-plus) | [cweijan](#cweijan) | 37K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vetur-plus "View on Marketplace") |
 | [**HashiCorp Sentinel**](vscode:extension/HashiCorp.sentinel) | [HashiCorp](#hashicorp) | 36K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.sentinel "View on Marketplace") |
 | [**VHDL for Professionals**](vscode:extension/ViDE-Software.v4pvhdlforprofessionals) | [ViDE-Software](#vide-software) | 35K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=ViDE-Software.v4pvhdlforprofessionals "View on Marketplace") |
-| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 34K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
+| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 35K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
 | [**Tooltitude for Go (Golang)**](vscode:extension/tooltitudeteam.tooltitude) | [tooltitudeteam](#tooltitudeteam) | 34K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=tooltitudeteam.tooltitude "View on Marketplace") |
 | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | 34K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=PurecodeAI.purecode-ai "View on Marketplace") |
 | [**HLASM Language Support**](vscode:extension/broadcomMFD.hlasm-language-support) | [broadcomMFD](#broadcommfd) | 34K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.hlasm-language-support "View on Marketplace") |
@@ -2941,7 +2934,7 @@ rating_coverage: 90.3%
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
 | [**GitLens — Git supercharged**](vscode:extension/eamodio.gitlens) | [eamodio](#eamodio) | 54.4M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**Git Blame**](vscode:extension/solomonkinard.git-blame) | [solomonkinard](#solomonkinard) | 256K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=solomonkinard.git-blame "View on Marketplace") |
 | [**DVC (deprecated)**](vscode:extension/Iterative.dvc) | [Iterative](#iterative) | 89K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Iterative.dvc "View on Marketplace") |
 | [**GitLive**](vscode:extension/TeamHub.teamhub) | [TeamHub](#teamhub) | 76K | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=TeamHub.teamhub "View on Marketplace") |
@@ -2976,7 +2969,7 @@ rating_coverage: 90.3%
 | [**Kubernetes**](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | 7.7M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools "View on Marketplace") |
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | 7.3M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode "View on Marketplace") |
 | [**Composer**](vscode:extension/DEVSENSE.composer-php-vscode) | [DEVSENSE](#devsense) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.composer-php-vscode "View on Marketplace") |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.8M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
 | [**Cline**](vscode:extension/saoudrizwan.claude-dev) | [saoudrizwan](#saoudrizwan) | 6.2M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev "View on Marketplace") |
 | [**IntelliPHP - AI Suggestions for PHP**](vscode:extension/DEVSENSE.intelli-php-vscode) | [DEVSENSE](#devsense) | 6.2M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.intelli-php-vscode "View on Marketplace") |
 | [**Continue - open-source AI code agent**](vscode:extension/Continue.continue) | [Continue](#continue) | 4.7M | ⭐ 3.1 | [🌐](https://marketplace.visualstudio.com/items?itemName=Continue.continue "View on Marketplace") |
@@ -2989,26 +2982,26 @@ rating_coverage: 90.3%
 | [**TRAE AI: Coding Assistant**](vscode:extension/MarsCode.marscode-extension) | [MarsCode](#marscode) | 2.1M | ⭐ 3.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=MarsCode.marscode-extension "View on Marketplace") |
 | [**Ruby LSP**](vscode:extension/Shopify.ruby-lsp) | [Shopify](#shopify) | 2M | ⭐ 2.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-lsp "View on Marketplace") |
 | [**Rust (deprecated)**](vscode:extension/rust-lang.rust) | [rust-lang](#rust-lang) | 1.9M | ⭐ 2.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust "View on Marketplace") |
-| [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | [espressif](#espressif) | 1.8M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension "View on Marketplace") |
 | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | 1.8M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code "View on Marketplace") |
+| [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | [espressif](#espressif) | 1.8M | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension "View on Marketplace") |
 | [**OpenAPI (Swagger) Editor**](vscode:extension/42Crunch.vscode-openapi) | [42Crunch](#42crunch) | 1.7M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=42Crunch.vscode-openapi "View on Marketplace") |
 | [**.NET Extension Pack**](vscode:extension/ms-dotnettools.vscode-dotnet-pack) | [ms-dotnettools](#ms-dotnettools) | 1.6M | ⭐ 3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack "View on Marketplace") |
 | [**Azure Resource Manager (ARM) Tools**](vscode:extension/msazurermtools.azurerm-vscode-tools) | [msazurermtools](#msazurermtools) | 1.5M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools "View on Marketplace") |
 | [**Julia**](vscode:extension/julialang.language-julia) | [julialang](#julialang) | 1.1M | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia "View on Marketplace") |
 | [**Oracle SQL Developer for VSCode**](vscode:extension/Oracle.sql-developer) | [Oracle](#oracle) | 1.1M | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.sql-developer "View on Marketplace") |
-| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 951K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 912K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
+| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 952K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | [sourcegraph](#sourcegraph) | 913K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") |
 | [**MATLAB**](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | 840K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab "View on Marketplace") |
 | [**px to rem & rpx & vw (cssrem)**](vscode:extension/cipchk.cssrem) | [cipchk](#cipchk) | 826K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=cipchk.cssrem "View on Marketplace") |
 | [**reStructuredText**](vscode:extension/lextudio.restructuredtext) | [lextudio](#lextudio) | 796K | ⭐ 2.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext "View on Marketplace") |
 | [**Augment: Coding Agent Built for Large, Complex Codebases**](vscode:extension/augment.vscode-augment) | [augment](#augment) | 788K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment "View on Marketplace") |
 | [**Modern Fortran**](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | 640K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
 | [**Salesforce Apex Language Server (Typescript)**](vscode:extension/salesforce.apex-language-server-extension) | [salesforce](#salesforce) | 601K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.apex-language-server-extension "View on Marketplace") |
 | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | 582K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
 | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | 564K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
 | [**AL Language extension for Microsoft Dynamics 365 Business Central**](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | 555K | ⭐ 4.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**Microsoft 365 Agents Toolkit**](vscode:extension/TeamsDevApp.ms-teams-vscode-extension) | [TeamsDevApp](#teamsdevapp) | 533K | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension "View on Marketplace") |
 | [**Cordova Tools**](vscode:extension/msjsdiag.cordova-tools) | [msjsdiag](#msjsdiag) | 528K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=msjsdiag.cordova-tools "View on Marketplace") |
 | [**learn-yaml**](vscode:extension/docsmsft.docs-yaml) | [docsmsft](#docsmsft) | 507K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml "View on Marketplace") |
@@ -3022,11 +3015,11 @@ rating_coverage: 90.3%
 | [**Essential ASP.NET Core Snippets**](vscode:extension/doggy8088.netcore-snippets) | [doggy8088](#doggy8088) | 383K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=doggy8088.netcore-snippets "View on Marketplace") |
 | [**IBM Db2 for z/OS Developer Extension**](vscode:extension/IBM.db2forzosdeveloperextension) | [IBM](#ibm) | 347K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.db2forzosdeveloperextension "View on Marketplace") |
 | [**Embedded IDE**](vscode:extension/CL.eide) | [CL](#cl) | 328K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=CL.eide "View on Marketplace") |
-| [**Raspberry Pi Pico**](vscode:extension/raspberry-pi.raspberry-pi-pico) | [raspberry-pi](#raspberry-pi) | 312K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico "View on Marketplace") |
+| [**Raspberry Pi Pico**](vscode:extension/raspberry-pi.raspberry-pi-pico) | [raspberry-pi](#raspberry-pi) | 313K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico "View on Marketplace") |
 | [**AutoHotkey Plus (AHK V1)**](vscode:extension/cweijan.vscode-autohotkey-plus) | [cweijan](#cweijan) | 269K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-autohotkey-plus "View on Marketplace") |
 | [**learn-preview**](vscode:extension/docsmsft.docs-preview) | [docsmsft](#docsmsft) | 267K | ⭐ 3.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-preview "View on Marketplace") |
 | [**Bruno**](vscode:extension/bruno-api-client.bruno) | [bruno-api-client](#bruno-api-client) | 266K | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=bruno-api-client.bruno "View on Marketplace") |
-| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 243K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
+| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | [TheQtCompany](#theqtcompany) | 244K | ⭐ 2 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") |
 | [**Angular Extension Pack**](vscode:extension/doggy8088.angular-extension-pack) | [doggy8088](#doggy8088) | 235K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=doggy8088.angular-extension-pack "View on Marketplace") |
 | [**SAP Fiori Tools - Application Modeler**](vscode:extension/SAPSE.sap-ux-application-modeler-extension) | [SAPSE](#sapse) | 227K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPSE.sap-ux-application-modeler-extension "View on Marketplace") |
 | [**SAP Fiori Tools - XML Annotation Language Server**](vscode:extension/SAPSE.sap-ux-annotation-modeler-extension) | [SAPSE](#sapse) | 225K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPSE.sap-ux-annotation-modeler-extension "View on Marketplace") |
@@ -3034,7 +3027,7 @@ rating_coverage: 90.3%
 | [**SAP Fiori Tools - Guided Development**](vscode:extension/SAPSE.sap-ux-help-extension) | [SAPSE](#sapse) | 221K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPSE.sap-ux-help-extension "View on Marketplace") |
 | [**SAP Fiori Tools - Service Modeler**](vscode:extension/SAPSE.sap-ux-service-modeler-extension) | [SAPSE](#sapse) | 219K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=SAPSE.sap-ux-service-modeler-extension "View on Marketplace") |
 | [**IBM Z Open Editor**](vscode:extension/IBM.zopeneditor) | [IBM](#ibm) | 215K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.zopeneditor "View on Marketplace") |
-| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | 212K | ⭐ 1 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") |
+| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | [TheQtCompany](#theqtcompany) | 213K | ⭐ 1 | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") |
 | [**Puppet**](vscode:extension/puppet.puppet-vscode) | [puppet](#puppet) | 191K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=puppet.puppet-vscode "View on Marketplace") |
 | [**Stripe**](vscode:extension/Stripe.vscode-stripe) | [Stripe](#stripe) | 175K | ⭐ 2.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Stripe.vscode-stripe "View on Marketplace") |
 | [**Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more**](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | 162K | ⭐ 4.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ZencoderAI.zencoder "View on Marketplace") |
@@ -3056,8 +3049,8 @@ rating_coverage: 90.3%
 | [**ESP-IDF WEB**](vscode:extension/espressif.esp-idf-web) | [espressif](#espressif) | 79K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-web "View on Marketplace") |
 | [**JSDoc Generator**](vscode:extension/crystal-spider.jsdoc-generator) | [crystal-spider](#crystal-spider) | 76K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=crystal-spider.jsdoc-generator "View on Marketplace") |
 | [**Splunk Extension**](vscode:extension/Splunk.splunk) | [Splunk](#splunk) | 72K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk "View on Marketplace") |
-| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | 70K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") |
+| [**DVT IDE for Verilog/SystemVerilog/VHDL/e Language/PSS**](vscode:extension/amiq.dvt) | [amiq](#amiq) | 70K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=amiq.dvt "View on Marketplace") |
 | [**1Password**](vscode:extension/1Password.op-vscode) | [1Password](#1password) | 66K | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=1Password.op-vscode "View on Marketplace") |
 | [**Kombai - Your AI design engineer**](vscode:extension/Kombai.kombai) | [Kombai](#kombai) | 64K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Kombai.kombai "View on Marketplace") |
 | [**Rocket COBOL**](vscode:extension/RocketSoftware.rocket-cobol) | [RocketSoftware](#rocketsoftware) | 64K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-cobol "View on Marketplace") |
@@ -3090,7 +3083,7 @@ rating_coverage: 90.3%
 | [**Tekton Pipelines**](vscode:extension/redhat.vscode-tekton-pipelines) | [redhat](#redhat) | 40K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-tekton-pipelines "View on Marketplace") |
 | [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | 37K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.intellij-server "View on Marketplace") |
 | [**Telerik UI for Blazor Productivity Tools**](vscode:extension/TelerikInc.blazortemplatewizard) | [TelerikInc](#telerikinc) | 35K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TelerikInc.blazortemplatewizard "View on Marketplace") |
-| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 34K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
+| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | 35K | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
 | [**Purecode AI - AI Coding Agent for Legacy Codebases**](vscode:extension/PurecodeAI.purecode-ai) | [PurecodeAI](#purecodeai) | 34K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=PurecodeAI.purecode-ai "View on Marketplace") |
 | [**HLASM Language Support**](vscode:extension/broadcomMFD.hlasm-language-support) | [broadcomMFD](#broadcommfd) | 34K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.hlasm-language-support "View on Marketplace") |
 | [**Telerik UI for ASP.NET Core Productivity Tools**](vscode:extension/TelerikInc.aspnetcoretemplatewizard) | [TelerikInc](#telerikinc) | 34K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=TelerikInc.aspnetcoretemplatewizard "View on Marketplace") |
@@ -3115,7 +3108,7 @@ rating_coverage: 90.3%
 | [**Thunder Client**](vscode:extension/rangav.vscode-thunder-client) | [rangav](#rangav) | 7.8M | ⭐ 2.3 | [🌐](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client "View on Marketplace") |
 | [**PlatformIO IDE**](vscode:extension/platformio.platformio-ide) | [platformio](#platformio) | 7.6M | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide "View on Marketplace") |
 | [**PHP**](vscode:extension/DEVSENSE.phptools-vscode) | [DEVSENSE](#devsense) | 7.3M | ⭐ 4 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode "View on Marketplace") |
-| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.8M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
+| [**Java**](vscode:extension/Oracle.oracle-java) | [Oracle](#oracle) | 6.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") |
 | [**PHP Profiler**](vscode:extension/DEVSENSE.profiler-php-vscode) | [DEVSENSE](#devsense) | 6.8M | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=DEVSENSE.profiler-php-vscode "View on Marketplace") |
 | [**Cline**](vscode:extension/saoudrizwan.claude-dev) | [saoudrizwan](#saoudrizwan) | 6.2M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev "View on Marketplace") |
 | [**Quokka.js**](vscode:extension/WallabyJs.quokka-vscode) | [WallabyJs](#wallabyjs) | 4.5M | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode "View on Marketplace") |
@@ -3127,20 +3120,20 @@ rating_coverage: 90.3%
 | [**Kilo Code: AI Coding Agent and Copilot**](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | 1.8M | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code "View on Marketplace") |
 | [**OpenAPI (Swagger) Editor**](vscode:extension/42Crunch.vscode-openapi) | [42Crunch](#42crunch) | 1.7M | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=42Crunch.vscode-openapi "View on Marketplace") |
 | [**Bito AI Code Reviews**](vscode:extension/Bito.Bito) | [Bito](#bito) | 956K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Bito.Bito "View on Marketplace") |
-| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 951K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
+| [**Swift**](vscode:extension/swiftlang.swift-vscode) | [swiftlang](#swiftlang) | 952K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") |
 | [**Salesforce Code Analyzer**](vscode:extension/salesforce.sfdx-code-analyzer-vscode) | [salesforce](#salesforce) | 908K | ⭐ 3.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.sfdx-code-analyzer-vscode "View on Marketplace") |
 | [**Azure Load Testing**](vscode:extension/ms-azure-load-testing.microsoft-testing) | [ms-azure-load-testing](#ms-azure-load-testing) | 845K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing "View on Marketplace") |
 | [**Fitten Code: Fitten Code: Faster and Better AI Assistant**](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | 812K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 612K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | [AndrePimenta](#andrepimenta) | 613K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") |
 | [**Go Nightly**](vscode:extension/golang.go-nightly) | [golang](#golang) | 582K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
 | [**Power User for dbt**](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | 564K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**Cucumber**](vscode:extension/CucumberOpen.cucumber-official) | [CucumberOpen](#cucumberopen) | 480K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=CucumberOpen.cucumber-official "View on Marketplace") |
 | [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | [d-biehl](#d-biehl) | 423K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=d-biehl.robotcode "View on Marketplace") |
 | [**Wallaby.js**](vscode:extension/WallabyJs.wallaby-vscode) | [WallabyJs](#wallabyjs) | 346K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.wallaby-vscode "View on Marketplace") |
 | [**Language Server for Java by Apache NetBeans**](vscode:extension/ASF.apache-netbeans-java) | [ASF](#asf) | 306K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ASF.apache-netbeans-java "View on Marketplace") |
 | [**Bun for Visual Studio Code**](vscode:extension/oven.bun-vscode) | [oven](#oven) | 303K | ⭐ 4.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=oven.bun-vscode "View on Marketplace") |
-| [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | [ms-vscode](#ms-vscode) | 299K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner "View on Marketplace") |
+| [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | [ms-vscode](#ms-vscode) | 300K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner "View on Marketplace") |
 | [**Bruno**](vscode:extension/bruno-api-client.bruno) | [bruno-api-client](#bruno-api-client) | 266K | ⭐ 3.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=bruno-api-client.bruno "View on Marketplace") |
 | [**Calva: Clojure & ClojureScript Interactive Programming**](vscode:extension/betterthantomorrow.calva) | [betterthantomorrow](#betterthantomorrow) | 233K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva "View on Marketplace") |
 | [**Parallels Desktop**](vscode:extension/ParallelsDesktop.parallels-desktop) | [ParallelsDesktop](#parallelsdesktop) | 204K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ParallelsDesktop.parallels-desktop "View on Marketplace") |
@@ -3183,7 +3176,7 @@ rating_coverage: 90.3%
 
 | Extension | Publisher | Installs | Rating | Links |
 |-----------|-----------|:--------:|:------:|:-----:|
-| [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | [ms-vscode](#ms-vscode) | 62.3M | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes "View on Marketplace") |
+| [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | [ms-vscode](#ms-vscode) | 62.4M | ⭐ 3.5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes "View on Marketplace") |
 | [**vscode-icons**](vscode:extension/vscode-icons-team.vscode-icons) | [vscode-icons-team](#vscode-icons-team) | 24.9M | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons "View on Marketplace") |
 | [**PowerShell**](vscode:extension/ms-vscode.PowerShell) | [ms-vscode](#ms-vscode) | 23.3M | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell "View on Marketplace") |
 | [**GitHub Theme**](vscode:extension/GitHub.github-vscode-theme) | [GitHub](#github) | 20.9M | ⭐ 4.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme "View on Marketplace") |
@@ -3238,15 +3231,15 @@ rating_coverage: 90.3%
 | [**Jupyter PowerToys**](vscode:extension/ms-toolsai.vscode-jupyter-powertoys) | [ms-toolsai](#ms-toolsai) | 1M | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-powertoys "View on Marketplace") |
 | [**JSON Crack**](vscode:extension/AykutSarac.jsoncrack-vscode) | [AykutSarac](#aykutsarac) | 803K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=AykutSarac.jsoncrack-vscode "View on Marketplace") |
 | [**Dependi**](vscode:extension/fill-labs.dependi) | [fill-labs](#fill-labs) | 801K | ⭐ 4.4 | [🌐](https://marketplace.visualstudio.com/items?itemName=fill-labs.dependi "View on Marketplace") |
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | 540K | ⭐ 3.2 | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | [**MySQL Shell for VS Code**](vscode:extension/Oracle.mysql-shell-for-vs-code) | [Oracle](#oracle) | 474K | ⭐ 3.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.mysql-shell-for-vs-code "View on Marketplace") |
 | [**Luna Paint — Image Editor**](vscode:extension/Tyriar.luna-paint) | [Tyriar](#tyriar) | 348K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=Tyriar.luna-paint "View on Marketplace") |
-| [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | [Redis](#redis) | 315K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode "View on Marketplace") |
+| [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | [Redis](#redis) | 316K | ⭐ 3.6 | [🌐](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode "View on Marketplace") |
 | [**DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more**](vscode:extension/DBCode.dbcode) | [DBCode](#dbcode) | 244K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode "View on Marketplace") |
 | [**ERD Editor**](vscode:extension/dineug.vuerd-vscode) | [dineug](#dineug) | 200K | ⭐ 4.8 | [🌐](https://marketplace.visualstudio.com/items?itemName=dineug.vuerd-vscode "View on Marketplace") |
 | [**JSON Debug Visualizer**](vscode:extension/TimHeuer.jsondbg) | [TimHeuer](#timheuer) | 189K | — | [🌐](https://marketplace.visualstudio.com/items?itemName=TimHeuer.jsondbg "View on Marketplace") |
 | [**Excel**](vscode:extension/cweijan.vscode-excel) | [cweijan](#cweijan) | 174K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-excel "View on Marketplace") |
-| [**Metadata Visualizer**](vscode:extension/salesforce.salesforcedx-metadata-visualizer-vscode) | [salesforce](#salesforce) | 173K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-metadata-visualizer-vscode "View on Marketplace") |
+| [**Metadata Visualizer**](vscode:extension/salesforce.salesforcedx-metadata-visualizer-vscode) | [salesforce](#salesforce) | 174K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-metadata-visualizer-vscode "View on Marketplace") |
 | [**SandDance for VSCode**](vscode:extension/msrvida.vscode-sanddance) | [msrvida](#msrvida) | 153K | ⭐ 4.7 | [🌐](https://marketplace.visualstudio.com/items?itemName=msrvida.vscode-sanddance "View on Marketplace") |
 | [**Typora**](vscode:extension/cweijan.vscode-typora) | [cweijan](#cweijan) | 149K | ⭐ 4.9 | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-typora "View on Marketplace") |
 | [**vscode-mermAId**](vscode:extension/ms-vscode.copilot-mermaid-diagram) | [ms-vscode](#ms-vscode) | 115K | ⭐ 5 | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.copilot-mermaid-diagram "View on Marketplace") |
@@ -3280,7 +3273,7 @@ rating_coverage: 90.3%
 > **Alphabetical listing by extension identifier** — use with Marketplace `@id:publisher.extension`
 
 <details>
-<summary><strong>📂 Click to expand all 782 identifiers (A–Z)</strong></summary>
+<summary><strong>📂 Click to expand all 781 identifiers (A–Z)</strong></summary>
 
 | # | Identifier | Name | Publisher | Links |
 |--:|------------|------|-----------|:-----:|
@@ -3454,209 +3447,209 @@ rating_coverage: 90.3%
 | 168 | `expo.vscode-expo-tools` | [Expo Tools](vscode:extension/expo.vscode-expo-tools) | [expo](#expo) | [🌐](https://marketplace.visualstudio.com/items?itemName=expo.vscode-expo-tools "View on Marketplace") |
 | 169 | `fabric.vscode-fabric` | [Microsoft Fabric](vscode:extension/fabric.vscode-fabric) | [fabric](#fabric) | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric "View on Marketplace") |
 | 170 | `fabric.vscode-fabric-mcp-server` | [Microsoft Fabric MCP Server](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") |
-| 171 | `fabric.vscode-fabric-mcp-server` | [Microsoft Fabric MCP Server](vscode:extension/fabric.vscode-fabric-mcp-server) | [fabric](#fabric) | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") |
-| 172 | `FastAPILabs.fastapi-vscode` | [FastAPI Extension](vscode:extension/FastAPILabs.fastapi-vscode) | [FastAPILabs](#fastapilabs) | [🌐](https://marketplace.visualstudio.com/items?itemName=FastAPILabs.fastapi-vscode "View on Marketplace") |
-| 173 | `figma.figma-vscode-extension` | [Figma for VS Code](vscode:extension/figma.figma-vscode-extension) | [figma](#figma) | [🌐](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension "View on Marketplace") |
-| 174 | `fill-labs.dependi` | [Dependi](vscode:extension/fill-labs.dependi) | [fill-labs](#fill-labs) | [🌐](https://marketplace.visualstudio.com/items?itemName=fill-labs.dependi "View on Marketplace") |
-| 175 | `financialforce.lana` | [Apex Log Analyzer](vscode:extension/financialforce.lana) | [financialforce](#financialforce) | [🌐](https://marketplace.visualstudio.com/items?itemName=financialforce.lana "View on Marketplace") |
-| 176 | `firefox-devtools.vscode-firefox-debug` | [Debugger for Firefox](vscode:extension/firefox-devtools.vscode-firefox-debug) | [firefox-devtools](#firefox-devtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=firefox-devtools.vscode-firefox-debug "View on Marketplace") |
-| 177 | `FittenTech.Fitten-Code` | [Fitten Code: Fitten Code: Faster and Better AI Assistant](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
-| 178 | `FlutterFlow.flutterflow-custom-code-editor` | [FlutterFlow: Custom Code Editor](vscode:extension/FlutterFlow.flutterflow-custom-code-editor) | [FlutterFlow](#flutterflow) | [🌐](https://marketplace.visualstudio.com/items?itemName=FlutterFlow.flutterflow-custom-code-editor "View on Marketplace") |
-| 179 | `Fooxly.workspace` | [Workspace](vscode:extension/Fooxly.workspace) | [Fooxly](#fooxly) | [🌐](https://marketplace.visualstudio.com/items?itemName=Fooxly.workspace "View on Marketplace") |
-| 180 | `fortran-lang.linter-gfortran` | [Modern Fortran](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
-| 181 | `Fr43nk.seito-openfile` | [Open file](vscode:extension/Fr43nk.seito-openfile) | [Fr43nk](#fr43nk) | [🌐](https://marketplace.visualstudio.com/items?itemName=Fr43nk.seito-openfile "View on Marketplace") |
-| 182 | `gamunu.vscode-yarn` | [yarn](vscode:extension/gamunu.vscode-yarn) | [gamunu](#gamunu) | [🌐](https://marketplace.visualstudio.com/items?itemName=gamunu.vscode-yarn "View on Marketplace") |
-| 183 | `GerhardBrueckl.fabricstudio` | [Fabric Studio](vscode:extension/GerhardBrueckl.fabricstudio) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.fabricstudio "View on Marketplace") |
-| 184 | `GerhardBrueckl.onelake-vscode` | [OneLake VSCode](vscode:extension/GerhardBrueckl.onelake-vscode) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.onelake-vscode "View on Marketplace") |
-| 185 | `GerhardBrueckl.powerbi-vscode` | [Power BI Studio](vscode:extension/GerhardBrueckl.powerbi-vscode) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode "View on Marketplace") |
-| 186 | `GerhardBrueckl.powerbi-vscode-extensionpack` | [Power BI VSCode Extension Pack](vscode:extension/GerhardBrueckl.powerbi-vscode-extensionpack) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode-extensionpack "View on Marketplace") |
-| 187 | `GitHub.classroom` | [GitHub Classroom](vscode:extension/GitHub.classroom) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.classroom "View on Marketplace") |
-| 188 | `GitHub.codespaces` | [GitHub Codespaces](vscode:extension/GitHub.codespaces) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces "View on Marketplace") |
-| 189 | `GitHub.copilot` | [GitHub Copilot](vscode:extension/GitHub.copilot) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot "View on Marketplace") |
-| 190 | `GitHub.copilot-chat` | [GitHub Copilot Chat](vscode:extension/GitHub.copilot-chat) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat "View on Marketplace") |
-| 191 | `GitHub.copilot-workspace` | [GitHub Copilot Workspace](vscode:extension/GitHub.copilot-workspace) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-workspace "View on Marketplace") |
-| 192 | `GitHub.github-vscode-theme` | [GitHub Theme](vscode:extension/GitHub.github-vscode-theme) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme "View on Marketplace") |
-| 193 | `GitHub.remotehub` | [GitHub Repositories](vscode:extension/GitHub.remotehub) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub "View on Marketplace") |
-| 194 | `GitHub.vscode-codeql` | [CodeQL](vscode:extension/GitHub.vscode-codeql) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql "View on Marketplace") |
-| 195 | `GitHub.vscode-github-actions` | [GitHub Actions](vscode:extension/GitHub.vscode-github-actions) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions "View on Marketplace") |
-| 196 | `GitHub.vscode-pull-request-github` | [GitHub Pull Requests](vscode:extension/GitHub.vscode-pull-request-github) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github "View on Marketplace") |
-| 197 | `GitLab.gitlab-workflow` | [GitLab](vscode:extension/GitLab.gitlab-workflow) | [GitLab](#gitlab) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitLab.gitlab-workflow "View on Marketplace") |
-| 198 | `gitpod.gitpod-desktop` | [Gitpod Classic](vscode:extension/gitpod.gitpod-desktop) | [gitpod](#gitpod) | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-desktop "View on Marketplace") |
-| 199 | `gitpod.gitpod-remote-ssh` | [Gitpod Classic Remote](vscode:extension/gitpod.gitpod-remote-ssh) | [gitpod](#gitpod) | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-remote-ssh "View on Marketplace") |
-| 200 | `gitpod.gitpod-theme` | [Gitpod Theme](vscode:extension/gitpod.gitpod-theme) | [gitpod](#gitpod) | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-theme "View on Marketplace") |
-| 201 | `GoCodeo.gocodeo` | [GoCodeo: Best of Cursor and Lovable, Combined](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") |
-| 202 | `golang.Go` | [Go](vscode:extension/golang.Go) | [golang](#golang) | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.Go "View on Marketplace") |
-| 203 | `golang.go-nightly` | [Go Nightly](vscode:extension/golang.go-nightly) | [golang](#golang) | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
-| 204 | `Google.arb-editor` | [ARB Editor](vscode:extension/Google.arb-editor) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.arb-editor "View on Marketplace") |
-| 205 | `Google.colab` | [Colab](vscode:extension/Google.colab) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
-| 206 | `Google.gemini-cli-vscode-ide-companion` | [Gemini CLI Companion](vscode:extension/Google.gemini-cli-vscode-ide-companion) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.gemini-cli-vscode-ide-companion "View on Marketplace") |
-| 207 | `Google.geminicodeassist` | [Gemini Code Assist](vscode:extension/Google.geminicodeassist) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist "View on Marketplace") |
-| 208 | `Google.google-antigravity` | [Google Antigravity](vscode:extension/Google.google-antigravity) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity "View on Marketplace") |
-| 209 | `GoogleCloudTools.cloudcode` | [Google Cloud Code](vscode:extension/GoogleCloudTools.cloudcode) | [GoogleCloudTools](#googlecloudtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode "View on Marketplace") |
-| 210 | `GoogleCloudTools.datacloud` | [Google Cloud Data Agent Kit](vscode:extension/GoogleCloudTools.datacloud) | [GoogleCloudTools](#googlecloudtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.datacloud "View on Marketplace") |
-| 211 | `GoogleCloudTools.firebase-dataconnect-vscode` | [Firebase SQL Connect](vscode:extension/GoogleCloudTools.firebase-dataconnect-vscode) | [GoogleCloudTools](#googlecloudtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.firebase-dataconnect-vscode "View on Marketplace") |
-| 212 | `Grafana.vscode-jsonnet` | [Jsonnet Language Server](vscode:extension/Grafana.vscode-jsonnet) | [Grafana](#grafana) | [🌐](https://marketplace.visualstudio.com/items?itemName=Grafana.vscode-jsonnet "View on Marketplace") |
-| 213 | `Graphite.gti-vscode` | [Graphite: visual Git for stacked PRs](vscode:extension/Graphite.gti-vscode) | [Graphite](#graphite) | [🌐](https://marketplace.visualstudio.com/items?itemName=Graphite.gti-vscode "View on Marketplace") |
-| 214 | `GraphQL.vscode-graphql` | [GraphQL: Language Feature Support](vscode:extension/GraphQL.vscode-graphql) | [GraphQL](#graphql) | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql "View on Marketplace") |
-| 215 | `GraphQL.vscode-graphql-execution` | [GraphQL: Inline Operation Execution](vscode:extension/GraphQL.vscode-graphql-execution) | [GraphQL](#graphql) | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-execution "View on Marketplace") |
-| 216 | `GraphQL.vscode-graphql-syntax` | [GraphQL: Syntax Highlighting](vscode:extension/GraphQL.vscode-graphql-syntax) | [GraphQL](#graphql) | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-syntax "View on Marketplace") |
-| 217 | `HashiCorp.HCL` | [HashiCorp HCL](vscode:extension/HashiCorp.HCL) | [HashiCorp](#hashicorp) | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.HCL "View on Marketplace") |
-| 218 | `HashiCorp.sentinel` | [HashiCorp Sentinel](vscode:extension/HashiCorp.sentinel) | [HashiCorp](#hashicorp) | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.sentinel "View on Marketplace") |
-| 219 | `HashiCorp.terraform` | [HashiCorp Terraform](vscode:extension/HashiCorp.terraform) | [HashiCorp](#hashicorp) | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") |
-| 220 | `hediet.debug-visualizer` | [Debug Visualizer](vscode:extension/hediet.debug-visualizer) | [hediet](#hediet) | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.debug-visualizer "View on Marketplace") |
-| 221 | `hediet.vscode-drawio` | [Draw.io Integration](vscode:extension/hediet.vscode-drawio) | [hediet](#hediet) | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio "View on Marketplace") |
-| 222 | `hediet.vscode-drawio-insiders-build` | [Draw.io Integration - Insiders Build](vscode:extension/hediet.vscode-drawio-insiders-build) | [hediet](#hediet) | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio-insiders-build "View on Marketplace") |
-| 223 | `hex-ci.stylelint-plus` | [stylelint-plus](vscode:extension/hex-ci.stylelint-plus) | [hex-ci](#hex-ci) | [🌐](https://marketplace.visualstudio.com/items?itemName=hex-ci.stylelint-plus "View on Marketplace") |
-| 224 | `html-validate.vscode-html-validate` | [HTML-validate](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | [🌐](https://marketplace.visualstudio.com/items?itemName=html-validate.vscode-html-validate "View on Marketplace") |
-| 225 | `HTMLHint.vscode-htmlhint` | [HTMLHint](vscode:extension/HTMLHint.vscode-htmlhint) | [HTMLHint](#htmlhint) | [🌐](https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint "View on Marketplace") |
-| 226 | `HuggingFace.huggingface-vscode` | [llm-vscode](vscode:extension/HuggingFace.huggingface-vscode) | [HuggingFace](#huggingface) | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode "View on Marketplace") |
-| 227 | `HuggingFace.huggingface-vscode-chat` | [Hugging Face Provider for GitHub Copilot Chat](vscode:extension/HuggingFace.huggingface-vscode-chat) | [HuggingFace](#huggingface) | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode-chat "View on Marketplace") |
-| 228 | `iarsystems.iar-build` | [IAR Build](vscode:extension/iarsystems.iar-build) | [iarsystems](#iarsystems) | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-build "View on Marketplace") |
-| 229 | `iarsystems.iar-debug` | [IAR C-SPY Debug](vscode:extension/iarsystems.iar-debug) | [iarsystems](#iarsystems) | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-debug "View on Marketplace") |
-| 230 | `IBM.db2forzosdeveloperextension` | [IBM Db2 for z/OS Developer Extension](vscode:extension/IBM.db2forzosdeveloperextension) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.db2forzosdeveloperextension "View on Marketplace") |
-| 231 | `IBM.ibm-developer` | [IBM Cloud CLI](vscode:extension/IBM.ibm-developer) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.ibm-developer "View on Marketplace") |
-| 232 | `IBM.ibmcloud-account` | [IBM Cloud Account](vscode:extension/IBM.ibmcloud-account) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.ibmcloud-account "View on Marketplace") |
-| 233 | `IBM.ibmidebug` | [IBM i Debug](vscode:extension/IBM.ibmidebug) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.ibmidebug "View on Marketplace") |
-| 234 | `IBM.output-colorizer` | [Output Colorizer](vscode:extension/IBM.output-colorizer) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer "View on Marketplace") |
-| 235 | `IBM.vscode-clle` | [CL](vscode:extension/IBM.vscode-clle) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-clle "View on Marketplace") |
-| 236 | `IBM.vscode-ibmi-projectexplorer` | [IBM i Project Explorer](vscode:extension/IBM.vscode-ibmi-projectexplorer) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-ibmi-projectexplorer "View on Marketplace") |
-| 237 | `IBM.wca-core` | [watsonx Code Assistant](vscode:extension/IBM.wca-core) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.wca-core "View on Marketplace") |
-| 238 | `IBM.XMLLanguageSupport` | [[Deprecated] XML Language Support](vscode:extension/IBM.XMLLanguageSupport) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.XMLLanguageSupport "View on Marketplace") |
-| 239 | `IBM.zopeneditor` | [IBM Z Open Editor](vscode:extension/IBM.zopeneditor) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.zopeneditor "View on Marketplace") |
-| 240 | `IDL.idl-for-vscode` | [IDL for VSCode](vscode:extension/IDL.idl-for-vscode) | [IDL](#idl) | [🌐](https://marketplace.visualstudio.com/items?itemName=IDL.idl-for-vscode "View on Marketplace") |
-| 241 | `imgildev.vscode-auto-barrel` | [Auto Barrel for VSCode](vscode:extension/imgildev.vscode-auto-barrel) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-auto-barrel "View on Marketplace") |
-| 242 | `imgildev.vscode-json-flow` | [JSON Flow - Graph Explorer](vscode:extension/imgildev.vscode-json-flow) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-json-flow "View on Marketplace") |
-| 243 | `imgildev.vscode-mustache-snippets` | [Mustache Templates - Syntax Highlighting, Snippets & Autocomplete](vscode:extension/imgildev.vscode-mustache-snippets) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-mustache-snippets "View on Marketplace") |
-| 244 | `imgildev.vscode-nestjs-generator` | [NestJS File Generator - NestJS Tools Collection](vscode:extension/imgildev.vscode-nestjs-generator) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-generator "View on Marketplace") |
-| 245 | `imgildev.vscode-nestjs-snippets-extension` | [NestJS Snippets - NestJS Tools Collection](vscode:extension/imgildev.vscode-nestjs-snippets-extension) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-snippets-extension "View on Marketplace") |
-| 246 | `imgildev.vscode-nextjs-generator` | [T3 Stack / Next.js / React File Generator](vscode:extension/imgildev.vscode-nextjs-generator) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nextjs-generator "View on Marketplace") |
-| 247 | `Infracost.infracost` | [Infracost](vscode:extension/Infracost.infracost) | [Infracost](#infracost) | [🌐](https://marketplace.visualstudio.com/items?itemName=Infracost.infracost "View on Marketplace") |
-| 248 | `innoverio.vscode-dbt-power-user` | [Power User for dbt](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
-| 249 | `intersystems.language-server` | [InterSystems Language Server](vscode:extension/intersystems.language-server) | [intersystems](#intersystems) | [🌐](https://marketplace.visualstudio.com/items?itemName=intersystems.language-server "View on Marketplace") |
-| 250 | `ionic.ionic` | [Ionic](vscode:extension/ionic.ionic) | [ionic](#ionic) | [🌐](https://marketplace.visualstudio.com/items?itemName=ionic.ionic "View on Marketplace") |
-| 251 | `Iterative.dvc` | [DVC (deprecated)](vscode:extension/Iterative.dvc) | [Iterative](#iterative) | [🌐](https://marketplace.visualstudio.com/items?itemName=Iterative.dvc "View on Marketplace") |
-| 252 | `iulian-radu-at.find-unused-exports` | [Find unused exports](vscode:extension/iulian-radu-at.find-unused-exports) | [iulian-radu-at](#iulian-radu-at) | [🌐](https://marketplace.visualstudio.com/items?itemName=iulian-radu-at.find-unused-exports "View on Marketplace") |
-| 253 | `JakubKozera.csharp-dev-tools` | [C# Dev Tools](vscode:extension/JakubKozera.csharp-dev-tools) | [JakubKozera](#jakubkozera) | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools "View on Marketplace") |
-| 254 | `JakubKozera.github-copilot-code-reviewer` | [Github Copilot Code Reviewer](vscode:extension/JakubKozera.github-copilot-code-reviewer) | [JakubKozera](#jakubkozera) | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.github-copilot-code-reviewer "View on Marketplace") |
-| 255 | `JakubKozera.ms-sql-manager` | [MS SQL Manager](vscode:extension/JakubKozera.ms-sql-manager) | [JakubKozera](#jakubkozera) | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.ms-sql-manager "View on Marketplace") |
-| 256 | `JetBrains.intellij-server` | [Java and Kotlin by IntelliJ IDEA](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.intellij-server "View on Marketplace") |
-| 257 | `JetBrains.kotlin-server` | [Kotlin by JetBrains](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") |
-| 258 | `JetBrains.resharper-code` | [C# by ReSharper](vscode:extension/JetBrains.resharper-code) | [JetBrains](#jetbrains) | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.resharper-code "View on Marketplace") |
-| 259 | `JFrog.jfrog-vscode-extension` | [JFrog](vscode:extension/JFrog.jfrog-vscode-extension) | [JFrog](#jfrog) | [🌐](https://marketplace.visualstudio.com/items?itemName=JFrog.jfrog-vscode-extension "View on Marketplace") |
-| 260 | `julialang.language-julia` | [Julia](vscode:extension/julialang.language-julia) | [julialang](#julialang) | [🌐](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia "View on Marketplace") |
-| 261 | `KendoUI.kendotemplatewizard` | [Kendo UI Productivity Tools](vscode:extension/KendoUI.kendotemplatewizard) | [KendoUI](#kendoui) | [🌐](https://marketplace.visualstudio.com/items?itemName=KendoUI.kendotemplatewizard "View on Marketplace") |
-| 262 | `kilocode.Kilo-Code` | [Kilo Code: AI Coding Agent and Copilot](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | [🌐](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code "View on Marketplace") |
-| 263 | `kodezi.kodezi` | [Kodezi AI, (Autocorrect & More) - for Python, JavaScript, TypeScript, C++, PHP, Java, C#, Ruby & more](vscode:extension/kodezi.kodezi) | [kodezi](#kodezi) | [🌐](https://marketplace.visualstudio.com/items?itemName=kodezi.kodezi "View on Marketplace") |
-| 264 | `Kombai.kombai` | [Kombai - Your AI design engineer](vscode:extension/Kombai.kombai) | [Kombai](#kombai) | [🌐](https://marketplace.visualstudio.com/items?itemName=Kombai.kombai "View on Marketplace") |
-| 265 | `laravel.vscode-laravel` | [Laravel](vscode:extension/laravel.vscode-laravel) | [laravel](#laravel) | [🌐](https://marketplace.visualstudio.com/items?itemName=laravel.vscode-laravel "View on Marketplace") |
-| 266 | `lextudio.iis` | [IIS and IIS Express extension for Visual Studio Code](vscode:extension/lextudio.iis) | [lextudio](#lextudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.iis "View on Marketplace") |
-| 267 | `lextudio.restructuredtext` | [reStructuredText](vscode:extension/lextudio.restructuredtext) | [lextudio](#lextudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext "View on Marketplace") |
-| 268 | `lextudio.restructuredtext-pack` | [Extension Pack for reStructuredText](vscode:extension/lextudio.restructuredtext-pack) | [lextudio](#lextudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext-pack "View on Marketplace") |
-| 269 | `Lightrun.lightrunplugin-saas` | [Lightrun](vscode:extension/Lightrun.lightrunplugin-saas) | [Lightrun](#lightrun) | [🌐](https://marketplace.visualstudio.com/items?itemName=Lightrun.lightrunplugin-saas "View on Marketplace") |
-| 270 | `llvm-vs-code-extensions.lldb-dap` | [LLDB DAP](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.lldb-dap "View on Marketplace") |
-| 271 | `llvm-vs-code-extensions.vscode-clangd` | [clangd](vscode:extension/llvm-vs-code-extensions.vscode-clangd) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd "View on Marketplace") |
-| 272 | `llvm-vs-code-extensions.vscode-mlir` | [MLIR](vscode:extension/llvm-vs-code-extensions.vscode-mlir) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-mlir "View on Marketplace") |
-| 273 | `loiane.angular-extension-pack` | [Angular Extension Pack](vscode:extension/loiane.angular-extension-pack) | [loiane](#loiane) | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.angular-extension-pack "View on Marketplace") |
-| 274 | `loiane.java-spring-extension-pack` | [Extension Pack for Java + Spring](vscode:extension/loiane.java-spring-extension-pack) | [loiane](#loiane) | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.java-spring-extension-pack "View on Marketplace") |
-| 275 | `loiane.ts-extension-pack` | [TypeScript Extension Pack](vscode:extension/loiane.ts-extension-pack) | [loiane](#loiane) | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.ts-extension-pack "View on Marketplace") |
-| 276 | `lottiefiles.vscode-lottie` | [LottieFiles](vscode:extension/lottiefiles.vscode-lottie) | [lottiefiles](#lottiefiles) | [🌐](https://marketplace.visualstudio.com/items?itemName=lottiefiles.vscode-lottie "View on Marketplace") |
-| 277 | `luisfontes19.vscode-swissknife` | [Swissknife](vscode:extension/luisfontes19.vscode-swissknife) | [luisfontes19](#luisfontes19) | [🌐](https://marketplace.visualstudio.com/items?itemName=luisfontes19.vscode-swissknife "View on Marketplace") |
-| 278 | `marabesi.php-import-checker` | [PHP import checker](vscode:extension/marabesi.php-import-checker) | [marabesi](#marabesi) | [🌐](https://marketplace.visualstudio.com/items?itemName=marabesi.php-import-checker "View on Marketplace") |
-| 279 | `marimo-team.vscode-marimo` | [marimo](vscode:extension/marimo-team.vscode-marimo) | [marimo-team](#marimo-team) | [🌐](https://marketplace.visualstudio.com/items?itemName=marimo-team.vscode-marimo "View on Marketplace") |
-| 280 | `mark-wiemer.vscode-autohotkey-plus-plus` | [AHK++ (AutoHotkey Plus Plus)](vscode:extension/mark-wiemer.vscode-autohotkey-plus-plus) | [mark-wiemer](#mark-wiemer) | [🌐](https://marketplace.visualstudio.com/items?itemName=mark-wiemer.vscode-autohotkey-plus-plus "View on Marketplace") |
-| 281 | `marp-team.marp-vscode` | [Marp for VS Code](vscode:extension/marp-team.marp-vscode) | [marp-team](#marp-team) | [🌐](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode "View on Marketplace") |
-| 282 | `MarsCode.marscode-extension` | [TRAE AI: Coding Assistant](vscode:extension/MarsCode.marscode-extension) | [MarsCode](#marscode) | [🌐](https://marketplace.visualstudio.com/items?itemName=MarsCode.marscode-extension "View on Marketplace") |
-| 283 | `MathWorks.language-matlab` | [MATLAB](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | [🌐](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab "View on Marketplace") |
-| 284 | `MermaidChart.vscode-mermaid-chart` | [Mermaid](vscode:extension/MermaidChart.vscode-mermaid-chart) | [MermaidChart](#mermaidchart) | [🌐](https://marketplace.visualstudio.com/items?itemName=MermaidChart.vscode-mermaid-chart "View on Marketplace") |
-| 285 | `meta.pyrefly` | [Pyrefly - Python Language Tooling](vscode:extension/meta.pyrefly) | [meta](#meta) | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly "View on Marketplace") |
-| 286 | `meta.relay` | [Relay GraphQL](vscode:extension/meta.relay) | [meta](#meta) | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.relay "View on Marketplace") |
-| 287 | `Microchip.mplab-ai-coding-assistant` | [MPLAB AI Coding Assistant](vscode:extension/Microchip.mplab-ai-coding-assistant) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-ai-coding-assistant "View on Marketplace") |
-| 288 | `Microchip.mplab-clangd` | [Language Support for MPLAB](vscode:extension/Microchip.mplab-clangd) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-clangd "View on Marketplace") |
-| 289 | `Microchip.mplab-code-configurator` | [Code Configurator (MCC) for Microchip devices](vscode:extension/Microchip.mplab-code-configurator) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-code-configurator "View on Marketplace") |
-| 290 | `Microchip.mplab-core-da` | [Debug Adapter for MPLAB](vscode:extension/Microchip.mplab-core-da) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-core-da "View on Marketplace") |
-| 291 | `Microchip.mplab-data-visualizer` | [MPLAB Data Visualizer](vscode:extension/Microchip.mplab-data-visualizer) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-data-visualizer "View on Marketplace") |
-| 292 | `Microchip.mplab-extension-pack` | [MPLAB](vscode:extension/Microchip.mplab-extension-pack) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extension-pack "View on Marketplace") |
-| 293 | `Microchip.mplab-extensions-core` | [Services for MPLAB](vscode:extension/Microchip.mplab-extensions-core) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extensions-core "View on Marketplace") |
-| 294 | `Microchip.mplab-extensions-platforms` | [Platform for MPLAB](vscode:extension/Microchip.mplab-extensions-platforms) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extensions-platforms "View on Marketplace") |
-| 295 | `Microchip.mplab-kconfig` | [Kconfig for MPLAB](vscode:extension/Microchip.mplab-kconfig) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-kconfig "View on Marketplace") |
-| 296 | `Microchip.mplab-ui` | [User Interfaces for MPLAB](vscode:extension/Microchip.mplab-ui) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-ui "View on Marketplace") |
-| 297 | `Microchip.mplabx-importer` | [Project Importer for MPLAB](vscode:extension/Microchip.mplabx-importer) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplabx-importer "View on Marketplace") |
-| 298 | `Microchip.runcmake` | [CMake Runner for MPLAB](vscode:extension/Microchip.runcmake) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.runcmake "View on Marketplace") |
-| 299 | `Microchip.toolchains` | [Toolchain Support for MPLAB](vscode:extension/Microchip.toolchains) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.toolchains "View on Marketplace") |
-| 300 | `microsoft-aspire.aspire-vscode` | [Aspire](vscode:extension/microsoft-aspire.aspire-vscode) | [microsoft-aspire](#microsoft-aspire) | [🌐](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode "View on Marketplace") |
-| 301 | `microsoft-IsvExpTools.powerplatform-vscode` | [Power Platform Tools](vscode:extension/microsoft-IsvExpTools.powerplatform-vscode) | [microsoft-IsvExpTools](#microsoft-isvexptools) | [🌐](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode "View on Marketplace") |
-| 302 | `million.million-lint` | [Million Lint](vscode:extension/million.million-lint) | [million](#million) | [🌐](https://marketplace.visualstudio.com/items?itemName=million.million-lint "View on Marketplace") |
-| 303 | `mindaro-dev.file-downloader` | [File Downloader](vscode:extension/mindaro-dev.file-downloader) | [mindaro-dev](#mindaro-dev) | [🌐](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader "View on Marketplace") |
-| 304 | `mindaro.mindaro` | [Bridge to Kubernetes](vscode:extension/mindaro.mindaro) | [mindaro](#mindaro) | [🌐](https://marketplace.visualstudio.com/items?itemName=mindaro.mindaro "View on Marketplace") |
-| 305 | `mistralai.mistral-code` | [Mistral Code Enterprise](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
-| 306 | `mistralai.mistral-vibe-code` | [Mistral Vibe](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-vibe-code "View on Marketplace") |
-| 307 | `mjmlio.vscode-mjml` | [MJML Official](vscode:extension/mjmlio.vscode-mjml) | [mjmlio](#mjmlio) | [🌐](https://marketplace.visualstudio.com/items?itemName=mjmlio.vscode-mjml "View on Marketplace") |
-| 308 | `modular-mojotools.vscode-mojo` | [Mojo 🔥](vscode:extension/modular-mojotools.vscode-mojo) | [modular-mojotools](#modular-mojotools) | [🌐](https://marketplace.visualstudio.com/items?itemName=modular-mojotools.vscode-mojo "View on Marketplace") |
-| 309 | `mojang-studios.minecraft-debugger` | [Minecraft Bedrock Debugger](vscode:extension/mojang-studios.minecraft-debugger) | [mojang-studios](#mojang-studios) | [🌐](https://marketplace.visualstudio.com/items?itemName=mojang-studios.minecraft-debugger "View on Marketplace") |
-| 310 | `mongodb.mongodb-vscode` | [MongoDB for VS Code](vscode:extension/mongodb.mongodb-vscode) | [mongodb](#mongodb) | [🌐](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode "View on Marketplace") |
-| 311 | `monokai.theme-monokai-pro-vscode` | [Monokai Pro](vscode:extension/monokai.theme-monokai-pro-vscode) | [monokai](#monokai) | [🌐](https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode "View on Marketplace") |
-| 312 | `ms-azure-devops.azure-pipelines` | [Azure Pipelines](vscode:extension/ms-azure-devops.azure-pipelines) | [ms-azure-devops](#ms-azure-devops) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines "View on Marketplace") |
-| 313 | `ms-azure-load-testing.microsoft-testing` | [Azure Load Testing](vscode:extension/ms-azure-load-testing.microsoft-testing) | [ms-azure-load-testing](#ms-azure-load-testing) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing "View on Marketplace") |
-| 314 | `ms-azurecache.vscode-azurecache` | [Azure Cache](vscode:extension/ms-azurecache.vscode-azurecache) | [ms-azurecache](#ms-azurecache) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azurecache.vscode-azurecache "View on Marketplace") |
-| 315 | `ms-azuretools.azure-dev` | [Azure Developer CLI](vscode:extension/ms-azuretools.azure-dev) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-dev "View on Marketplace") |
-| 316 | `ms-azuretools.vscode-apimanagement` | [Azure API Management](vscode:extension/ms-azuretools.vscode-apimanagement) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-apimanagement "View on Marketplace") |
-| 317 | `ms-azuretools.vscode-azure-github-copilot` | [GitHub Copilot for Azure](vscode:extension/ms-azuretools.vscode-azure-github-copilot) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-github-copilot "View on Marketplace") |
-| 318 | `ms-azuretools.vscode-azure-mcp-server` | [Azure MCP Server](vscode:extension/ms-azuretools.vscode-azure-mcp-server) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server "View on Marketplace") |
-| 319 | `ms-azuretools.vscode-azureappservice` | [Azure App Service](vscode:extension/ms-azuretools.vscode-azureappservice) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice "View on Marketplace") |
-| 320 | `ms-azuretools.vscode-azurecontainerapps` | [Azure Container Apps](vscode:extension/ms-azuretools.vscode-azurecontainerapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurecontainerapps "View on Marketplace") |
-| 321 | `ms-azuretools.vscode-azureeventgrid` | [Azure Event Grid](vscode:extension/ms-azuretools.vscode-azureeventgrid) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureeventgrid "View on Marketplace") |
-| 322 | `ms-azuretools.vscode-azurefunctions` | [Azure Functions](vscode:extension/ms-azuretools.vscode-azurefunctions) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions "View on Marketplace") |
-| 323 | `ms-azuretools.vscode-azurelogicapps` | [Azure Logic Apps (Standard)](vscode:extension/ms-azuretools.vscode-azurelogicapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps "View on Marketplace") |
-| 324 | `ms-azuretools.vscode-azureresourcegroups` | [Azure Resources](vscode:extension/ms-azuretools.vscode-azureresourcegroups) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups "View on Marketplace") |
-| 325 | `ms-azuretools.vscode-azurestaticwebapps` | [Azure Static Web Apps](vscode:extension/ms-azuretools.vscode-azurestaticwebapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps "View on Marketplace") |
-| 326 | `ms-azuretools.vscode-azurestorage` | [Azure Storage](vscode:extension/ms-azuretools.vscode-azurestorage) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestorage "View on Marketplace") |
-| 327 | `ms-azuretools.vscode-azureterraform` | [Microsoft Terraform](vscode:extension/ms-azuretools.vscode-azureterraform) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform "View on Marketplace") |
-| 328 | `ms-azuretools.vscode-azurevirtualmachines` | [Azure Virtual Machines](vscode:extension/ms-azuretools.vscode-azurevirtualmachines) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurevirtualmachines "View on Marketplace") |
-| 329 | `ms-azuretools.vscode-bicep` | [Bicep](vscode:extension/ms-azuretools.vscode-bicep) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep "View on Marketplace") |
-| 330 | `ms-azuretools.vscode-containers` | [Container Tools](vscode:extension/ms-azuretools.vscode-containers) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers "View on Marketplace") |
-| 331 | `ms-azuretools.vscode-cosmosdb` | [Azure Cosmos DB](vscode:extension/ms-azuretools.vscode-cosmosdb) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb "View on Marketplace") |
-| 332 | `ms-azuretools.vscode-dapr` | [Dapr](vscode:extension/ms-azuretools.vscode-dapr) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dapr "View on Marketplace") |
-| 333 | `ms-azuretools.vscode-dev-azurecloudshell-helper` | [vscode-dev-azurecloudshell-helper](vscode:extension/ms-azuretools.vscode-dev-azurecloudshell-helper) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper "View on Marketplace") |
-| 334 | `ms-azuretools.vscode-docker` | [Docker](vscode:extension/ms-azuretools.vscode-docker) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker "View on Marketplace") |
-| 335 | `ms-azuretools.vscode-logicapps` | [Azure Logic Apps (Consumption)](vscode:extension/ms-azuretools.vscode-logicapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-logicapps "View on Marketplace") |
-| 336 | `ms-bigdatatools.vscode-asa` | [Azure Stream Analytics Tools](vscode:extension/ms-bigdatatools.vscode-asa) | [ms-bigdatatools](#ms-bigdatatools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-bigdatatools.vscode-asa "View on Marketplace") |
-| 337 | `MS-CEINTL.vscode-language-pack-bg` | [Bulgarian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-bg) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-bg "View on Marketplace") |
-| 338 | `MS-CEINTL.vscode-language-pack-cs` | [Czech Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-cs) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-cs "View on Marketplace") |
-| 339 | `MS-CEINTL.vscode-language-pack-de` | [German Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-de) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-de "View on Marketplace") |
-| 340 | `MS-CEINTL.vscode-language-pack-es` | [Spanish Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-es) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es "View on Marketplace") |
-| 341 | `MS-CEINTL.vscode-language-pack-fr` | [French Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-fr) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-fr "View on Marketplace") |
-| 342 | `MS-CEINTL.vscode-language-pack-hu` | [Hungarian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-hu) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-hu "View on Marketplace") |
-| 343 | `MS-CEINTL.vscode-language-pack-it` | [Italian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-it) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-it "View on Marketplace") |
-| 344 | `MS-CEINTL.vscode-language-pack-ja` | [Japanese Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-ja) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja "View on Marketplace") |
-| 345 | `MS-CEINTL.vscode-language-pack-ko` | [Korean Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-ko) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ko "View on Marketplace") |
-| 346 | `MS-CEINTL.vscode-language-pack-pl` | [Polish Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-pl) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pl "View on Marketplace") |
-| 347 | `MS-CEINTL.vscode-language-pack-pt-BR` | [Portuguese (Brazil) Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR "View on Marketplace") |
-| 348 | `MS-CEINTL.vscode-language-pack-qps-ploc` | [Pseudo Language Language Pack](vscode:extension/MS-CEINTL.vscode-language-pack-qps-ploc) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-qps-ploc "View on Marketplace") |
-| 349 | `MS-CEINTL.vscode-language-pack-ru` | [Russian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-ru) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ru "View on Marketplace") |
-| 350 | `MS-CEINTL.vscode-language-pack-tr` | [Turkish Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-tr) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-tr "View on Marketplace") |
-| 351 | `MS-CEINTL.vscode-language-pack-zh-hans` | [Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans "View on Marketplace") |
-| 352 | `MS-CEINTL.vscode-language-pack-zh-hant` | [Chinese (Traditional) Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hant) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hant "View on Marketplace") |
-| 353 | `ms-codespaces-tools.ado-codespaces-auth` | [Azure Devops Codespaces Authentication](vscode:extension/ms-codespaces-tools.ado-codespaces-auth) | [ms-codespaces-tools](#ms-codespaces-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-codespaces-tools.ado-codespaces-auth "View on Marketplace") |
-| 354 | `ms-CopilotStudio.vscode-copilotstudio` | [Copilot Studio](vscode:extension/ms-CopilotStudio.vscode-copilotstudio) | [ms-CopilotStudio](#ms-copilotstudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-CopilotStudio.vscode-copilotstudio "View on Marketplace") |
-| 355 | `MS-CST-E.vscode-devskim` | [DevSkim](vscode:extension/MS-CST-E.vscode-devskim) | [MS-CST-E](#ms-cst-e) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim "View on Marketplace") |
-| 356 | `ms-dotnettools.blazorwasm-companion` | [Microsoft.AspNetCore.Razor.VSCode.BlazorWasmDebuggingExtension](vscode:extension/ms-dotnettools.blazorwasm-companion) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.blazorwasm-companion "View on Marketplace") |
-| 357 | `ms-dotnettools.csdevkit` | [C# Dev Kit](vscode:extension/ms-dotnettools.csdevkit) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit "View on Marketplace") |
-| 358 | `ms-dotnettools.csharp` | [C#](vscode:extension/ms-dotnettools.csharp) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp "View on Marketplace") |
-| 359 | `ms-dotnettools.dotnet-interactive-vscode` | [Polyglot Notebooks](vscode:extension/ms-dotnettools.dotnet-interactive-vscode) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode "View on Marketplace") |
-| 360 | `ms-dotnettools.dotnet-maui` | [.NET MAUI](vscode:extension/ms-dotnettools.dotnet-maui) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui "View on Marketplace") |
-| 361 | `ms-dotnettools.upgrade-agent` | [GitHub Copilot upgrade](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") |
-| 362 | `ms-dotnettools.vscode-dotnet-modernize` | [GitHub Copilot modernization for .NET](vscode:extension/ms-dotnettools.vscode-dotnet-modernize) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize "View on Marketplace") |
-| 363 | `ms-dotnettools.vscode-dotnet-pack` | [.NET Extension Pack](vscode:extension/ms-dotnettools.vscode-dotnet-pack) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack "View on Marketplace") |
-| 364 | `ms-dotnettools.vscode-dotnet-runtime` | [.NET Install Tool](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime "View on Marketplace") |
-| 365 | `ms-dotnettools.vscodeintellicode-csharp` | [IntelliCode for C# Dev Kit](vscode:extension/ms-dotnettools.vscodeintellicode-csharp) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscodeintellicode-csharp "View on Marketplace") |
-| 366 | `ms-dynamics-smb.al` | [AL Language extension for Microsoft Dynamics 365 Business Central](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al "View on Marketplace") |
-| 367 | `ms-edgedevtools.vscode-edge-devtools` | [Microsoft Edge Tools for VS Code](vscode:extension/ms-edgedevtools.vscode-edge-devtools) | [ms-edgedevtools](#ms-edgedevtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools "View on Marketplace") |
-| 368 | `ms-inkling.ms-inkling` | [Inkling](vscode:extension/ms-inkling.ms-inkling) | [ms-inkling](#ms-inkling) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling "View on Marketplace") |
-| 369 | `ms-iot.vscode-ros` | [ROS](vscode:extension/ms-iot.vscode-ros) | [ms-iot](#ms-iot) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-iot.vscode-ros "View on Marketplace") |
-| 370 | `ms-kubernetes-tools.kind-vscode` | [Kubernetes Kind](vscode:extension/ms-kubernetes-tools.kind-vscode) | [ms-kubernetes-tools](#ms-kubernetes-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kind-vscode "View on Marketplace") |
-| 371 | `ms-kubernetes-tools.vscode-aks-tools` | [Azure Kubernetes Service (AKS)](vscode:extension/ms-kubernetes-tools.vscode-aks-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools "View on Marketplace") |
-| 372 | `ms-kubernetes-tools.vscode-kubernetes-tools` | [Kubernetes](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools "View on Marketplace") |
-| 373 | `ms-mssql.data-workspace-vscode` | [Data Workspace](vscode:extension/ms-mssql.data-workspace-vscode) | [ms-mssql](#ms-mssql) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.data-workspace-vscode "View on Marketplace") |
+| 171 | `FastAPILabs.fastapi-vscode` | [FastAPI Extension](vscode:extension/FastAPILabs.fastapi-vscode) | [FastAPILabs](#fastapilabs) | [🌐](https://marketplace.visualstudio.com/items?itemName=FastAPILabs.fastapi-vscode "View on Marketplace") |
+| 172 | `figma.figma-vscode-extension` | [Figma for VS Code](vscode:extension/figma.figma-vscode-extension) | [figma](#figma) | [🌐](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension "View on Marketplace") |
+| 173 | `fill-labs.dependi` | [Dependi](vscode:extension/fill-labs.dependi) | [fill-labs](#fill-labs) | [🌐](https://marketplace.visualstudio.com/items?itemName=fill-labs.dependi "View on Marketplace") |
+| 174 | `financialforce.lana` | [Apex Log Analyzer](vscode:extension/financialforce.lana) | [financialforce](#financialforce) | [🌐](https://marketplace.visualstudio.com/items?itemName=financialforce.lana "View on Marketplace") |
+| 175 | `firefox-devtools.vscode-firefox-debug` | [Debugger for Firefox](vscode:extension/firefox-devtools.vscode-firefox-debug) | [firefox-devtools](#firefox-devtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=firefox-devtools.vscode-firefox-debug "View on Marketplace") |
+| 176 | `FittenTech.Fitten-Code` | [Fitten Code: Fitten Code: Faster and Better AI Assistant](vscode:extension/FittenTech.Fitten-Code) | [FittenTech](#fittentech) | [🌐](https://marketplace.visualstudio.com/items?itemName=FittenTech.Fitten-Code "View on Marketplace") |
+| 177 | `FlutterFlow.flutterflow-custom-code-editor` | [FlutterFlow: Custom Code Editor](vscode:extension/FlutterFlow.flutterflow-custom-code-editor) | [FlutterFlow](#flutterflow) | [🌐](https://marketplace.visualstudio.com/items?itemName=FlutterFlow.flutterflow-custom-code-editor "View on Marketplace") |
+| 178 | `Fooxly.workspace` | [Workspace](vscode:extension/Fooxly.workspace) | [Fooxly](#fooxly) | [🌐](https://marketplace.visualstudio.com/items?itemName=Fooxly.workspace "View on Marketplace") |
+| 179 | `fortran-lang.linter-gfortran` | [Modern Fortran](vscode:extension/fortran-lang.linter-gfortran) | [fortran-lang](#fortran-lang) | [🌐](https://marketplace.visualstudio.com/items?itemName=fortran-lang.linter-gfortran "View on Marketplace") |
+| 180 | `Fr43nk.seito-openfile` | [Open file](vscode:extension/Fr43nk.seito-openfile) | [Fr43nk](#fr43nk) | [🌐](https://marketplace.visualstudio.com/items?itemName=Fr43nk.seito-openfile "View on Marketplace") |
+| 181 | `gamunu.vscode-yarn` | [yarn](vscode:extension/gamunu.vscode-yarn) | [gamunu](#gamunu) | [🌐](https://marketplace.visualstudio.com/items?itemName=gamunu.vscode-yarn "View on Marketplace") |
+| 182 | `GerhardBrueckl.fabricstudio` | [Fabric Studio](vscode:extension/GerhardBrueckl.fabricstudio) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.fabricstudio "View on Marketplace") |
+| 183 | `GerhardBrueckl.onelake-vscode` | [OneLake VSCode](vscode:extension/GerhardBrueckl.onelake-vscode) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.onelake-vscode "View on Marketplace") |
+| 184 | `GerhardBrueckl.powerbi-vscode` | [Power BI Studio](vscode:extension/GerhardBrueckl.powerbi-vscode) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode "View on Marketplace") |
+| 185 | `GerhardBrueckl.powerbi-vscode-extensionpack` | [Power BI VSCode Extension Pack](vscode:extension/GerhardBrueckl.powerbi-vscode-extensionpack) | [GerhardBrueckl](#gerhardbrueckl) | [🌐](https://marketplace.visualstudio.com/items?itemName=GerhardBrueckl.powerbi-vscode-extensionpack "View on Marketplace") |
+| 186 | `GitHub.classroom` | [GitHub Classroom](vscode:extension/GitHub.classroom) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.classroom "View on Marketplace") |
+| 187 | `GitHub.codespaces` | [GitHub Codespaces](vscode:extension/GitHub.codespaces) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces "View on Marketplace") |
+| 188 | `GitHub.copilot` | [GitHub Copilot](vscode:extension/GitHub.copilot) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot "View on Marketplace") |
+| 189 | `GitHub.copilot-chat` | [GitHub Copilot Chat](vscode:extension/GitHub.copilot-chat) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat "View on Marketplace") |
+| 190 | `GitHub.copilot-workspace` | [GitHub Copilot Workspace](vscode:extension/GitHub.copilot-workspace) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-workspace "View on Marketplace") |
+| 191 | `GitHub.github-vscode-theme` | [GitHub Theme](vscode:extension/GitHub.github-vscode-theme) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme "View on Marketplace") |
+| 192 | `GitHub.remotehub` | [GitHub Repositories](vscode:extension/GitHub.remotehub) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub "View on Marketplace") |
+| 193 | `GitHub.vscode-codeql` | [CodeQL](vscode:extension/GitHub.vscode-codeql) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql "View on Marketplace") |
+| 194 | `GitHub.vscode-github-actions` | [GitHub Actions](vscode:extension/GitHub.vscode-github-actions) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions "View on Marketplace") |
+| 195 | `GitHub.vscode-pull-request-github` | [GitHub Pull Requests](vscode:extension/GitHub.vscode-pull-request-github) | [GitHub](#github) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github "View on Marketplace") |
+| 196 | `GitLab.gitlab-workflow` | [GitLab](vscode:extension/GitLab.gitlab-workflow) | [GitLab](#gitlab) | [🌐](https://marketplace.visualstudio.com/items?itemName=GitLab.gitlab-workflow "View on Marketplace") |
+| 197 | `gitpod.gitpod-desktop` | [Gitpod Classic](vscode:extension/gitpod.gitpod-desktop) | [gitpod](#gitpod) | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-desktop "View on Marketplace") |
+| 198 | `gitpod.gitpod-remote-ssh` | [Gitpod Classic Remote](vscode:extension/gitpod.gitpod-remote-ssh) | [gitpod](#gitpod) | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-remote-ssh "View on Marketplace") |
+| 199 | `gitpod.gitpod-theme` | [Gitpod Theme](vscode:extension/gitpod.gitpod-theme) | [gitpod](#gitpod) | [🌐](https://marketplace.visualstudio.com/items?itemName=gitpod.gitpod-theme "View on Marketplace") |
+| 200 | `GoCodeo.gocodeo` | [GoCodeo: Best of Cursor and Lovable, Combined](vscode:extension/GoCodeo.gocodeo) | [GoCodeo](#gocodeo) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") |
+| 201 | `golang.Go` | [Go](vscode:extension/golang.Go) | [golang](#golang) | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.Go "View on Marketplace") |
+| 202 | `golang.go-nightly` | [Go Nightly](vscode:extension/golang.go-nightly) | [golang](#golang) | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") |
+| 203 | `Google.arb-editor` | [ARB Editor](vscode:extension/Google.arb-editor) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.arb-editor "View on Marketplace") |
+| 204 | `Google.colab` | [Colab](vscode:extension/Google.colab) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") |
+| 205 | `Google.gemini-cli-vscode-ide-companion` | [Gemini CLI Companion](vscode:extension/Google.gemini-cli-vscode-ide-companion) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.gemini-cli-vscode-ide-companion "View on Marketplace") |
+| 206 | `Google.geminicodeassist` | [Gemini Code Assist](vscode:extension/Google.geminicodeassist) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist "View on Marketplace") |
+| 207 | `Google.google-antigravity` | [Google Antigravity](vscode:extension/Google.google-antigravity) | [Google](#google) | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity "View on Marketplace") |
+| 208 | `GoogleCloudTools.cloudcode` | [Google Cloud Code](vscode:extension/GoogleCloudTools.cloudcode) | [GoogleCloudTools](#googlecloudtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode "View on Marketplace") |
+| 209 | `GoogleCloudTools.datacloud` | [Google Cloud Data Agent Kit](vscode:extension/GoogleCloudTools.datacloud) | [GoogleCloudTools](#googlecloudtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.datacloud "View on Marketplace") |
+| 210 | `GoogleCloudTools.firebase-dataconnect-vscode` | [Firebase SQL Connect](vscode:extension/GoogleCloudTools.firebase-dataconnect-vscode) | [GoogleCloudTools](#googlecloudtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.firebase-dataconnect-vscode "View on Marketplace") |
+| 211 | `Grafana.vscode-jsonnet` | [Jsonnet Language Server](vscode:extension/Grafana.vscode-jsonnet) | [Grafana](#grafana) | [🌐](https://marketplace.visualstudio.com/items?itemName=Grafana.vscode-jsonnet "View on Marketplace") |
+| 212 | `Graphite.gti-vscode` | [Graphite: visual Git for stacked PRs](vscode:extension/Graphite.gti-vscode) | [Graphite](#graphite) | [🌐](https://marketplace.visualstudio.com/items?itemName=Graphite.gti-vscode "View on Marketplace") |
+| 213 | `GraphQL.vscode-graphql` | [GraphQL: Language Feature Support](vscode:extension/GraphQL.vscode-graphql) | [GraphQL](#graphql) | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql "View on Marketplace") |
+| 214 | `GraphQL.vscode-graphql-execution` | [GraphQL: Inline Operation Execution](vscode:extension/GraphQL.vscode-graphql-execution) | [GraphQL](#graphql) | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-execution "View on Marketplace") |
+| 215 | `GraphQL.vscode-graphql-syntax` | [GraphQL: Syntax Highlighting](vscode:extension/GraphQL.vscode-graphql-syntax) | [GraphQL](#graphql) | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-syntax "View on Marketplace") |
+| 216 | `HashiCorp.HCL` | [HashiCorp HCL](vscode:extension/HashiCorp.HCL) | [HashiCorp](#hashicorp) | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.HCL "View on Marketplace") |
+| 217 | `HashiCorp.sentinel` | [HashiCorp Sentinel](vscode:extension/HashiCorp.sentinel) | [HashiCorp](#hashicorp) | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.sentinel "View on Marketplace") |
+| 218 | `HashiCorp.terraform` | [HashiCorp Terraform](vscode:extension/HashiCorp.terraform) | [HashiCorp](#hashicorp) | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") |
+| 219 | `hediet.debug-visualizer` | [Debug Visualizer](vscode:extension/hediet.debug-visualizer) | [hediet](#hediet) | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.debug-visualizer "View on Marketplace") |
+| 220 | `hediet.vscode-drawio` | [Draw.io Integration](vscode:extension/hediet.vscode-drawio) | [hediet](#hediet) | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio "View on Marketplace") |
+| 221 | `hediet.vscode-drawio-insiders-build` | [Draw.io Integration - Insiders Build](vscode:extension/hediet.vscode-drawio-insiders-build) | [hediet](#hediet) | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio-insiders-build "View on Marketplace") |
+| 222 | `hex-ci.stylelint-plus` | [stylelint-plus](vscode:extension/hex-ci.stylelint-plus) | [hex-ci](#hex-ci) | [🌐](https://marketplace.visualstudio.com/items?itemName=hex-ci.stylelint-plus "View on Marketplace") |
+| 223 | `html-validate.vscode-html-validate` | [HTML-validate](vscode:extension/html-validate.vscode-html-validate) | [html-validate](#html-validate) | [🌐](https://marketplace.visualstudio.com/items?itemName=html-validate.vscode-html-validate "View on Marketplace") |
+| 224 | `HTMLHint.vscode-htmlhint` | [HTMLHint](vscode:extension/HTMLHint.vscode-htmlhint) | [HTMLHint](#htmlhint) | [🌐](https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint "View on Marketplace") |
+| 225 | `HuggingFace.huggingface-vscode` | [llm-vscode](vscode:extension/HuggingFace.huggingface-vscode) | [HuggingFace](#huggingface) | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode "View on Marketplace") |
+| 226 | `HuggingFace.huggingface-vscode-chat` | [Hugging Face Provider for GitHub Copilot Chat](vscode:extension/HuggingFace.huggingface-vscode-chat) | [HuggingFace](#huggingface) | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode-chat "View on Marketplace") |
+| 227 | `iarsystems.iar-build` | [IAR Build](vscode:extension/iarsystems.iar-build) | [iarsystems](#iarsystems) | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-build "View on Marketplace") |
+| 228 | `iarsystems.iar-debug` | [IAR C-SPY Debug](vscode:extension/iarsystems.iar-debug) | [iarsystems](#iarsystems) | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-debug "View on Marketplace") |
+| 229 | `IBM.db2forzosdeveloperextension` | [IBM Db2 for z/OS Developer Extension](vscode:extension/IBM.db2forzosdeveloperextension) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.db2forzosdeveloperextension "View on Marketplace") |
+| 230 | `IBM.ibm-developer` | [IBM Cloud CLI](vscode:extension/IBM.ibm-developer) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.ibm-developer "View on Marketplace") |
+| 231 | `IBM.ibmcloud-account` | [IBM Cloud Account](vscode:extension/IBM.ibmcloud-account) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.ibmcloud-account "View on Marketplace") |
+| 232 | `IBM.ibmidebug` | [IBM i Debug](vscode:extension/IBM.ibmidebug) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.ibmidebug "View on Marketplace") |
+| 233 | `IBM.output-colorizer` | [Output Colorizer](vscode:extension/IBM.output-colorizer) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer "View on Marketplace") |
+| 234 | `IBM.vscode-clle` | [CL](vscode:extension/IBM.vscode-clle) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-clle "View on Marketplace") |
+| 235 | `IBM.vscode-ibmi-projectexplorer` | [IBM i Project Explorer](vscode:extension/IBM.vscode-ibmi-projectexplorer) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-ibmi-projectexplorer "View on Marketplace") |
+| 236 | `IBM.wca-core` | [watsonx Code Assistant](vscode:extension/IBM.wca-core) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.wca-core "View on Marketplace") |
+| 237 | `IBM.XMLLanguageSupport` | [[Deprecated] XML Language Support](vscode:extension/IBM.XMLLanguageSupport) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.XMLLanguageSupport "View on Marketplace") |
+| 238 | `IBM.zopeneditor` | [IBM Z Open Editor](vscode:extension/IBM.zopeneditor) | [IBM](#ibm) | [🌐](https://marketplace.visualstudio.com/items?itemName=IBM.zopeneditor "View on Marketplace") |
+| 239 | `IDL.idl-for-vscode` | [IDL for VSCode](vscode:extension/IDL.idl-for-vscode) | [IDL](#idl) | [🌐](https://marketplace.visualstudio.com/items?itemName=IDL.idl-for-vscode "View on Marketplace") |
+| 240 | `imgildev.vscode-auto-barrel` | [Auto Barrel for VSCode](vscode:extension/imgildev.vscode-auto-barrel) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-auto-barrel "View on Marketplace") |
+| 241 | `imgildev.vscode-json-flow` | [JSON Flow - Graph Explorer](vscode:extension/imgildev.vscode-json-flow) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-json-flow "View on Marketplace") |
+| 242 | `imgildev.vscode-mustache-snippets` | [Mustache Templates - Syntax Highlighting, Snippets & Autocomplete](vscode:extension/imgildev.vscode-mustache-snippets) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-mustache-snippets "View on Marketplace") |
+| 243 | `imgildev.vscode-nestjs-generator` | [NestJS File Generator - NestJS Tools Collection](vscode:extension/imgildev.vscode-nestjs-generator) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-generator "View on Marketplace") |
+| 244 | `imgildev.vscode-nestjs-snippets-extension` | [NestJS Snippets - NestJS Tools Collection](vscode:extension/imgildev.vscode-nestjs-snippets-extension) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-snippets-extension "View on Marketplace") |
+| 245 | `imgildev.vscode-nextjs-generator` | [T3 Stack / Next.js / React File Generator](vscode:extension/imgildev.vscode-nextjs-generator) | [imgildev](#imgildev) | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nextjs-generator "View on Marketplace") |
+| 246 | `Infracost.infracost` | [Infracost](vscode:extension/Infracost.infracost) | [Infracost](#infracost) | [🌐](https://marketplace.visualstudio.com/items?itemName=Infracost.infracost "View on Marketplace") |
+| 247 | `innoverio.vscode-dbt-power-user` | [Power User for dbt](vscode:extension/innoverio.vscode-dbt-power-user) | [innoverio](#innoverio) | [🌐](https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user "View on Marketplace") |
+| 248 | `intersystems.language-server` | [InterSystems Language Server](vscode:extension/intersystems.language-server) | [intersystems](#intersystems) | [🌐](https://marketplace.visualstudio.com/items?itemName=intersystems.language-server "View on Marketplace") |
+| 249 | `ionic.ionic` | [Ionic](vscode:extension/ionic.ionic) | [ionic](#ionic) | [🌐](https://marketplace.visualstudio.com/items?itemName=ionic.ionic "View on Marketplace") |
+| 250 | `Iterative.dvc` | [DVC (deprecated)](vscode:extension/Iterative.dvc) | [Iterative](#iterative) | [🌐](https://marketplace.visualstudio.com/items?itemName=Iterative.dvc "View on Marketplace") |
+| 251 | `iulian-radu-at.find-unused-exports` | [Find unused exports](vscode:extension/iulian-radu-at.find-unused-exports) | [iulian-radu-at](#iulian-radu-at) | [🌐](https://marketplace.visualstudio.com/items?itemName=iulian-radu-at.find-unused-exports "View on Marketplace") |
+| 252 | `JakubKozera.csharp-dev-tools` | [C# Dev Tools](vscode:extension/JakubKozera.csharp-dev-tools) | [JakubKozera](#jakubkozera) | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools "View on Marketplace") |
+| 253 | `JakubKozera.github-copilot-code-reviewer` | [Github Copilot Code Reviewer](vscode:extension/JakubKozera.github-copilot-code-reviewer) | [JakubKozera](#jakubkozera) | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.github-copilot-code-reviewer "View on Marketplace") |
+| 254 | `JakubKozera.ms-sql-manager` | [MS SQL Manager](vscode:extension/JakubKozera.ms-sql-manager) | [JakubKozera](#jakubkozera) | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.ms-sql-manager "View on Marketplace") |
+| 255 | `JetBrains.intellij-server` | [Java and Kotlin by IntelliJ IDEA](vscode:extension/JetBrains.intellij-server) | [JetBrains](#jetbrains) | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.intellij-server "View on Marketplace") |
+| 256 | `JetBrains.kotlin-server` | [Kotlin by JetBrains](vscode:extension/JetBrains.kotlin-server) | [JetBrains](#jetbrains) | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") |
+| 257 | `JetBrains.resharper-code` | [C# by ReSharper](vscode:extension/JetBrains.resharper-code) | [JetBrains](#jetbrains) | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.resharper-code "View on Marketplace") |
+| 258 | `JFrog.jfrog-vscode-extension` | [JFrog](vscode:extension/JFrog.jfrog-vscode-extension) | [JFrog](#jfrog) | [🌐](https://marketplace.visualstudio.com/items?itemName=JFrog.jfrog-vscode-extension "View on Marketplace") |
+| 259 | `julialang.language-julia` | [Julia](vscode:extension/julialang.language-julia) | [julialang](#julialang) | [🌐](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia "View on Marketplace") |
+| 260 | `KendoUI.kendotemplatewizard` | [Kendo UI Productivity Tools](vscode:extension/KendoUI.kendotemplatewizard) | [KendoUI](#kendoui) | [🌐](https://marketplace.visualstudio.com/items?itemName=KendoUI.kendotemplatewizard "View on Marketplace") |
+| 261 | `kilocode.Kilo-Code` | [Kilo Code: AI Coding Agent and Copilot](vscode:extension/kilocode.Kilo-Code) | [kilocode](#kilocode) | [🌐](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code "View on Marketplace") |
+| 262 | `kodezi.kodezi` | [Kodezi AI, (Autocorrect & More) - for Python, JavaScript, TypeScript, C++, PHP, Java, C#, Ruby & more](vscode:extension/kodezi.kodezi) | [kodezi](#kodezi) | [🌐](https://marketplace.visualstudio.com/items?itemName=kodezi.kodezi "View on Marketplace") |
+| 263 | `Kombai.kombai` | [Kombai - Your AI design engineer](vscode:extension/Kombai.kombai) | [Kombai](#kombai) | [🌐](https://marketplace.visualstudio.com/items?itemName=Kombai.kombai "View on Marketplace") |
+| 264 | `laravel.vscode-laravel` | [Laravel](vscode:extension/laravel.vscode-laravel) | [laravel](#laravel) | [🌐](https://marketplace.visualstudio.com/items?itemName=laravel.vscode-laravel "View on Marketplace") |
+| 265 | `lextudio.iis` | [IIS and IIS Express extension for Visual Studio Code](vscode:extension/lextudio.iis) | [lextudio](#lextudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.iis "View on Marketplace") |
+| 266 | `lextudio.restructuredtext` | [reStructuredText](vscode:extension/lextudio.restructuredtext) | [lextudio](#lextudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext "View on Marketplace") |
+| 267 | `lextudio.restructuredtext-pack` | [Extension Pack for reStructuredText](vscode:extension/lextudio.restructuredtext-pack) | [lextudio](#lextudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext-pack "View on Marketplace") |
+| 268 | `Lightrun.lightrunplugin-saas` | [Lightrun](vscode:extension/Lightrun.lightrunplugin-saas) | [Lightrun](#lightrun) | [🌐](https://marketplace.visualstudio.com/items?itemName=Lightrun.lightrunplugin-saas "View on Marketplace") |
+| 269 | `llvm-vs-code-extensions.lldb-dap` | [LLDB DAP](vscode:extension/llvm-vs-code-extensions.lldb-dap) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.lldb-dap "View on Marketplace") |
+| 270 | `llvm-vs-code-extensions.vscode-clangd` | [clangd](vscode:extension/llvm-vs-code-extensions.vscode-clangd) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd "View on Marketplace") |
+| 271 | `llvm-vs-code-extensions.vscode-mlir` | [MLIR](vscode:extension/llvm-vs-code-extensions.vscode-mlir) | [llvm-vs-code-extensions](#llvm-vs-code-extensions) | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-mlir "View on Marketplace") |
+| 272 | `loiane.angular-extension-pack` | [Angular Extension Pack](vscode:extension/loiane.angular-extension-pack) | [loiane](#loiane) | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.angular-extension-pack "View on Marketplace") |
+| 273 | `loiane.java-spring-extension-pack` | [Extension Pack for Java + Spring](vscode:extension/loiane.java-spring-extension-pack) | [loiane](#loiane) | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.java-spring-extension-pack "View on Marketplace") |
+| 274 | `loiane.ts-extension-pack` | [TypeScript Extension Pack](vscode:extension/loiane.ts-extension-pack) | [loiane](#loiane) | [🌐](https://marketplace.visualstudio.com/items?itemName=loiane.ts-extension-pack "View on Marketplace") |
+| 275 | `lottiefiles.vscode-lottie` | [LottieFiles](vscode:extension/lottiefiles.vscode-lottie) | [lottiefiles](#lottiefiles) | [🌐](https://marketplace.visualstudio.com/items?itemName=lottiefiles.vscode-lottie "View on Marketplace") |
+| 276 | `luisfontes19.vscode-swissknife` | [Swissknife](vscode:extension/luisfontes19.vscode-swissknife) | [luisfontes19](#luisfontes19) | [🌐](https://marketplace.visualstudio.com/items?itemName=luisfontes19.vscode-swissknife "View on Marketplace") |
+| 277 | `marabesi.php-import-checker` | [PHP import checker](vscode:extension/marabesi.php-import-checker) | [marabesi](#marabesi) | [🌐](https://marketplace.visualstudio.com/items?itemName=marabesi.php-import-checker "View on Marketplace") |
+| 278 | `marimo-team.vscode-marimo` | [marimo](vscode:extension/marimo-team.vscode-marimo) | [marimo-team](#marimo-team) | [🌐](https://marketplace.visualstudio.com/items?itemName=marimo-team.vscode-marimo "View on Marketplace") |
+| 279 | `mark-wiemer.vscode-autohotkey-plus-plus` | [AHK++ (AutoHotkey Plus Plus)](vscode:extension/mark-wiemer.vscode-autohotkey-plus-plus) | [mark-wiemer](#mark-wiemer) | [🌐](https://marketplace.visualstudio.com/items?itemName=mark-wiemer.vscode-autohotkey-plus-plus "View on Marketplace") |
+| 280 | `marp-team.marp-vscode` | [Marp for VS Code](vscode:extension/marp-team.marp-vscode) | [marp-team](#marp-team) | [🌐](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode "View on Marketplace") |
+| 281 | `MarsCode.marscode-extension` | [TRAE AI: Coding Assistant](vscode:extension/MarsCode.marscode-extension) | [MarsCode](#marscode) | [🌐](https://marketplace.visualstudio.com/items?itemName=MarsCode.marscode-extension "View on Marketplace") |
+| 282 | `MathWorks.language-matlab` | [MATLAB](vscode:extension/MathWorks.language-matlab) | [MathWorks](#mathworks) | [🌐](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab "View on Marketplace") |
+| 283 | `MermaidChart.vscode-mermaid-chart` | [Mermaid](vscode:extension/MermaidChart.vscode-mermaid-chart) | [MermaidChart](#mermaidchart) | [🌐](https://marketplace.visualstudio.com/items?itemName=MermaidChart.vscode-mermaid-chart "View on Marketplace") |
+| 284 | `meta.pyrefly` | [Pyrefly - Python Language Tooling](vscode:extension/meta.pyrefly) | [meta](#meta) | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly "View on Marketplace") |
+| 285 | `meta.relay` | [Relay GraphQL](vscode:extension/meta.relay) | [meta](#meta) | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.relay "View on Marketplace") |
+| 286 | `Microchip.mplab-ai-coding-assistant` | [MPLAB AI Coding Assistant](vscode:extension/Microchip.mplab-ai-coding-assistant) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-ai-coding-assistant "View on Marketplace") |
+| 287 | `Microchip.mplab-clangd` | [Language Support for MPLAB](vscode:extension/Microchip.mplab-clangd) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-clangd "View on Marketplace") |
+| 288 | `Microchip.mplab-code-configurator` | [Code Configurator (MCC) for Microchip devices](vscode:extension/Microchip.mplab-code-configurator) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-code-configurator "View on Marketplace") |
+| 289 | `Microchip.mplab-core-da` | [Debug Adapter for MPLAB](vscode:extension/Microchip.mplab-core-da) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-core-da "View on Marketplace") |
+| 290 | `Microchip.mplab-data-visualizer` | [MPLAB Data Visualizer](vscode:extension/Microchip.mplab-data-visualizer) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-data-visualizer "View on Marketplace") |
+| 291 | `Microchip.mplab-extension-pack` | [MPLAB](vscode:extension/Microchip.mplab-extension-pack) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extension-pack "View on Marketplace") |
+| 292 | `Microchip.mplab-extensions-core` | [Services for MPLAB](vscode:extension/Microchip.mplab-extensions-core) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extensions-core "View on Marketplace") |
+| 293 | `Microchip.mplab-extensions-platforms` | [Platform for MPLAB](vscode:extension/Microchip.mplab-extensions-platforms) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-extensions-platforms "View on Marketplace") |
+| 294 | `Microchip.mplab-kconfig` | [Kconfig for MPLAB](vscode:extension/Microchip.mplab-kconfig) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-kconfig "View on Marketplace") |
+| 295 | `Microchip.mplab-ui` | [User Interfaces for MPLAB](vscode:extension/Microchip.mplab-ui) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplab-ui "View on Marketplace") |
+| 296 | `Microchip.mplabx-importer` | [Project Importer for MPLAB](vscode:extension/Microchip.mplabx-importer) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.mplabx-importer "View on Marketplace") |
+| 297 | `Microchip.runcmake` | [CMake Runner for MPLAB](vscode:extension/Microchip.runcmake) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.runcmake "View on Marketplace") |
+| 298 | `Microchip.toolchains` | [Toolchain Support for MPLAB](vscode:extension/Microchip.toolchains) | [Microchip](#microchip) | [🌐](https://marketplace.visualstudio.com/items?itemName=Microchip.toolchains "View on Marketplace") |
+| 299 | `microsoft-aspire.aspire-vscode` | [Aspire](vscode:extension/microsoft-aspire.aspire-vscode) | [microsoft-aspire](#microsoft-aspire) | [🌐](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode "View on Marketplace") |
+| 300 | `microsoft-IsvExpTools.powerplatform-vscode` | [Power Platform Tools](vscode:extension/microsoft-IsvExpTools.powerplatform-vscode) | [microsoft-IsvExpTools](#microsoft-isvexptools) | [🌐](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode "View on Marketplace") |
+| 301 | `million.million-lint` | [Million Lint](vscode:extension/million.million-lint) | [million](#million) | [🌐](https://marketplace.visualstudio.com/items?itemName=million.million-lint "View on Marketplace") |
+| 302 | `mindaro-dev.file-downloader` | [File Downloader](vscode:extension/mindaro-dev.file-downloader) | [mindaro-dev](#mindaro-dev) | [🌐](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader "View on Marketplace") |
+| 303 | `mindaro.mindaro` | [Bridge to Kubernetes](vscode:extension/mindaro.mindaro) | [mindaro](#mindaro) | [🌐](https://marketplace.visualstudio.com/items?itemName=mindaro.mindaro "View on Marketplace") |
+| 304 | `mistralai.mistral-code` | [Mistral Code Enterprise](vscode:extension/mistralai.mistral-code) | [mistralai](#mistralai) | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") |
+| 305 | `mistralai.mistral-vibe-code` | [Mistral Vibe](vscode:extension/mistralai.mistral-vibe-code) | [mistralai](#mistralai) | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-vibe-code "View on Marketplace") |
+| 306 | `mjmlio.vscode-mjml` | [MJML Official](vscode:extension/mjmlio.vscode-mjml) | [mjmlio](#mjmlio) | [🌐](https://marketplace.visualstudio.com/items?itemName=mjmlio.vscode-mjml "View on Marketplace") |
+| 307 | `modular-mojotools.vscode-mojo` | [Mojo 🔥](vscode:extension/modular-mojotools.vscode-mojo) | [modular-mojotools](#modular-mojotools) | [🌐](https://marketplace.visualstudio.com/items?itemName=modular-mojotools.vscode-mojo "View on Marketplace") |
+| 308 | `mojang-studios.minecraft-debugger` | [Minecraft Bedrock Debugger](vscode:extension/mojang-studios.minecraft-debugger) | [mojang-studios](#mojang-studios) | [🌐](https://marketplace.visualstudio.com/items?itemName=mojang-studios.minecraft-debugger "View on Marketplace") |
+| 309 | `mongodb.mongodb-vscode` | [MongoDB for VS Code](vscode:extension/mongodb.mongodb-vscode) | [mongodb](#mongodb) | [🌐](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode "View on Marketplace") |
+| 310 | `monokai.theme-monokai-pro-vscode` | [Monokai Pro](vscode:extension/monokai.theme-monokai-pro-vscode) | [monokai](#monokai) | [🌐](https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode "View on Marketplace") |
+| 311 | `ms-azure-devops.azure-pipelines` | [Azure Pipelines](vscode:extension/ms-azure-devops.azure-pipelines) | [ms-azure-devops](#ms-azure-devops) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines "View on Marketplace") |
+| 312 | `ms-azure-load-testing.microsoft-testing` | [Azure Load Testing](vscode:extension/ms-azure-load-testing.microsoft-testing) | [ms-azure-load-testing](#ms-azure-load-testing) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing "View on Marketplace") |
+| 313 | `ms-azurecache.vscode-azurecache` | [Azure Cache](vscode:extension/ms-azurecache.vscode-azurecache) | [ms-azurecache](#ms-azurecache) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azurecache.vscode-azurecache "View on Marketplace") |
+| 314 | `ms-azuretools.azure-dev` | [Azure Developer CLI](vscode:extension/ms-azuretools.azure-dev) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-dev "View on Marketplace") |
+| 315 | `ms-azuretools.vscode-apimanagement` | [Azure API Management](vscode:extension/ms-azuretools.vscode-apimanagement) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-apimanagement "View on Marketplace") |
+| 316 | `ms-azuretools.vscode-azure-github-copilot` | [GitHub Copilot for Azure](vscode:extension/ms-azuretools.vscode-azure-github-copilot) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-github-copilot "View on Marketplace") |
+| 317 | `ms-azuretools.vscode-azure-mcp-server` | [Azure MCP Server](vscode:extension/ms-azuretools.vscode-azure-mcp-server) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server "View on Marketplace") |
+| 318 | `ms-azuretools.vscode-azureappservice` | [Azure App Service](vscode:extension/ms-azuretools.vscode-azureappservice) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice "View on Marketplace") |
+| 319 | `ms-azuretools.vscode-azurecontainerapps` | [Azure Container Apps](vscode:extension/ms-azuretools.vscode-azurecontainerapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurecontainerapps "View on Marketplace") |
+| 320 | `ms-azuretools.vscode-azureeventgrid` | [Azure Event Grid](vscode:extension/ms-azuretools.vscode-azureeventgrid) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureeventgrid "View on Marketplace") |
+| 321 | `ms-azuretools.vscode-azurefunctions` | [Azure Functions](vscode:extension/ms-azuretools.vscode-azurefunctions) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions "View on Marketplace") |
+| 322 | `ms-azuretools.vscode-azurelogicapps` | [Azure Logic Apps (Standard)](vscode:extension/ms-azuretools.vscode-azurelogicapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps "View on Marketplace") |
+| 323 | `ms-azuretools.vscode-azureresourcegroups` | [Azure Resources](vscode:extension/ms-azuretools.vscode-azureresourcegroups) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups "View on Marketplace") |
+| 324 | `ms-azuretools.vscode-azurestaticwebapps` | [Azure Static Web Apps](vscode:extension/ms-azuretools.vscode-azurestaticwebapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps "View on Marketplace") |
+| 325 | `ms-azuretools.vscode-azurestorage` | [Azure Storage](vscode:extension/ms-azuretools.vscode-azurestorage) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestorage "View on Marketplace") |
+| 326 | `ms-azuretools.vscode-azureterraform` | [Microsoft Terraform](vscode:extension/ms-azuretools.vscode-azureterraform) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform "View on Marketplace") |
+| 327 | `ms-azuretools.vscode-azurevirtualmachines` | [Azure Virtual Machines](vscode:extension/ms-azuretools.vscode-azurevirtualmachines) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurevirtualmachines "View on Marketplace") |
+| 328 | `ms-azuretools.vscode-bicep` | [Bicep](vscode:extension/ms-azuretools.vscode-bicep) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep "View on Marketplace") |
+| 329 | `ms-azuretools.vscode-containers` | [Container Tools](vscode:extension/ms-azuretools.vscode-containers) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers "View on Marketplace") |
+| 330 | `ms-azuretools.vscode-cosmosdb` | [Azure Cosmos DB](vscode:extension/ms-azuretools.vscode-cosmosdb) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb "View on Marketplace") |
+| 331 | `ms-azuretools.vscode-dapr` | [Dapr](vscode:extension/ms-azuretools.vscode-dapr) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dapr "View on Marketplace") |
+| 332 | `ms-azuretools.vscode-dev-azurecloudshell-helper` | [vscode-dev-azurecloudshell-helper](vscode:extension/ms-azuretools.vscode-dev-azurecloudshell-helper) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper "View on Marketplace") |
+| 333 | `ms-azuretools.vscode-docker` | [Docker](vscode:extension/ms-azuretools.vscode-docker) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker "View on Marketplace") |
+| 334 | `ms-azuretools.vscode-logicapps` | [Azure Logic Apps (Consumption)](vscode:extension/ms-azuretools.vscode-logicapps) | [ms-azuretools](#ms-azuretools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-logicapps "View on Marketplace") |
+| 335 | `ms-bigdatatools.vscode-asa` | [Azure Stream Analytics Tools](vscode:extension/ms-bigdatatools.vscode-asa) | [ms-bigdatatools](#ms-bigdatatools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-bigdatatools.vscode-asa "View on Marketplace") |
+| 336 | `MS-CEINTL.vscode-language-pack-bg` | [Bulgarian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-bg) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-bg "View on Marketplace") |
+| 337 | `MS-CEINTL.vscode-language-pack-cs` | [Czech Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-cs) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-cs "View on Marketplace") |
+| 338 | `MS-CEINTL.vscode-language-pack-de` | [German Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-de) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-de "View on Marketplace") |
+| 339 | `MS-CEINTL.vscode-language-pack-es` | [Spanish Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-es) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es "View on Marketplace") |
+| 340 | `MS-CEINTL.vscode-language-pack-fr` | [French Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-fr) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-fr "View on Marketplace") |
+| 341 | `MS-CEINTL.vscode-language-pack-hu` | [Hungarian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-hu) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-hu "View on Marketplace") |
+| 342 | `MS-CEINTL.vscode-language-pack-it` | [Italian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-it) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-it "View on Marketplace") |
+| 343 | `MS-CEINTL.vscode-language-pack-ja` | [Japanese Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-ja) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja "View on Marketplace") |
+| 344 | `MS-CEINTL.vscode-language-pack-ko` | [Korean Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-ko) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ko "View on Marketplace") |
+| 345 | `MS-CEINTL.vscode-language-pack-pl` | [Polish Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-pl) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pl "View on Marketplace") |
+| 346 | `MS-CEINTL.vscode-language-pack-pt-BR` | [Portuguese (Brazil) Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR "View on Marketplace") |
+| 347 | `MS-CEINTL.vscode-language-pack-qps-ploc` | [Pseudo Language Language Pack](vscode:extension/MS-CEINTL.vscode-language-pack-qps-ploc) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-qps-ploc "View on Marketplace") |
+| 348 | `MS-CEINTL.vscode-language-pack-ru` | [Russian Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-ru) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ru "View on Marketplace") |
+| 349 | `MS-CEINTL.vscode-language-pack-tr` | [Turkish Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-tr) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-tr "View on Marketplace") |
+| 350 | `MS-CEINTL.vscode-language-pack-zh-hans` | [Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans "View on Marketplace") |
+| 351 | `MS-CEINTL.vscode-language-pack-zh-hant` | [Chinese (Traditional) Language Pack for Visual Studio Code](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hant) | [MS-CEINTL](#ms-ceintl) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hant "View on Marketplace") |
+| 352 | `ms-codespaces-tools.ado-codespaces-auth` | [Azure Devops Codespaces Authentication](vscode:extension/ms-codespaces-tools.ado-codespaces-auth) | [ms-codespaces-tools](#ms-codespaces-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-codespaces-tools.ado-codespaces-auth "View on Marketplace") |
+| 353 | `ms-CopilotStudio.vscode-copilotstudio` | [Copilot Studio](vscode:extension/ms-CopilotStudio.vscode-copilotstudio) | [ms-CopilotStudio](#ms-copilotstudio) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-CopilotStudio.vscode-copilotstudio "View on Marketplace") |
+| 354 | `MS-CST-E.vscode-devskim` | [DevSkim](vscode:extension/MS-CST-E.vscode-devskim) | [MS-CST-E](#ms-cst-e) | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim "View on Marketplace") |
+| 355 | `ms-dotnettools.blazorwasm-companion` | [Microsoft.AspNetCore.Razor.VSCode.BlazorWasmDebuggingExtension](vscode:extension/ms-dotnettools.blazorwasm-companion) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.blazorwasm-companion "View on Marketplace") |
+| 356 | `ms-dotnettools.csdevkit` | [C# Dev Kit](vscode:extension/ms-dotnettools.csdevkit) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit "View on Marketplace") |
+| 357 | `ms-dotnettools.csharp` | [C#](vscode:extension/ms-dotnettools.csharp) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp "View on Marketplace") |
+| 358 | `ms-dotnettools.dotnet-interactive-vscode` | [Polyglot Notebooks](vscode:extension/ms-dotnettools.dotnet-interactive-vscode) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode "View on Marketplace") |
+| 359 | `ms-dotnettools.dotnet-maui` | [.NET MAUI](vscode:extension/ms-dotnettools.dotnet-maui) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui "View on Marketplace") |
+| 360 | `ms-dotnettools.upgrade-agent` | [GitHub Copilot upgrade](vscode:extension/ms-dotnettools.upgrade-agent) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") |
+| 361 | `ms-dotnettools.vscode-dotnet-modernize` | [GitHub Copilot modernization for .NET](vscode:extension/ms-dotnettools.vscode-dotnet-modernize) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize "View on Marketplace") |
+| 362 | `ms-dotnettools.vscode-dotnet-pack` | [.NET Extension Pack](vscode:extension/ms-dotnettools.vscode-dotnet-pack) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack "View on Marketplace") |
+| 363 | `ms-dotnettools.vscode-dotnet-runtime` | [.NET Install Tool](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime "View on Marketplace") |
+| 364 | `ms-dotnettools.vscodeintellicode-csharp` | [IntelliCode for C# Dev Kit](vscode:extension/ms-dotnettools.vscodeintellicode-csharp) | [ms-dotnettools](#ms-dotnettools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscodeintellicode-csharp "View on Marketplace") |
+| 365 | `ms-dynamics-smb.al` | [AL Language extension for Microsoft Dynamics 365 Business Central](vscode:extension/ms-dynamics-smb.al) | [ms-dynamics-smb](#ms-dynamics-smb) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al "View on Marketplace") |
+| 366 | `ms-edgedevtools.vscode-edge-devtools` | [Microsoft Edge Tools for VS Code](vscode:extension/ms-edgedevtools.vscode-edge-devtools) | [ms-edgedevtools](#ms-edgedevtools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools "View on Marketplace") |
+| 367 | `ms-inkling.ms-inkling` | [Inkling](vscode:extension/ms-inkling.ms-inkling) | [ms-inkling](#ms-inkling) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling "View on Marketplace") |
+| 368 | `ms-iot.vscode-ros` | [ROS](vscode:extension/ms-iot.vscode-ros) | [ms-iot](#ms-iot) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-iot.vscode-ros "View on Marketplace") |
+| 369 | `ms-kubernetes-tools.kind-vscode` | [Kubernetes Kind](vscode:extension/ms-kubernetes-tools.kind-vscode) | [ms-kubernetes-tools](#ms-kubernetes-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kind-vscode "View on Marketplace") |
+| 370 | `ms-kubernetes-tools.vscode-aks-tools` | [Azure Kubernetes Service (AKS)](vscode:extension/ms-kubernetes-tools.vscode-aks-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools "View on Marketplace") |
+| 371 | `ms-kubernetes-tools.vscode-kubernetes-tools` | [Kubernetes](vscode:extension/ms-kubernetes-tools.vscode-kubernetes-tools) | [ms-kubernetes-tools](#ms-kubernetes-tools) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools "View on Marketplace") |
+| 372 | `ms-mssql.data-workspace-vscode` | [Data Workspace](vscode:extension/ms-mssql.data-workspace-vscode) | [ms-mssql](#ms-mssql) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.data-workspace-vscode "View on Marketplace") |
+| 373 | `ms-mssql.mssql` | [SQL Server (mssql)](vscode:extension/ms-mssql.mssql) | [ms-mssql](#ms-mssql) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql "View on Marketplace") |
 | 374 | `ms-mssql.sql-bindings-vscode` | [SQL Bindings](vscode:extension/ms-mssql.sql-bindings-vscode) | [ms-mssql](#ms-mssql) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-bindings-vscode "View on Marketplace") |
 | 375 | `ms-mssql.sql-database-projects-vscode` | [SQL Database Projects](vscode:extension/ms-mssql.sql-database-projects-vscode) | [ms-mssql](#ms-mssql) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-database-projects-vscode "View on Marketplace") |
 | 376 | `ms-ossdata.vscode-pgsql` | [PostgreSQL](vscode:extension/ms-ossdata.vscode-pgsql) | [ms-ossdata](#ms-ossdata) | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql "View on Marketplace") |
@@ -3913,7 +3906,7 @@ rating_coverage: 90.3%
 | 627 | `Shopify.ruby-lsp` | [Ruby LSP](vscode:extension/Shopify.ruby-lsp) | [Shopify](#shopify) | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-lsp "View on Marketplace") |
 | 628 | `Shopify.theme-check-vscode` | [Shopify Liquid](vscode:extension/Shopify.theme-check-vscode) | [Shopify](#shopify) | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.theme-check-vscode "View on Marketplace") |
 | 629 | `Shopify.vscode-shadowenv` | [shadowenv](vscode:extension/Shopify.vscode-shadowenv) | [Shopify](#shopify) | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.vscode-shadowenv "View on Marketplace") |
-| 630 | `Sixth.sixth-ai` | [Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, ](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
+| 630 | `Sixth.sixth-ai` | [Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, ](vscode:extension/Sixth.sixth-ai) | [Sixth](#sixth) | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") |
 | 631 | `Slint.slint` | [Slint](vscode:extension/Slint.slint) | [Slint](#slint) | [🌐](https://marketplace.visualstudio.com/items?itemName=Slint.slint "View on Marketplace") |
 | 632 | `smallcloud.codify` | [Refact – Open-Source AI Agent, Code Generator & Chat for JavaScript, Python, TypeScript, Java, PHP, Go, and more.](vscode:extension/smallcloud.codify) | [smallcloud](#smallcloud) | [🌐](https://marketplace.visualstudio.com/items?itemName=smallcloud.codify "View on Marketplace") |
 | 633 | `snowflake.snowflake-vsc` | [Snowflake](vscode:extension/snowflake.snowflake-vsc) | [snowflake](#snowflake) | [🌐](https://marketplace.visualstudio.com/items?itemName=snowflake.snowflake-vsc "View on Marketplace") |
@@ -4046,26 +4039,25 @@ rating_coverage: 90.3%
 | 760 | `vscjava.vscode-spring-initializr` | [Spring Initializr Java Support](vscode:extension/vscjava.vscode-spring-initializr) | [vscjava](#vscjava) | [🌐](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-initializr "View on Marketplace") |
 | 761 | `vscode-icons-team.vscode-icons` | [vscode-icons](vscode:extension/vscode-icons-team.vscode-icons) | [vscode-icons-team](#vscode-icons-team) | [🌐](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons "View on Marketplace") |
 | 762 | `Vue.volar` | [Vue (Official)](vscode:extension/Vue.volar) | [Vue](#vue) | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") |
-| 763 | `Vue.volar` | [Vue (Official)](vscode:extension/Vue.volar) | [Vue](#vue) | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") |
-| 764 | `WakaTime.vscode-wakatime` | [WakaTime](vscode:extension/WakaTime.vscode-wakatime) | [WakaTime](#wakatime) | [🌐](https://marketplace.visualstudio.com/items?itemName=WakaTime.vscode-wakatime "View on Marketplace") |
-| 765 | `WallabyJs.console-ninja` | [Console Ninja](vscode:extension/WallabyJs.console-ninja) | [WallabyJs](#wallabyjs) | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.console-ninja "View on Marketplace") |
-| 766 | `WallabyJs.quokka-vscode` | [Quokka.js](vscode:extension/WallabyJs.quokka-vscode) | [WallabyJs](#wallabyjs) | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode "View on Marketplace") |
-| 767 | `WallabyJs.wallaby-vscode` | [Wallaby.js](vscode:extension/WallabyJs.wallaby-vscode) | [WallabyJs](#wallabyjs) | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.wallaby-vscode "View on Marketplace") |
-| 768 | `WASTeamAccount.WebTemplateStudio-dev-nightly` | [Web Template Studio (Preview)](vscode:extension/WASTeamAccount.WebTemplateStudio-dev-nightly) | [WASTeamAccount](#wasteamaccount) | [🌐](https://marketplace.visualstudio.com/items?itemName=WASTeamAccount.WebTemplateStudio-dev-nightly "View on Marketplace") |
-| 769 | `WebNative.webnative` | [WebNative](vscode:extension/WebNative.webnative) | [WebNative](#webnative) | [🌐](https://marketplace.visualstudio.com/items?itemName=WebNative.webnative "View on Marketplace") |
-| 770 | `wix.glean` | [glean](vscode:extension/wix.glean) | [wix](#wix) | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.glean "View on Marketplace") |
-| 771 | `wix.vscode-import-cost` | [Import Cost](vscode:extension/wix.vscode-import-cost) | [wix](#wix) | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost "View on Marketplace") |
-| 772 | `WizCloud.wiz-vscode` | [Wiz Code](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | [🌐](https://marketplace.visualstudio.com/items?itemName=WizCloud.wiz-vscode "View on Marketplace") |
-| 773 | `Wokwi.wokwi-vscode` | [Wokwi Simulator](vscode:extension/Wokwi.wokwi-vscode) | [Wokwi](#wokwi) | [🌐](https://marketplace.visualstudio.com/items?itemName=Wokwi.wokwi-vscode "View on Marketplace") |
-| 774 | `xdebug.php-debug` | [PHP Debug](vscode:extension/xdebug.php-debug) | [xdebug](#xdebug) | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug "View on Marketplace") |
-| 775 | `xdebug.php-pack` | [PHP Extension Pack](vscode:extension/xdebug.php-pack) | [xdebug](#xdebug) | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-pack "View on Marketplace") |
-| 776 | `yocto-project.yocto-bitbake` | [Yocto Project BitBake](vscode:extension/yocto-project.yocto-bitbake) | [yocto-project](#yocto-project) | [🌐](https://marketplace.visualstudio.com/items?itemName=yocto-project.yocto-bitbake "View on Marketplace") |
-| 777 | `Yummygum.city-lights-icon-vsc` | [City Lights Icon package](vscode:extension/Yummygum.city-lights-icon-vsc) | [Yummygum](#yummygum) | [🌐](https://marketplace.visualstudio.com/items?itemName=Yummygum.city-lights-icon-vsc "View on Marketplace") |
-| 778 | `Yummygum.city-lights-theme` | [City Lights theme](vscode:extension/Yummygum.city-lights-theme) | [Yummygum](#yummygum) | [🌐](https://marketplace.visualstudio.com/items?itemName=Yummygum.city-lights-theme "View on Marketplace") |
-| 779 | `ZencoderAI.zencoder` | [Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | [🌐](https://marketplace.visualstudio.com/items?itemName=ZencoderAI.zencoder "View on Marketplace") |
-| 780 | `ziglang.vscode-zig` | [Zig Language](vscode:extension/ziglang.vscode-zig) | [ziglang](#ziglang) | [🌐](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig "View on Marketplace") |
-| 781 | `ZooCodeOrganization.zoo-code` | [Zoo Code](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | [🌐](https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code "View on Marketplace") |
-| 782 | `Zowe.vscode-extension-for-zowe` | [Zowe Explorer](vscode:extension/Zowe.vscode-extension-for-zowe) | [Zowe](#zowe) | [🌐](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe "View on Marketplace") |
+| 763 | `WakaTime.vscode-wakatime` | [WakaTime](vscode:extension/WakaTime.vscode-wakatime) | [WakaTime](#wakatime) | [🌐](https://marketplace.visualstudio.com/items?itemName=WakaTime.vscode-wakatime "View on Marketplace") |
+| 764 | `WallabyJs.console-ninja` | [Console Ninja](vscode:extension/WallabyJs.console-ninja) | [WallabyJs](#wallabyjs) | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.console-ninja "View on Marketplace") |
+| 765 | `WallabyJs.quokka-vscode` | [Quokka.js](vscode:extension/WallabyJs.quokka-vscode) | [WallabyJs](#wallabyjs) | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode "View on Marketplace") |
+| 766 | `WallabyJs.wallaby-vscode` | [Wallaby.js](vscode:extension/WallabyJs.wallaby-vscode) | [WallabyJs](#wallabyjs) | [🌐](https://marketplace.visualstudio.com/items?itemName=WallabyJs.wallaby-vscode "View on Marketplace") |
+| 767 | `WASTeamAccount.WebTemplateStudio-dev-nightly` | [Web Template Studio (Preview)](vscode:extension/WASTeamAccount.WebTemplateStudio-dev-nightly) | [WASTeamAccount](#wasteamaccount) | [🌐](https://marketplace.visualstudio.com/items?itemName=WASTeamAccount.WebTemplateStudio-dev-nightly "View on Marketplace") |
+| 768 | `WebNative.webnative` | [WebNative](vscode:extension/WebNative.webnative) | [WebNative](#webnative) | [🌐](https://marketplace.visualstudio.com/items?itemName=WebNative.webnative "View on Marketplace") |
+| 769 | `wix.glean` | [glean](vscode:extension/wix.glean) | [wix](#wix) | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.glean "View on Marketplace") |
+| 770 | `wix.vscode-import-cost` | [Import Cost](vscode:extension/wix.vscode-import-cost) | [wix](#wix) | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost "View on Marketplace") |
+| 771 | `WizCloud.wiz-vscode` | [Wiz Code](vscode:extension/WizCloud.wiz-vscode) | [WizCloud](#wizcloud) | [🌐](https://marketplace.visualstudio.com/items?itemName=WizCloud.wiz-vscode "View on Marketplace") |
+| 772 | `Wokwi.wokwi-vscode` | [Wokwi Simulator](vscode:extension/Wokwi.wokwi-vscode) | [Wokwi](#wokwi) | [🌐](https://marketplace.visualstudio.com/items?itemName=Wokwi.wokwi-vscode "View on Marketplace") |
+| 773 | `xdebug.php-debug` | [PHP Debug](vscode:extension/xdebug.php-debug) | [xdebug](#xdebug) | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug "View on Marketplace") |
+| 774 | `xdebug.php-pack` | [PHP Extension Pack](vscode:extension/xdebug.php-pack) | [xdebug](#xdebug) | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-pack "View on Marketplace") |
+| 775 | `yocto-project.yocto-bitbake` | [Yocto Project BitBake](vscode:extension/yocto-project.yocto-bitbake) | [yocto-project](#yocto-project) | [🌐](https://marketplace.visualstudio.com/items?itemName=yocto-project.yocto-bitbake "View on Marketplace") |
+| 776 | `Yummygum.city-lights-icon-vsc` | [City Lights Icon package](vscode:extension/Yummygum.city-lights-icon-vsc) | [Yummygum](#yummygum) | [🌐](https://marketplace.visualstudio.com/items?itemName=Yummygum.city-lights-icon-vsc "View on Marketplace") |
+| 777 | `Yummygum.city-lights-theme` | [City Lights theme](vscode:extension/Yummygum.city-lights-theme) | [Yummygum](#yummygum) | [🌐](https://marketplace.visualstudio.com/items?itemName=Yummygum.city-lights-theme "View on Marketplace") |
+| 778 | `ZencoderAI.zencoder` | [Zencoder: AI Coding Agent and Chat for Python, Javascript, Typescript, Java, Go, and more](vscode:extension/ZencoderAI.zencoder) | [ZencoderAI](#zencoderai) | [🌐](https://marketplace.visualstudio.com/items?itemName=ZencoderAI.zencoder "View on Marketplace") |
+| 779 | `ziglang.vscode-zig` | [Zig Language](vscode:extension/ziglang.vscode-zig) | [ziglang](#ziglang) | [🌐](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig "View on Marketplace") |
+| 780 | `ZooCodeOrganization.zoo-code` | [Zoo Code](vscode:extension/ZooCodeOrganization.zoo-code) | [ZooCodeOrganization](#zoocodeorganization) | [🌐](https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code "View on Marketplace") |
+| 781 | `Zowe.vscode-extension-for-zowe` | [Zowe Explorer](vscode:extension/Zowe.vscode-extension-for-zowe) | [Zowe](#zowe) | [🌐](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe "View on Marketplace") |
 
 </details>
 
@@ -4079,8 +4071,8 @@ rating_coverage: 90.3%
 
 | Rank | Domain | Publishers | Extensions | Total Installs | Top Extension |
 |:----:|--------|:----------:|:----------:|:--------------:|---------------|
-| 🥇 | [`microsoft.com`](#domain-microsoft-com) | 58 | 230 | **2768.4M** | Python (248.9M) |
-| 🥈 | [`github.com`](#domain-github-com) | 1 | 10 | **239.4M** | GitHub Copilot Chat (79.7M) |
+| 🥇 | [`microsoft.com`](#domain-microsoft-com) | 58 | 230 | **2779M** | Python (249M) |
+| 🥈 | [`github.com`](#domain-github-com) | 1 | 10 | **239.5M** | GitHub Copilot Chat (79.7M) |
 | 🥉 | [`redhat.com`](#domain-redhat-com) | 1 | 20 | **110.9M** | Language Support for Java(TM) by Red Hat (59.3M) |
 | 4. | [`prettier.io`](#domain-prettier-io) | 1 | 1 | **73.5M** | Prettier - Code formatter (73.5M) |
 | 5. | [`gitkraken.com`](#domain-gitkraken-com) | 1 | 1 | **54.4M** | GitLens — Git supercharged (54.4M) |
@@ -4094,18 +4086,18 @@ rating_coverage: 90.3%
 | 13. | [`streetsidesoftware.com`](#domain-streetsidesoftware-com) | 1 | 25 | **22M** | Code Spell Checker (18.8M) |
 | 14. | [`go.dev`](#domain-go-dev) | 1 | 2 | **20.9M** | Go (20.3M) |
 | 15. | [`openai.com`](#domain-openai-com) | 1 | 2 | **20.7M** | Codex – OpenAI’s coding agent (17.7M) |
-| 16. | [`vuejs.org`](#domain-vuejs-org) | 1 | 2 | **20.2M** | Vue (Official) (10.1M) |
-| 17. | [`intelephense.com`](#domain-intelephense-com) | 1 | 1 | **18.3M** | PHP Intelephense (18.3M) |
-| 18. | [`tailwindcss.com`](#domain-tailwindcss-com) | 1 | 1 | **15.1M** | Tailwind CSS IntelliSense (15.1M) |
-| 19. | [`database-client.com`](#domain-database-client-com) | 1 | 15 | **13.2M** | Database Client JDBC (4.5M) |
-| 20. | [`vmware.com`](#domain-vmware-com) | 1 | 4 | **13M** | Spring Boot Tools (6.1M) |
-| 21. | [`dlaa.me`](#domain-dlaa-me) | 1 | 1 | **12.7M** | markdownlint (12.7M) |
-| 22. | [`google.com`](#domain-google-com) | 1 | 5 | **11.6M** | Gemini Code Assist (5.9M) |
-| 23. | [`draculatheme.com`](#domain-draculatheme-com) | 1 | 1 | **11.2M** | Dracula Theme Official (11.2M) |
+| 16. | [`intelephense.com`](#domain-intelephense-com) | 1 | 1 | **18.3M** | PHP Intelephense (18.3M) |
+| 17. | [`tailwindcss.com`](#domain-tailwindcss-com) | 1 | 1 | **15.1M** | Tailwind CSS IntelliSense (15.1M) |
+| 18. | [`database-client.com`](#domain-database-client-com) | 1 | 15 | **13.2M** | Database Client JDBC (4.5M) |
+| 19. | [`vmware.com`](#domain-vmware-com) | 1 | 4 | **13M** | Spring Boot Tools (6.1M) |
+| 20. | [`dlaa.me`](#domain-dlaa-me) | 1 | 1 | **12.7M** | markdownlint (12.7M) |
+| 21. | [`google.com`](#domain-google-com) | 1 | 5 | **11.6M** | Gemini Code Assist (5.9M) |
+| 22. | [`draculatheme.com`](#domain-draculatheme-com) | 1 | 1 | **11.2M** | Dracula Theme Official (11.2M) |
+| 23. | [`vuejs.org`](#domain-vuejs-org) | 1 | 1 | **10.1M** | Vue (Official) (10.1M) |
 | 24. | [`angular.dev`](#domain-angular-dev) | 1 | 1 | **10M** | Angular Language Service (10M) |
 | 25. | [`tabnine.com`](#domain-tabnine-com) | 1 | 2 | **9.8M** | (Legacy) Tabnine (9.7M) |
 | 26. | [`rust-lang.org`](#domain-rust-lang-org) | 1 | 2 | **8.9M** | rust-analyzer (7M) |
-| 27. | [`oracle.com`](#domain-oracle-com) | 1 | 4 | **8.5M** | Java (6.8M) |
+| 27. | [`oracle.com`](#domain-oracle-com) | 1 | 4 | **8.5M** | Java (6.9M) |
 | 28. | [`thunderclient.com`](#domain-thunderclient-com) | 1 | 1 | **7.8M** | Thunder Client (7.8M) |
 | 29. | [`hashicorp.com`](#domain-hashicorp-com) | 1 | 3 | **7.7M** | HashiCorp Terraform (7M) |
 | 30. | [`platformio.org`](#domain-platformio-org) | 1 | 1 | **7.6M** | PlatformIO IDE (7.6M) |
@@ -4118,13 +4110,13 @@ rating_coverage: 90.3%
 
 | Rank | Publisher | Display Name | Domain | Ext. | Installs |
 |:----:|-----------|--------------|--------|:----:|:--------:|
-| 🥇 | [**ms-python**](#ms-python) | Microsoft | `microsoft.com` | 11 | **736.8M** |
-| 🥈 | [**ms-vscode**](#ms-vscode) | Microsoft | `microsoft.com` | 65 | **471M** |
-| 🥉 | [**ms-toolsai**](#ms-toolsai) | Microsoft | `microsoft.com` | 13 | **449.4M** |
+| 🥇 | [**ms-python**](#ms-python) | Microsoft | `microsoft.com` | 11 | **737M** |
+| 🥈 | [**ms-vscode**](#ms-vscode) | Microsoft | `microsoft.com` | 65 | **471.1M** |
+| 🥉 | [**ms-toolsai**](#ms-toolsai) | Microsoft | `microsoft.com` | 13 | **449.5M** |
 | 4. | [**vscjava**](#vscjava) | Microsoft | `microsoft.com` | 11 | **297.5M** |
-| 5. | [**GitHub**](#github) | GitHub | `github.com` | 10 | **239.4M** |
+| 5. | [**GitHub**](#github) | GitHub | `github.com` | 10 | **239.5M** |
 | 6. | [**ms-vscode-remote**](#ms-vscode-remote) | Microsoft | `microsoft.com` | 6 | **170.1M** |
-| 7. | [**MS-CEINTL**](#ms-ceintl) | Microsoft | `microsoft.com` | 16 | **146.1M** |
+| 7. | [**MS-CEINTL**](#ms-ceintl) | Microsoft | `microsoft.com` | 16 | **146.2M** |
 | 8. | [**ms-azuretools**](#ms-azuretools) | Microsoft | `microsoft.com` | 21 | **116.1M** |
 | 9. | [**VisualStudioExptTeam**](#visualstudioexptteam) | Microsoft | `microsoft.com` | 4 | **110.9M** |
 | 10. | [**redhat**](#redhat) | Red Hat | `redhat.com` | 20 | **110.9M** |
@@ -4136,8 +4128,8 @@ rating_coverage: 90.3%
 | 16. | [**Dart-Code**](#dart-code) | Dart Code | `dartcode.org` | 2 | **31.7M** |
 | 17. | [**MS-vsliveshare**](#ms-vsliveshare) | Microsoft | `microsoft.com` | 2 | **30.1M** |
 | 18. | [**salesforce**](#salesforce) | Salesforce | `salesforce.com` | 36 | **29.8M** |
-| 19. | [**DEVSENSE**](#devsense) | DEVSENSE | `devsense.com` | 4 | **27.1M** |
-| 20. | [**vscode-icons-team**](#vscode-icons-team) | VSCode Icons Team | `vscodeicons.team` | 1 | **24.9M** |
+| 19. | [**ms-mssql**](#ms-mssql) | Microsoft | `microsoft.com` | 4 | **28.1M** |
+| 20. | [**DEVSENSE**](#devsense) | DEVSENSE | `devsense.com` | 4 | **27.1M** |
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 
@@ -4161,8 +4153,8 @@ rating_coverage: 90.3%
 | 12. | `arm.com` | 1 | 8 | [**→ View**](#domain-arm-com) |
 | 13. | `qt.io` | 1 | 7 | [**→ View**](#domain-qt-io) |
 | 14. | `duotify.com` | 1 | 6 | [**→ View**](#domain-duotify-com) |
-| 15. | `imgil.dev` | 1 | 6 | [**→ View**](#domain-imgil-dev) |
-| 16. | `shopify.com` | 1 | 6 | [**→ View**](#domain-shopify-com) |
+| 15. | `shopify.com` | 1 | 6 | [**→ View**](#domain-shopify-com) |
+| 16. | `imgil.dev` | 1 | 6 | [**→ View**](#domain-imgil-dev) |
 | 17. | `nordicsemi.com` | 1 | 5 | [**→ View**](#domain-nordicsemi-com) |
 | 18. | `google.com` | 1 | 5 | [**→ View**](#domain-google-com) |
 | 19. | `elio.codes` | 1 | 5 | [**→ View**](#domain-elio-codes) |
@@ -4195,8 +4187,8 @@ rating_coverage: 90.3%
 | 12 | [`arm.com`](#domain-arm-com) | 1 | 8 | 1% |
 | 13 | [`qt.io`](#domain-qt-io) | 1 | 7 | 0.9% |
 | 14 | [`duotify.com`](#domain-duotify-com) | 1 | 6 | 0.8% |
-| 15 | [`imgil.dev`](#domain-imgil-dev) | 1 | 6 | 0.8% |
-| 16 | [`shopify.com`](#domain-shopify-com) | 1 | 6 | 0.8% |
+| 15 | [`shopify.com`](#domain-shopify-com) | 1 | 6 | 0.8% |
+| 16 | [`imgil.dev`](#domain-imgil-dev) | 1 | 6 | 0.8% |
 | 17 | [`nordicsemi.com`](#domain-nordicsemi-com) | 1 | 5 | 0.6% |
 | 18 | [`google.com`](#domain-google-com) | 1 | 5 | 0.6% |
 | 19 | [`elio.codes`](#domain-elio-codes) | 1 | 5 | 0.6% |
@@ -4204,123 +4196,123 @@ rating_coverage: 90.3%
 | 21 | [`particle.io`](#domain-particle-io) | 1 | 4 | 0.5% |
 | 22 | [`vmware.com`](#domain-vmware-com) | 1 | 4 | 0.5% |
 | 23 | [`gbrueckl.at`](#domain-gbrueckl-at) | 1 | 4 | 0.5% |
-| 24 | [`broadcom.com`](#domain-broadcom-com) | 1 | 4 | 0.5% |
-| 25 | [`devsense.com`](#domain-devsense-com) | 1 | 4 | 0.5% |
+| 24 | [`devsense.com`](#domain-devsense-com) | 1 | 4 | 0.5% |
+| 25 | [`broadcom.com`](#domain-broadcom-com) | 1 | 4 | 0.5% |
 | 26 | [`oracle.com`](#domain-oracle-com) | 1 | 4 | 0.5% |
-| 27 | [`emberjs.com`](#domain-emberjs-com) | 1 | 3 | 0.4% |
-| 28 | [`hediet.de`](#domain-hediet-de) | 1 | 3 | 0.4% |
-| 29 | [`stripe.com`](#domain-stripe-com) | 1 | 3 | 0.4% |
-| 30 | [`jetbrains.com`](#domain-jetbrains-com) | 1 | 3 | 0.4% |
-| 31 | [`graphql.org`](#domain-graphql-org) | 1 | 3 | 0.4% |
-| 32 | [`jakubkozera.dev`](#domain-jakubkozera-dev) | 1 | 3 | 0.4% |
-| 33 | [`google.com`](#domain-google-com) | 1 | 3 | 0.4% |
-| 34 | [`wallabyjs.com`](#domain-wallabyjs-com) | 1 | 3 | 0.4% |
-| 35 | [`llvm.org`](#domain-llvm-org) | 1 | 3 | 0.4% |
-| 36 | [`gitpod.io`](#domain-gitpod-io) | 1 | 3 | 0.4% |
-| 37 | [`loiane.com`](#domain-loiane-com) | 1 | 3 | 0.4% |
-| 38 | [`lextudio.com`](#domain-lextudio-com) | 1 | 3 | 0.4% |
-| 39 | [`hashicorp.com`](#domain-hashicorp-com) | 1 | 3 | 0.4% |
-| 40 | [`em-ide.com`](#domain-em-ide-com) | 1 | 3 | 0.4% |
+| 27 | [`graphql.org`](#domain-graphql-org) | 1 | 3 | 0.4% |
+| 28 | [`stripe.com`](#domain-stripe-com) | 1 | 3 | 0.4% |
+| 29 | [`jetbrains.com`](#domain-jetbrains-com) | 1 | 3 | 0.4% |
+| 30 | [`wallabyjs.com`](#domain-wallabyjs-com) | 1 | 3 | 0.4% |
+| 31 | [`lextudio.com`](#domain-lextudio-com) | 1 | 3 | 0.4% |
+| 32 | [`google.com`](#domain-google-com) | 1 | 3 | 0.4% |
+| 33 | [`hashicorp.com`](#domain-hashicorp-com) | 1 | 3 | 0.4% |
+| 34 | [`emberjs.com`](#domain-emberjs-com) | 1 | 3 | 0.4% |
+| 35 | [`gitpod.io`](#domain-gitpod-io) | 1 | 3 | 0.4% |
+| 36 | [`loiane.com`](#domain-loiane-com) | 1 | 3 | 0.4% |
+| 37 | [`hediet.de`](#domain-hediet-de) | 1 | 3 | 0.4% |
+| 38 | [`em-ide.com`](#domain-em-ide-com) | 1 | 3 | 0.4% |
+| 39 | [`jakubkozera.dev`](#domain-jakubkozera-dev) | 1 | 3 | 0.4% |
+| 40 | [`llvm.org`](#domain-llvm-org) | 1 | 3 | 0.4% |
 | 41 | [`databricks.com`](#domain-databricks-com) | 1 | 3 | 0.4% |
-| 42 | [`arbs.io`](#domain-arbs-io) | 1 | 3 | 0.4% |
+| 42 | [`catppuccin.com`](#domain-catppuccin-com) | 1 | 3 | 0.4% |
 | 43 | [`telerik.com`](#domain-telerik-com) | 2 | 3 | 0.4% |
-| 44 | [`catppuccin.com`](#domain-catppuccin-com) | 1 | 3 | 0.4% |
-| 45 | [`huggingface.co`](#domain-huggingface-co) | 1 | 2 | 0.3% |
-| 46 | [`vuejs.org`](#domain-vuejs-org) | 1 | 2 | 0.3% |
-| 47 | [`wix.com`](#domain-wix-com) | 1 | 2 | 0.3% |
-| 48 | [`tabnine.com`](#domain-tabnine-com) | 1 | 2 | 0.3% |
-| 49 | [`expo.dev`](#domain-expo-dev) | 1 | 2 | 0.3% |
-| 50 | [`mistral.ai`](#domain-mistral-ai) | 1 | 2 | 0.3% |
+| 44 | [`arbs.io`](#domain-arbs-io) | 1 | 3 | 0.4% |
+| 45 | [`amazon.com`](#domain-amazon-com) | 1 | 2 | 0.3% |
+| 46 | [`astro.build`](#domain-astro-build) | 1 | 2 | 0.3% |
+| 47 | [`tabnine.com`](#domain-tabnine-com) | 1 | 2 | 0.3% |
+| 48 | [`expo.dev`](#domain-expo-dev) | 1 | 2 | 0.3% |
+| 49 | [`mistral.ai`](#domain-mistral-ai) | 1 | 2 | 0.3% |
+| 50 | [`microsoft.com`](#domain-microsoft-com) | 2 | 2 | 0.3% |
 | 51 | [`checkmarx.com`](#domain-checkmarx-com) | 1 | 2 | 0.3% |
-| 52 | [`microsoft.com`](#domain-microsoft-com) | 2 | 2 | 0.3% |
-| 53 | [`astro.build`](#domain-astro-build) | 1 | 2 | 0.3% |
-| 54 | [`astral.sh`](#domain-astral-sh) | 2 | 2 | 0.3% |
-| 55 | [`meta.com`](#domain-meta-com) | 1 | 2 | 0.3% |
+| 52 | [`astral.sh`](#domain-astral-sh) | 2 | 2 | 0.3% |
+| 53 | [`runme.dev`](#domain-runme-dev) | 1 | 2 | 0.3% |
+| 54 | [`meta.com`](#domain-meta-com) | 1 | 2 | 0.3% |
+| 55 | [`wix.com`](#domain-wix-com) | 1 | 2 | 0.3% |
 | 56 | [`altimate.ai`](#domain-altimate-ai) | 2 | 2 | 0.3% |
-| 57 | [`runme.dev`](#domain-runme-dev) | 1 | 2 | 0.3% |
-| 58 | [`vexrobotics.com`](#domain-vexrobotics-com) | 1 | 2 | 0.3% |
-| 59 | [`amazon.com`](#domain-amazon-com) | 1 | 2 | 0.3% |
+| 57 | [`vexrobotics.com`](#domain-vexrobotics-com) | 1 | 2 | 0.3% |
+| 58 | [`robotcode.io`](#domain-robotcode-io) | 1 | 2 | 0.3% |
+| 59 | [`ahmadawais.com`](#domain-ahmadawais-com) | 1 | 2 | 0.3% |
 | 60 | [`go.dev`](#domain-go-dev) | 1 | 2 | 0.3% |
-| 61 | [`robotcode.io`](#domain-robotcode-io) | 1 | 2 | 0.3% |
-| 62 | [`xdebug.org`](#domain-xdebug-org) | 1 | 2 | 0.3% |
-| 63 | [`nvidia.com`](#domain-nvidia-com) | 1 | 2 | 0.3% |
-| 64 | [`sourcegraph.com`](#domain-sourcegraph-com) | 1 | 2 | 0.3% |
-| 65 | [`openai.com`](#domain-openai-com) | 1 | 2 | 0.3% |
-| 66 | [`iar.com`](#domain-iar-com) | 1 | 2 | 0.3% |
-| 67 | [`dartcode.org`](#domain-dartcode-org) | 1 | 2 | 0.3% |
-| 68 | [`ahmadawais.com`](#domain-ahmadawais-com) | 1 | 2 | 0.3% |
-| 69 | [`calva.io`](#domain-calva-io) | 1 | 2 | 0.3% |
-| 70 | [`rocketsoftware.com`](#domain-rocketsoftware-com) | 1 | 2 | 0.3% |
-| 71 | [`ng-alain.com`](#domain-ng-alain-com) | 1 | 2 | 0.3% |
-| 72 | [`prisma.io`](#domain-prisma-io) | 1 | 2 | 0.3% |
-| 73 | [`espressif.com`](#domain-espressif-com) | 1 | 2 | 0.3% |
-| 74 | [`yummygum.com`](#domain-yummygum-com) | 1 | 2 | 0.3% |
-| 75 | [`rust-lang.org`](#domain-rust-lang-org) | 1 | 2 | 0.3% |
-| 76 | [`traycer.ai`](#domain-traycer-ai) | 1 | 1 | 0.1% |
-| 77 | [`trysixth.com`](#domain-trysixth-com) | 1 | 1 | 0.1% |
-| 78 | [`timheuer.com`](#domain-timheuer-com) | 1 | 1 | 0.1% |
+| 61 | [`xdebug.org`](#domain-xdebug-org) | 1 | 2 | 0.3% |
+| 62 | [`yummygum.com`](#domain-yummygum-com) | 1 | 2 | 0.3% |
+| 63 | [`prisma.io`](#domain-prisma-io) | 1 | 2 | 0.3% |
+| 64 | [`nvidia.com`](#domain-nvidia-com) | 1 | 2 | 0.3% |
+| 65 | [`espressif.com`](#domain-espressif-com) | 1 | 2 | 0.3% |
+| 66 | [`sourcegraph.com`](#domain-sourcegraph-com) | 1 | 2 | 0.3% |
+| 67 | [`ng-alain.com`](#domain-ng-alain-com) | 1 | 2 | 0.3% |
+| 68 | [`openai.com`](#domain-openai-com) | 1 | 2 | 0.3% |
+| 69 | [`rust-lang.org`](#domain-rust-lang-org) | 1 | 2 | 0.3% |
+| 70 | [`calva.io`](#domain-calva-io) | 1 | 2 | 0.3% |
+| 71 | [`huggingface.co`](#domain-huggingface-co) | 1 | 2 | 0.3% |
+| 72 | [`rocketsoftware.com`](#domain-rocketsoftware-com) | 1 | 2 | 0.3% |
+| 73 | [`dartcode.org`](#domain-dartcode-org) | 1 | 2 | 0.3% |
+| 74 | [`iar.com`](#domain-iar-com) | 1 | 2 | 0.3% |
+| 75 | [`tylerleonhardt.com`](#domain-tylerleonhardt-com) | 1 | 1 | 0.1% |
+| 76 | [`timheuer.com`](#domain-timheuer-com) | 1 | 1 | 0.1% |
+| 77 | [`traycer.ai`](#domain-traycer-ai) | 1 | 1 | 0.1% |
+| 78 | [`raspberrypi.com`](#domain-raspberrypi-com) | 1 | 1 | 0.1% |
 | 79 | [`redis.io`](#domain-redis-io) | 1 | 1 | 0.1% |
 | 80 | [`towardsthecloud.com`](#domain-towardsthecloud-com) | 1 | 1 | 0.1% |
-| 81 | [`raspberrypi.com`](#domain-raspberrypi-com) | 1 | 1 | 0.1% |
+| 81 | [`trysixth.com`](#domain-trysixth-com) | 1 | 1 | 0.1% |
 | 82 | [`redocly.com`](#domain-redocly-com) | 1 | 1 | 0.1% |
 | 83 | [`stately.ai`](#domain-stately-ai) | 1 | 1 | 0.1% |
-| 84 | [`tailwindcss.com`](#domain-tailwindcss-com) | 1 | 1 | 0.1% |
-| 85 | [`thesecurityvault.com`](#domain-thesecurityvault-com) | 1 | 1 | 0.1% |
-| 86 | [`spydra.app`](#domain-spydra-app) | 1 | 1 | 0.1% |
-| 87 | [`solomonkinard.com`](#domain-solomonkinard-com) | 1 | 1 | 0.1% |
-| 88 | [`tylerleonhardt.com`](#domain-tylerleonhardt-com) | 1 | 1 | 0.1% |
-| 89 | [`stylelint.io`](#domain-stylelint-io) | 1 | 1 | 0.1% |
-| 90 | [`supabase.com`](#domain-supabase-com) | 1 | 1 | 0.1% |
-| 91 | [`snyk.io`](#domain-snyk-io) | 1 | 1 | 0.1% |
-| 92 | [`svelte.dev`](#domain-svelte-dev) | 1 | 1 | 0.1% |
-| 93 | [`swift.org`](#domain-swift-org) | 1 | 1 | 0.1% |
-| 94 | [`swmansion.com`](#domain-swmansion-com) | 1 | 1 | 0.1% |
-| 95 | [`tabbyml.com`](#domain-tabbyml-com) | 1 | 1 | 0.1% |
-| 96 | [`snowflake.com`](#domain-snowflake-com) | 1 | 1 | 0.1% |
-| 97 | [`slint.dev`](#domain-slint-dev) | 1 | 1 | 0.1% |
-| 98 | [`semanticdiff.com`](#domain-semanticdiff-com) | 1 | 1 | 0.1% |
-| 99 | [`taskfile.dev`](#domain-taskfile-dev) | 1 | 1 | 0.1% |
-| 100 | [`testdouble.com`](#domain-testdouble-com) | 1 | 1 | 0.1% |
-| 101 | [`tilt.dev`](#domain-tilt-dev) | 1 | 1 | 0.1% |
-| 102 | [`undo.io`](#domain-undo-io) | 1 | 1 | 0.1% |
-| 103 | [`amlovey.com`](#domain-amlovey-com) | 1 | 1 | 0.1% |
-| 104 | [`unifiedjs.com`](#domain-unifiedjs-com) | 1 | 1 | 0.1% |
-| 105 | [`mathworks.com`](#domain-mathworks-com) | 1 | 1 | 0.1% |
-| 106 | [`minecraft.net`](#domain-minecraft-net) | 1 | 1 | 0.1% |
-| 107 | [`modular.com`](#domain-modular-com) | 1 | 1 | 0.1% |
-| 108 | [`nv5geospatialsoftware.com`](#domain-nv5geospatialsoftware-com) | 1 | 1 | 0.1% |
-| 109 | [`nxp.com`](#domain-nxp-com) | 1 | 1 | 0.1% |
-| 110 | [`puppet.com`](#domain-puppet-com) | 1 | 1 | 0.1% |
-| 111 | [`sas.com`](#domain-sas-com) | 1 | 1 | 0.1% |
-| 112 | [`seito.de`](#domain-seito-de) | 1 | 1 | 0.1% |
-| 113 | [`smallcloud.ai`](#domain-smallcloud-ai) | 1 | 1 | 0.1% |
-| 114 | [`sonarsource.com`](#domain-sonarsource-com) | 1 | 1 | 0.1% |
-| 115 | [`splunk.com`](#domain-splunk-com) | 1 | 1 | 0.1% |
-| 116 | [`stackspot.com`](#domain-stackspot-com) | 1 | 1 | 0.1% |
-| 117 | [`thunderclient.com`](#domain-thunderclient-com) | 1 | 1 | 0.1% |
-| 118 | [`tooltitude.com`](#domain-tooltitude-com) | 1 | 1 | 0.1% |
-| 119 | [`turboconsolelog.io`](#domain-turboconsolelog-io) | 1 | 1 | 0.1% |
-| 120 | [`usebruno.com`](#domain-usebruno-com) | 1 | 1 | 0.1% |
-| 121 | [`veracode.com`](#domain-veracode-com) | 1 | 1 | 0.1% |
-| 122 | [`wiz.io`](#domain-wiz-io) | 1 | 1 | 0.1% |
-| 123 | [`yoctoproject.org`](#domain-yoctoproject-org) | 1 | 1 | 0.1% |
-| 124 | [`zencoder.ai`](#domain-zencoder-ai) | 1 | 1 | 0.1% |
-| 125 | [`ziglang.org`](#domain-ziglang-org) | 1 | 1 | 0.1% |
-| 126 | [`marscode.com`](#domain-marscode-com) | 1 | 1 | 0.1% |
-| 127 | [`unfoldai.io`](#domain-unfoldai-io) | 1 | 1 | 0.1% |
-| 128 | [`kodezi.com`](#domain-kodezi-com) | 1 | 1 | 0.1% |
-| 129 | [`getdbt.com`](#domain-getdbt-com) | 1 | 1 | 0.1% |
-| 130 | [`upstash.com`](#domain-upstash-com) | 1 | 1 | 0.1% |
-| 131 | [`versionlens.net`](#domain-versionlens-net) | 1 | 1 | 0.1% |
-| 132 | [`vide-software.at`](#domain-vide-software-at) | 1 | 1 | 0.1% |
-| 133 | [`vira.build`](#domain-vira-build) | 1 | 1 | 0.1% |
-| 134 | [`vjeko.com`](#domain-vjeko-com) | 1 | 1 | 0.1% |
-| 135 | [`vscodeicons.team`](#domain-vscodeicons-team) | 1 | 1 | 0.1% |
+| 84 | [`thesecurityvault.com`](#domain-thesecurityvault-com) | 1 | 1 | 0.1% |
+| 85 | [`spydra.app`](#domain-spydra-app) | 1 | 1 | 0.1% |
+| 86 | [`solomonkinard.com`](#domain-solomonkinard-com) | 1 | 1 | 0.1% |
+| 87 | [`snyk.io`](#domain-snyk-io) | 1 | 1 | 0.1% |
+| 88 | [`stylelint.io`](#domain-stylelint-io) | 1 | 1 | 0.1% |
+| 89 | [`supabase.com`](#domain-supabase-com) | 1 | 1 | 0.1% |
+| 90 | [`snowflake.com`](#domain-snowflake-com) | 1 | 1 | 0.1% |
+| 91 | [`svelte.dev`](#domain-svelte-dev) | 1 | 1 | 0.1% |
+| 92 | [`swift.org`](#domain-swift-org) | 1 | 1 | 0.1% |
+| 93 | [`swmansion.com`](#domain-swmansion-com) | 1 | 1 | 0.1% |
+| 94 | [`tabbyml.com`](#domain-tabbyml-com) | 1 | 1 | 0.1% |
+| 95 | [`slint.dev`](#domain-slint-dev) | 1 | 1 | 0.1% |
+| 96 | [`semanticdiff.com`](#domain-semanticdiff-com) | 1 | 1 | 0.1% |
+| 97 | [`tailwindcss.com`](#domain-tailwindcss-com) | 1 | 1 | 0.1% |
+| 98 | [`taskfile.dev`](#domain-taskfile-dev) | 1 | 1 | 0.1% |
+| 99 | [`testdouble.com`](#domain-testdouble-com) | 1 | 1 | 0.1% |
+| 100 | [`tilt.dev`](#domain-tilt-dev) | 1 | 1 | 0.1% |
+| 101 | [`undo.io`](#domain-undo-io) | 1 | 1 | 0.1% |
+| 102 | [`amlovey.com`](#domain-amlovey-com) | 1 | 1 | 0.1% |
+| 103 | [`unifiedjs.com`](#domain-unifiedjs-com) | 1 | 1 | 0.1% |
+| 104 | [`mathworks.com`](#domain-mathworks-com) | 1 | 1 | 0.1% |
+| 105 | [`minecraft.net`](#domain-minecraft-net) | 1 | 1 | 0.1% |
+| 106 | [`modular.com`](#domain-modular-com) | 1 | 1 | 0.1% |
+| 107 | [`nv5geospatialsoftware.com`](#domain-nv5geospatialsoftware-com) | 1 | 1 | 0.1% |
+| 108 | [`nxp.com`](#domain-nxp-com) | 1 | 1 | 0.1% |
+| 109 | [`puppet.com`](#domain-puppet-com) | 1 | 1 | 0.1% |
+| 110 | [`sas.com`](#domain-sas-com) | 1 | 1 | 0.1% |
+| 111 | [`seito.de`](#domain-seito-de) | 1 | 1 | 0.1% |
+| 112 | [`smallcloud.ai`](#domain-smallcloud-ai) | 1 | 1 | 0.1% |
+| 113 | [`sonarsource.com`](#domain-sonarsource-com) | 1 | 1 | 0.1% |
+| 114 | [`splunk.com`](#domain-splunk-com) | 1 | 1 | 0.1% |
+| 115 | [`stackspot.com`](#domain-stackspot-com) | 1 | 1 | 0.1% |
+| 116 | [`thunderclient.com`](#domain-thunderclient-com) | 1 | 1 | 0.1% |
+| 117 | [`tooltitude.com`](#domain-tooltitude-com) | 1 | 1 | 0.1% |
+| 118 | [`turboconsolelog.io`](#domain-turboconsolelog-io) | 1 | 1 | 0.1% |
+| 119 | [`usebruno.com`](#domain-usebruno-com) | 1 | 1 | 0.1% |
+| 120 | [`veracode.com`](#domain-veracode-com) | 1 | 1 | 0.1% |
+| 121 | [`wiz.io`](#domain-wiz-io) | 1 | 1 | 0.1% |
+| 122 | [`yoctoproject.org`](#domain-yoctoproject-org) | 1 | 1 | 0.1% |
+| 123 | [`zencoder.ai`](#domain-zencoder-ai) | 1 | 1 | 0.1% |
+| 124 | [`ziglang.org`](#domain-ziglang-org) | 1 | 1 | 0.1% |
+| 125 | [`marscode.com`](#domain-marscode-com) | 1 | 1 | 0.1% |
+| 126 | [`kodezi.com`](#domain-kodezi-com) | 1 | 1 | 0.1% |
+| 127 | [`gocodeo.com`](#domain-gocodeo-com) | 1 | 1 | 0.1% |
+| 128 | [`getdbt.com`](#domain-getdbt-com) | 1 | 1 | 0.1% |
+| 129 | [`upstash.com`](#domain-upstash-com) | 1 | 1 | 0.1% |
+| 130 | [`versionlens.net`](#domain-versionlens-net) | 1 | 1 | 0.1% |
+| 131 | [`vide-software.at`](#domain-vide-software-at) | 1 | 1 | 0.1% |
+| 132 | [`vira.build`](#domain-vira-build) | 1 | 1 | 0.1% |
+| 133 | [`vjeko.com`](#domain-vjeko-com) | 1 | 1 | 0.1% |
+| 134 | [`vscodeicons.team`](#domain-vscodeicons-team) | 1 | 1 | 0.1% |
+| 135 | [`vuejs.org`](#domain-vuejs-org) | 1 | 1 | 0.1% |
 | 136 | [`wakatime.com`](#domain-wakatime-com) | 1 | 1 | 0.1% |
 | 137 | [`webnative.dev`](#domain-webnative-dev) | 1 | 1 | 0.1% |
 | 138 | [`wokwi.com`](#domain-wokwi-com) | 1 | 1 | 0.1% |
-| 139 | [`365businessdev.com`](#domain-365businessdev-com) | 1 | 1 | 0.1% |
-| 140 | [`quick-lint-js.com`](#domain-quick-lint-js-com) | 1 | 1 | 0.1% |
+| 139 | [`unfoldai.io`](#domain-unfoldai-io) | 1 | 1 | 0.1% |
+| 140 | [`365businessdev.com`](#domain-365businessdev-com) | 1 | 1 | 0.1% |
 | 141 | [`apollographql.com`](#domain-apollographql-com) | 1 | 1 | 0.1% |
 | 142 | [`atlassian.com`](#domain-atlassian-com) | 1 | 1 | 0.1% |
 | 143 | [`browserstack.com`](#domain-browserstack-com) | 1 | 1 | 0.1% |
@@ -4331,7 +4323,7 @@ rating_coverage: 90.3%
 | 148 | [`docker.com`](#domain-docker-com) | 1 | 1 | 0.1% |
 | 149 | [`echoapi.com`](#domain-echoapi-com) | 1 | 1 | 0.1% |
 | 150 | [`emeraldwalk.com`](#domain-emeraldwalk-com) | 1 | 1 | 0.1% |
-| 151 | [`gocodeo.com`](#domain-gocodeo-com) | 1 | 1 | 0.1% |
+| 151 | [`quick-lint-js.com`](#domain-quick-lint-js-com) | 1 | 1 | 0.1% |
 | 152 | [`1Password.com`](#domain-1password-com) | 1 | 1 | 0.1% |
 | 153 | [`ollama.com`](#domain-ollama-com) | 1 | 1 | 0.1% |
 | 154 | [`purecode.ai`](#domain-purecode-ai) | 1 | 1 | 0.1% |
@@ -4471,7 +4463,7 @@ rating_coverage: 90.3%
 </table>
 
 <details>
-<summary><strong><a id="ms-python"></a>📦 ms-python</strong> — Microsoft — <em>11 extensions</em> — <strong>736.8M installs</strong></summary>
+<summary><strong><a id="ms-python"></a>📦 ms-python</strong> — Microsoft — <em>11 extensions</em> — <strong>737M installs</strong></summary>
 
 <br>
 
@@ -4479,12 +4471,12 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Python**](vscode:extension/ms-python.python) | 248.9M | `2026.15.2026121001` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") [📂](https://github.com/Microsoft/vscode-python.git "GitHub") [🐛](https://github.com/Microsoft/vscode-python/issues "Issues") | Python language support with extension access points fo… |
+| [**Python**](vscode:extension/ms-python.python) | 249M | `2026.15.2026121001` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.python "View on Marketplace") [📂](https://github.com/Microsoft/vscode-python.git "GitHub") [🐛](https://github.com/Microsoft/vscode-python/issues "Issues") | Python language support with extension access points fo… |
 | [**Pylance**](vscode:extension/ms-python.vscode-pylance) | 215.5M | `2026.4.102` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance "View on Marketplace") [📂](https://github.com/microsoft/pylance-release.git "GitHub") [🐛](https://github.com/microsoft/pylance-release/issues "Issues") | A performant, feature-rich language server for Python i… |
-| [**Python Debugger**](vscode:extension/ms-python.debugpy) | 154.3M | `2026.7.13341010` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy "View on Marketplace") [📂](https://github.com/microsoft/vscode-python-debugger.git "GitHub") [🐛](https://github.com/Microsoft/vscode-python-debugger/issues "Issues") | Python Debugger extension using debugpy. |
-| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | 68.5M | `1.47.2026121001` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs "View on Marketplace") [📂](https://github.com/microsoft/vscode-python-environments.git "GitHub") [🐛](https://github.com/microsoft/vscode-python-environments/issues "Issues") | Provides a unified python environment experience |
+| [**Python Debugger**](vscode:extension/ms-python.debugpy) | 154.4M | `2026.7.13341010` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy "View on Marketplace") [📂](https://github.com/microsoft/vscode-python-debugger.git "GitHub") [🐛](https://github.com/Microsoft/vscode-python-debugger/issues "Issues") | Python Debugger extension using debugpy. |
+| [**Python Environments**](vscode:extension/ms-python.vscode-python-envs) | 68.6M | `1.47.2026121001` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs "View on Marketplace") [📂](https://github.com/microsoft/vscode-python-environments.git "GitHub") [🐛](https://github.com/microsoft/vscode-python-environments/issues "Issues") | Provides a unified python environment experience |
 | [**isort**](vscode:extension/ms-python.isort) | 26M | `2026.9.13301005` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.isort "View on Marketplace") [📂](https://github.com/microsoft/vscode-isort.git "GitHub") [🐛](https://github.com/Microsoft/vscode-isort/issues "Issues") | Import organization support for Python files using isor… |
-| [**autopep8**](vscode:extension/ms-python.autopep8) | 8.8M | `2026.7.13361004` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8 "View on Marketplace") [📂](https://github.com/microsoft/vscode-autopep8.git "GitHub") [🐛](https://github.com/Microsoft/vscode-autopep8/issues "Issues") | Formatting support for Python files using the autopep8… |
+| [**autopep8**](vscode:extension/ms-python.autopep8) | 8.9M | `2026.7.13361004` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8 "View on Marketplace") [📂](https://github.com/microsoft/vscode-autopep8.git "GitHub") [🐛](https://github.com/Microsoft/vscode-autopep8/issues "Issues") | Formatting support for Python files using the autopep8… |
 | [**Black Formatter**](vscode:extension/ms-python.black-formatter) | 7.9M | `2026.9.13301005` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter "View on Marketplace") [📂](https://github.com/microsoft/vscode-black-formatter.git "GitHub") [🐛](https://github.com/Microsoft/vscode-black-formatter/issues "Issues") | Formatting support for Python files using the Black for… |
 | [**Pylint**](vscode:extension/ms-python.pylint) | 3.6M | `2026.9.13301009` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.pylint "View on Marketplace") [📂](https://github.com/microsoft/vscode-pylint.git "GitHub") [🐛](https://github.com/Microsoft/vscode-pylint/issues "Issues") | Linting support for Python files using Pylint. |
 | [**Flake8**](vscode:extension/ms-python.flake8) | 2M | `2026.9.13301004` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8 "View on Marketplace") [📂](https://github.com/microsoft/vscode-flake8.git "GitHub") [🐛](https://github.com/Microsoft/vscode-flake8/issues "Issues") | Linting support for Python files using Flake8. |
@@ -4494,7 +4486,7 @@ rating_coverage: 90.3%
 </details>
 
 <details>
-<summary><strong><a id="ms-vscode"></a>📦 ms-vscode</strong> — Microsoft — <em>65 extensions</em> — <strong>471M installs</strong></summary>
+<summary><strong><a id="ms-vscode"></a>📦 ms-vscode</strong> — Microsoft — <em>65 extensions</em> — <strong>471.1M installs</strong></summary>
 
 <br>
 
@@ -4504,7 +4496,7 @@ rating_coverage: 90.3%
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**C/C++**](vscode:extension/ms-vscode.cpptools) | 108.1M | `1.36.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools "View on Marketplace") [📂](https://github.com/Microsoft/vscode-cpptools.git "GitHub") [🐛](https://github.com/Microsoft/vscode-cpptools/issues "Issues") | C/C++ IntelliSense, debugging, and code browsing. |
 | [**CMake Tools**](vscode:extension/ms-vscode.cmake-tools) | 65.9M | `1.26.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools "View on Marketplace") [📂](https://github.com/microsoft/vscode-cmake-tools.git "GitHub") [🐛](https://github.com/microsoft/vscode-cmake-tools/issues "Issues") | Extended CMake support in Visual Studio Code |
-| [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | 62.3M | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes "View on Marketplace") [📂](https://github.com/Microsoft/vscode-cpptools.git "GitHub") [🐛](https://github.com/Microsoft/vscode-cpptools/issues "Issues") | UI Themes for C/C++ extension. |
+| [**C/C++ Themes**](vscode:extension/ms-vscode.cpptools-themes) | 62.4M | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes "View on Marketplace") [📂](https://github.com/Microsoft/vscode-cpptools.git "GitHub") [🐛](https://github.com/Microsoft/vscode-cpptools/issues "Issues") | UI Themes for C/C++ extension. |
 | [**C/C++ Extension Pack**](vscode:extension/ms-vscode.cpptools-extension-pack) | 60.4M | `1.5.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack "View on Marketplace") [📂](https://github.com/microsoft/vscode-cpptools.git "GitHub") [🐛](https://github.com/microsoft/vscode-cpptools/issues "Issues") | Popular extensions for C++ development in Visual Studio… |
 | [**Remote Explorer**](vscode:extension/ms-vscode.remote-explorer) | 31.6M | `0.6.2026113009` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer "View on Marketplace") [📂](https://github.com/Microsoft/vscode-remote-release.git "GitHub") [🐛](https://github.com/Microsoft/vscode-remote-release/issues "Issues") | View remote machines for SSH and Tunnels. |
 | [**PowerShell**](vscode:extension/ms-vscode.PowerShell) | 23.3M | `2026.1.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell "View on Marketplace") [📂](https://github.com/PowerShell/vscode-powershell.git "GitHub") [🐛](https://github.com/PowerShell/vscode-powershell/issues "Issues") | Develop PowerShell modules, commands and scripts in Vis… |
@@ -4535,7 +4527,7 @@ rating_coverage: 90.3%
 | [**GitHub Issue Notebooks**](vscode:extension/ms-vscode.vscode-github-issue-notebooks) | 358K | `0.0.134` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-github-issue-notebooks "View on Marketplace") [📂](https://github.com/microsoft/vscode-github-issue-notebooks.git "GitHub") [🐛](https://github.com/microsoft/vscode-github-issue-notebooks/issues "Issues") | GitHub Issue Notebooks for VS Code |
 | [**Word Count**](vscode:extension/ms-vscode.wordcount) | 336K | `0.1.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wordcount "View on Marketplace") [📂](https://github.com/Microsoft/vscode-wordcount.git "Source") | Markdown Word Count Example - a status bar contribution… |
 | [**anycode**](vscode:extension/ms-vscode.anycode) | 323K | `0.0.75` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode "View on Marketplace") [📂](https://github.com/microsoft/vscode-anycode.git "GitHub") [🐛](https://github.com/microsoft/vscode-anycode/issues "Issues") | — |
-| [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | 299K | `0.0.14` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner "View on Marketplace") [📂](https://github.com/microsoft/vscode-test-runner-ext.git "GitHub") [🐛](https://github.com/microsoft/vscode-test-runner-ext/issues "Issues") | Runs tests in VS Code extensions |
+| [**Extension Test Runner**](vscode:extension/ms-vscode.extension-test-runner) | 300K | `0.0.14` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner "View on Marketplace") [📂](https://github.com/microsoft/vscode-test-runner-ext.git "GitHub") [🐛](https://github.com/microsoft/vscode-test-runner-ext/issues "Issues") | Runs tests in VS Code extensions |
 | [**JavaScript Atom Grammar**](vscode:extension/ms-vscode.js-atom-grammar) | 271K | `0.1.14` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-atom-grammar "View on Marketplace") [📂](https://github.com/Microsoft/vscode-js-atom-grammar.git "GitHub") | The Atom editor's JavaScript text mate grammar. |
 | [**[Deprecated] Node Debug (legacy)**](vscode:extension/ms-vscode.node-debug) | 233K | `1.45.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.node-debug "View on Marketplace") [📂](https://github.com/Microsoft/vscode-node-debug.git "GitHub") [🐛](https://github.com/Microsoft/vscode-node-debug/issues "Issues") | Node.js debugging support (versions < 8.0) |
 | [**Tomorrow and Tomorrow Night Theme Kit**](vscode:extension/ms-vscode.Theme-TomorrowKit) | 219K | `0.1.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-TomorrowKit "View on Marketplace") [📂](https://github.com/Microsoft/vscode-themes.git "GitHub") [🐛](https://github.com/Microsoft/vscode-themes/issues "Issues") | Additional Tomorrow and Tomorrow Night themes for VS Co… |
@@ -4571,7 +4563,7 @@ rating_coverage: 90.3%
 </details>
 
 <details>
-<summary><strong><a id="ms-toolsai"></a>📦 ms-toolsai</strong> — Microsoft — <em>13 extensions</em> — <strong>449.4M installs</strong></summary>
+<summary><strong><a id="ms-toolsai"></a>📦 ms-toolsai</strong> — Microsoft — <em>13 extensions</em> — <strong>449.5M installs</strong></summary>
 
 <br>
 
@@ -4637,7 +4629,7 @@ rating_coverage: 90.3%
 </details>
 
 <details>
-<summary><strong><a id="ms-ceintl"></a>📦 MS-CEINTL</strong> — Microsoft — <em>16 extensions</em> — <strong>146.1M installs</strong></summary>
+<summary><strong><a id="ms-ceintl"></a>📦 MS-CEINTL</strong> — Microsoft — <em>16 extensions</em> — <strong>146.2M installs</strong></summary>
 
 <br>
 
@@ -4645,7 +4637,7 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | 57.8M | `1.148.2026121217` | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans "View on Marketplace") [📂](https://github.com/Microsoft/vscode-loc.git "GitHub") [🐛](https://github.com/Microsoft/vscode-loc/issues "Issues") | Language pack extension for Chinese (Simplified) |
+| [**Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-zh-hans) | 57.9M | `1.148.2026121217` | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans "View on Marketplace") [📂](https://github.com/Microsoft/vscode-loc.git "GitHub") [🐛](https://github.com/Microsoft/vscode-loc/issues "Issues") | Language pack extension for Chinese (Simplified) |
 | [**Japanese Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-ja) | 16.1M | `1.148.2026121217` | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja "View on Marketplace") [📂](https://github.com/Microsoft/vscode-loc.git "GitHub") [🐛](https://github.com/Microsoft/vscode-loc/issues "Issues") | Language pack extension for Japanese |
 | [**Spanish Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-es) | 12.5M | `1.148.2026121217` | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es "View on Marketplace") [📂](https://github.com/Microsoft/vscode-loc.git "GitHub") [🐛](https://github.com/Microsoft/vscode-loc/issues "Issues") | Language pack extension for Spanish |
 | [**Portuguese (Brazil) Language Pack for Visual Studio Code**](vscode:extension/MS-CEINTL.vscode-language-pack-pt-BR) | 9.9M | `1.148.2026121217` | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR "View on Marketplace") [📂](https://github.com/Microsoft/vscode-loc.git "GitHub") [🐛](https://github.com/Microsoft/vscode-loc/issues "Issues") | Language pack extension for Portuguese (Brazil) |
@@ -4721,14 +4713,14 @@ rating_coverage: 90.3%
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**C#**](vscode:extension/ms-dotnettools.csharp) | 44.9M | `11.13.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp "View on Marketplace") [📂](https://github.com/dotnet/vscode-csharp.git "GitHub") [🐛](https://github.com/dotnet/vscode-csharp "Issues") | Base language support for C# |
-| [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | 31.9M | `3.2.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime "View on Marketplace") [📂](https://github.com/dotnet/vscode-dotnet-runtime.git "GitHub") [🐛](https://github.com/dotnet/vscode-dotnet-runtime/issues "Issues") | This extension installs and manages different versions… |
+| [**.NET Install Tool**](vscode:extension/ms-dotnettools.vscode-dotnet-runtime) | 32M | `3.2.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime "View on Marketplace") [📂](https://github.com/dotnet/vscode-dotnet-runtime.git "GitHub") [🐛](https://github.com/dotnet/vscode-dotnet-runtime/issues "Issues") | This extension installs and manages different versions… |
 | [**C# Dev Kit**](vscode:extension/ms-dotnettools.csdevkit) | 19.3M | `11.15.36` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit "View on Marketplace") [📂]( https://devdiv.visualstudio.com/DevDiv/_git/vs-green "Source") [🐛](https://github.com/microsoft/vscode-dotnettools/issues "Issues") | Official C# extension from Microsoft |
 | [**IntelliCode for C# Dev Kit**](vscode:extension/ms-dotnettools.vscodeintellicode-csharp) | 4.3M | `2.2.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscodeintellicode-csharp "View on Marketplace") [📂](https://github.com/MicrosoftDocs/intellicode.git "GitHub") [🐛](https://github.com/MicrosoftDocs/intellicode/issues "Issues") | AI-assisted development for C# Dev Kit |
 | [**Polyglot Notebooks**](vscode:extension/ms-dotnettools.dotnet-interactive-vscode) | 2M | `1.0.7181011` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode "View on Marketplace") [📂](https://github.com/dotnet/interactive.git "GitHub") [🐛](https://github.com/dotnet/interactive/issues "Issues") | Polyglot Notebooks for VS Code. Use multiple languages… |
 | [**.NET Extension Pack**](vscode:extension/ms-dotnettools.vscode-dotnet-pack) | 1.6M | `1.0.13` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack "View on Marketplace") [📂](https://github.com/dotnet/vscode-dotnet-pack.git "GitHub") [🐛](https://github.com/dotnet/vscode-dotnet-pack/issues "Issues") | The ultimate collection of extensions for working with… |
 | [**.NET MAUI**](vscode:extension/ms-dotnettools.dotnet-maui) | 460K | `11.0.179` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui "View on Marketplace") [🐛](https://github.com/microsoft/vscode-dotnettools/issues "Issues") | Extend C# Dev Kit with tools for building .NET Multi-pl… |
 | [**GitHub Copilot modernization for .NET**](vscode:extension/ms-dotnettools.vscode-dotnet-modernize) | 410K | `1.0.1161` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize "View on Marketplace") | GitHub Copilot upgrade capabilities for modernizing .NE… |
-| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | 313K | `1.1.866` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") [📂](https://github.com/microsoft/upgrade-agent-plugins.git "GitHub") [🐛](https://github.com/microsoft/upgrade-agent-plugins/issues/new "Issues") | Upgrade your projects with GitHub Copilot. Analyzes you… |
+| [**GitHub Copilot upgrade**](vscode:extension/ms-dotnettools.upgrade-agent) | 314K | `1.1.866` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent "View on Marketplace") [📂](https://github.com/microsoft/upgrade-agent-plugins.git "GitHub") [🐛](https://github.com/microsoft/upgrade-agent-plugins/issues/new "Issues") | Upgrade your projects with GitHub Copilot. Analyzes you… |
 | [**Microsoft.AspNetCore.Razor.VSCode.BlazorWasmDebuggingExtension**](vscode:extension/ms-dotnettools.blazorwasm-companion) | 192K | `1.1.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.blazorwasm-companion "View on Marketplace") [📂](https://github.com/dotnet/razor.git "GitHub") [🐛](https://github.com/dotnet/razor/issues "Issues") | A companion extension for debugging Blazor WebAssembly… |
 
 </details>
@@ -4757,9 +4749,23 @@ rating_coverage: 90.3%
 | [**[Deprecated] Live Share Audio**](vscode:extension/MS-vsliveshare.vsliveshare-audio) | 5.5M | `0.1.93` | [🌐](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-audio "View on Marketplace") [📂](https://github.com/MicrosoftDocs/live-share "GitHub") [🐛](https://aka.ms/vsls-issues "Issues") | Adds audio calling capabilities to Visual Studio Live S… |
 
 
+### <a id="ms-mssql"></a>📦 ms-mssql
+
+> **Microsoft** — 4 extension(s) — **28.1M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/ms-mssql) · [📂 GitHub](https://github.com/Microsoft/vscode-mssql.git) · [🐛 Issues](https://github.com/Microsoft/vscode-mssql/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**SQL Server (mssql)**](vscode:extension/ms-mssql.mssql) | 10.1M | `1.48.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql "View on Marketplace") [📂](https://github.com/Microsoft/vscode-mssql.git "GitHub") [🐛](https://github.com/Microsoft/vscode-mssql/issues "Issues") | Design and optimize schemas for SQL Server, Azure SQL,… |
+| [**Data Workspace**](vscode:extension/ms-mssql.data-workspace-vscode) | 6.2M | `0.8.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.data-workspace-vscode "View on Marketplace") [📂](https://github.com/microsoft/vscode-mssql.git "GitHub") [🐛](https://github.com/microsoft/vscode-mssql/issues "Issues") | Additional common functionality for database projects |
+| [**SQL Database Projects**](vscode:extension/ms-mssql.sql-database-projects-vscode) | 6M | `1.9.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-database-projects-vscode "View on Marketplace") [📂](https://github.com/Microsoft/vscode-mssql.git "GitHub") [🐛](https://github.com/Microsoft/vscode-mssql/issues "Issues") | Enables users to develop and publish database schemas f… |
+| [**SQL Bindings**](vscode:extension/ms-mssql.sql-bindings-vscode) | 5.8M | `0.4.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-bindings-vscode "View on Marketplace") [📂](https://github.com/Microsoft/azuredatastudio.git "GitHub") [🐛](https://github.com/Microsoft/azuredatastudio/issues "Issues") | Enables users to develop and publish Azure Functions wi… |
+
+
 ### <a id="msjsdiag"></a>📦 msjsdiag
 
-> **Microsoft** — 5 extension(s) — **18M total installs**
+> **Microsoft** — 5 extension(s) — **18.1M total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/msjsdiag) · [📂 GitHub](https://github.com/Microsoft/vscode-chrome-debug) · [🐛 Issues](https://github.com/microsoft/vscode-chrome-debug/issues)
 
@@ -4770,19 +4776,6 @@ rating_coverage: 90.3%
 | [**Cordova Tools**](vscode:extension/msjsdiag.cordova-tools) | 528K | `2.7.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=msjsdiag.cordova-tools "View on Marketplace") [📂](https://github.com/Microsoft/vscode-cordova.git "GitHub") [🐛](https://github.com/Microsoft/vscode-cordova/issues "Issues") | Code-hinting, debugging and integrated commands for Apa… |
 | [**Debugger for Chrome (Nightly)**](vscode:extension/msjsdiag.debugger-for-chrome-nightly) | 92K | `2020.2.15300` | [🌐](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome-nightly "View on Marketplace") [📂](https://github.com/Microsoft/vscode-chrome-debug "GitHub") [🐛](https://github.com/microsoft/vscode-chrome-debug/issues "Issues") | Debug your JavaScript code in the Chrome browser, or an… |
 | [**React Native Tools (Preview)**](vscode:extension/msjsdiag.vscode-react-native-preview) | 80K | `2024.6.2621` | [🌐](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native-preview "View on Marketplace") [📂](https://github.com/microsoft/vscode-react-native.git "GitHub") [🐛](https://github.com/microsoft/vscode-react-native/issues "Issues") | Debugging and integrated commands for React Native |
-
-
-### <a id="ms-mssql"></a>📦 ms-mssql
-
-> **Microsoft** — 3 extension(s) — **18M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/ms-mssql) · [📂 GitHub](https://github.com/microsoft/vscode-mssql.git) · [🐛 Issues](https://github.com/microsoft/vscode-mssql/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Data Workspace**](vscode:extension/ms-mssql.data-workspace-vscode) | 6.2M | `0.8.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.data-workspace-vscode "View on Marketplace") [📂](https://github.com/microsoft/vscode-mssql.git "GitHub") [🐛](https://github.com/microsoft/vscode-mssql/issues "Issues") | Additional common functionality for database projects |
-| [**SQL Database Projects**](vscode:extension/ms-mssql.sql-database-projects-vscode) | 6M | `1.9.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-database-projects-vscode "View on Marketplace") [📂](https://github.com/Microsoft/vscode-mssql.git "GitHub") [🐛](https://github.com/Microsoft/vscode-mssql/issues "Issues") | Enables users to develop and publish database schemas f… |
-| [**SQL Bindings**](vscode:extension/ms-mssql.sql-bindings-vscode) | 5.8M | `0.4.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-bindings-vscode "View on Marketplace") [📂](https://github.com/Microsoft/azuredatastudio.git "GitHub") [🐛](https://github.com/Microsoft/azuredatastudio/issues "Issues") | Enables users to develop and publish Azure Functions wi… |
 
 
 ### <a id="ms-kubernetes-tools"></a>📦 ms-kubernetes-tools
@@ -4909,13 +4902,13 @@ rating_coverage: 90.3%
 
 ### <a id="typescriptteam"></a>📦 TypeScriptTeam
 
-> **Microsoft** — 1 extension(s) — **875K total installs**
+> **Microsoft** — 1 extension(s) — **876K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/TypeScriptTeam) · [📂 GitHub](https://github.com/microsoft/TypeScript.git) · [🐛 Issues](https://github.com/microsoft/TypeScript/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | 875K | `1.0.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview "View on Marketplace") [📂](https://github.com/microsoft/TypeScript.git "GitHub") [🐛](https://github.com/microsoft/TypeScript/issues "Issues") | TypeScript and JavaScript language support powered by t… |
+| [**TypeScript 7**](vscode:extension/TypeScriptTeam.native-preview) | 876K | `1.0.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview "View on Marketplace") [📂](https://github.com/microsoft/TypeScript.git "GitHub") [🐛](https://github.com/microsoft/TypeScript/issues "Issues") | TypeScript and JavaScript language support powered by t… |
 
 
 ### <a id="ms-ossdata"></a>📦 ms-ossdata
@@ -4926,7 +4919,7 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | 855K | `1.35.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql "View on Marketplace") [📂](https://github.com/microsoft/vscode-pgsql.git "GitHub") [🐛](https://github.com/microsoft/vscode-pgsql/issues "Issues") | Develop, query, and manage PostgreSQL (Postgres) databa… |
+| [**PostgreSQL**](vscode:extension/ms-ossdata.vscode-pgsql) | 855K | `1.36.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql "View on Marketplace") [📂](https://github.com/microsoft/vscode-pgsql.git "GitHub") [🐛](https://github.com/microsoft/vscode-pgsql/issues "Issues") | Develop, query, and manage PostgreSQL (Postgres) databa… |
 
 
 ### <a id="ms-azure-load-testing"></a>📦 ms-azure-load-testing
@@ -4955,13 +4948,13 @@ rating_coverage: 90.3%
 
 ### <a id="ms-pyright"></a>📦 ms-pyright
 
-> **Microsoft** — 1 extension(s) — **696K total installs**
+> **Microsoft** — 1 extension(s) — **697K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/ms-pyright) · [📂 GitHub](https://github.com/Microsoft/pyright.git) · [🐛 Issues](https://github.com/Microsoft/pyright/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Pyright**](vscode:extension/ms-pyright.pyright) | 696K | `1.1.414` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright "View on Marketplace") [📂](https://github.com/Microsoft/pyright.git "GitHub") [🐛](https://github.com/Microsoft/pyright/issues "Issues") | VS Code static type checking for Python |
+| [**Pyright**](vscode:extension/ms-pyright.pyright) | 697K | `1.1.414` | [🌐](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright "View on Marketplace") [📂](https://github.com/Microsoft/pyright.git "GitHub") [🐛](https://github.com/Microsoft/pyright/issues "Issues") | VS Code static type checking for Python |
 
 
 ### <a id="ms-sarifvscode"></a>📦 MS-SarifVSCode
@@ -4977,13 +4970,13 @@ rating_coverage: 90.3%
 
 ### <a id="azurite"></a>📦 Azurite
 
-> **Microsoft** — 1 extension(s) — **624K total installs**
+> **Microsoft** — 1 extension(s) — **625K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Azurite) · [📂 GitHub](https://github.com/azure/azurite.git) · [🐛 Issues](https://github.com/azure/azurite/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Azurite**](vscode:extension/Azurite.azurite) | 624K | `3.38.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite "View on Marketplace") [📂](https://github.com/azure/azurite.git "GitHub") [🐛](https://github.com/azure/azurite/issues "Issues") | An open source Azure Storage API compatible server |
+| [**Azurite**](vscode:extension/Azurite.azurite) | 625K | `3.38.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite "View on Marketplace") [📂](https://github.com/azure/azurite.git "GitHub") [🐛](https://github.com/azure/azurite/issues "Issues") | An open source Azure Storage API compatible server |
 
 
 ### <a id="ms-dynamics-smb"></a>📦 ms-dynamics-smb
@@ -5076,19 +5069,6 @@ rating_coverage: 90.3%
 | [**Power Query SDK**](vscode:extension/PowerQuery.vscode-powerquery-sdk) | 58K | `0.7.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery-sdk "View on Marketplace") [📂](https://github.com/microsoft/vscode-powerquery-sdk.git "GitHub") [🐛](https://github.com/microsoft/vscode-powerquery-sdk/issues "Issues") | Power Query Connector SDK |
 
 
-### <a id="fabric"></a>📦 fabric
-
-> **Microsoft** — 3 extension(s) — **202K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/fabric) · [📂 GitHub](https://github.com/microsoft/microsoft-fabric-vscode-extension.git) · [🐛 Issues](https://aka.ms/fabric/vscode/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Microsoft Fabric**](vscode:extension/fabric.vscode-fabric) | 99K | `0.41.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric "View on Marketplace") [📂](https://github.com/microsoft/microsoft-fabric-vscode-extension.git "GitHub") [🐛](https://aka.ms/fabric/vscode/issues "Issues") | View, manage, and develop your Microsoft Fabric items d… |
-| [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | 51K | `1.9.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") [📂](https://github.com/microsoft/mcp.git "GitHub") [🐛](https://github.com/microsoft/mcp/issues "Issues") | Provides Model Context Protocol (MCP) integration and t… |
-| [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | 51K | `1.9.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") [📂](https://github.com/microsoft/mcp.git "GitHub") [🐛](https://github.com/microsoft/mcp/issues "Issues") | Provides Model Context Protocol (MCP) integration and t… |
-
-
 ### <a id="msrvida"></a>📦 msrvida
 
 > **Microsoft DevLabs** — 1 extension(s) — **153K total installs**
@@ -5109,6 +5089,18 @@ rating_coverage: 90.3%
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**Azure PowerShell Tools**](vscode:extension/azps-tools.azps-tools) | 153K | `0.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=azps-tools.azps-tools "View on Marketplace") [📂](https://github.com/Azure/azure-powershell-migration.git "GitHub") [🐛](https://github.com/Azure/azure-powershell-migration/issues "Issues") | (preview) Automate the migration of Azure PowerShell sc… |
+
+
+### <a id="fabric"></a>📦 fabric
+
+> **Microsoft** — 2 extension(s) — **150K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/fabric) · [📂 GitHub](https://github.com/microsoft/microsoft-fabric-vscode-extension.git) · [🐛 Issues](https://aka.ms/fabric/vscode/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Microsoft Fabric**](vscode:extension/fabric.vscode-fabric) | 99K | `0.41.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric "View on Marketplace") [📂](https://github.com/microsoft/microsoft-fabric-vscode-extension.git "GitHub") [🐛](https://aka.ms/fabric/vscode/issues "Issues") | View, manage, and develop your Microsoft Fabric items d… |
+| [**Microsoft Fabric MCP Server**](vscode:extension/fabric.vscode-fabric-mcp-server) | 51K | `1.9.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server "View on Marketplace") [📂](https://github.com/microsoft/mcp.git "GitHub") [🐛](https://github.com/microsoft/mcp/issues "Issues") | Provides Model Context Protocol (MCP) integration and t… |
 
 
 ### <a id="ms-copilotstudio"></a>📦 ms-CopilotStudio
@@ -5335,15 +5327,15 @@ rating_coverage: 90.3%
 | [**Salesforce Extension Pack (Expanded)**](vscode:extension/salesforce.salesforcedx-vscode-expanded) | 777K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-expanded "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Extensions for developing on the Salesforce Platform |
 | [**Salesforce Apex Language Server (Typescript)**](vscode:extension/salesforce.apex-language-server-extension) | 601K | `0.12.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.apex-language-server-extension "View on Marketplace") [📂](https://github.com/forcedotcom/apex-language-support.git "GitHub") [🐛](https://github.com/forcedotcom/apex-language-support/issues "Issues") | VSCode extension for Apex Language Server |
 | [**Apex OpenAPI Specification**](vscode:extension/salesforce.salesforcedx-vscode-apex-oas) | 499K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex-oas "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Provides OpenAPI Specification generation for Apex REST… |
-| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | 487K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-org "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Provides org and authorization management commands for… |
-| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | 480K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-services "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | a shared services extension for other extensions to use |
+| [**Salesforce Org Management**](vscode:extension/salesforce.salesforcedx-vscode-org) | 488K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-org "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Provides org and authorization management commands for… |
+| [**Salesforce Services**](vscode:extension/salesforce.salesforcedx-vscode-services) | 481K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-services "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | a shared services extension for other extensions to use |
 | [**Apex Testing**](vscode:extension/salesforce.salesforcedx-vscode-apex-testing) | 441K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex-testing "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Provides Apex test execution and management features |
 | [**Salesforce Apex Log**](vscode:extension/salesforce.salesforcedx-vscode-apex-log) | 310K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-apex-log "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Execute anonymous Apex, retrieve Apex logs, and manage… |
 | [**Salesforce Metadata**](vscode:extension/salesforce.salesforcedx-vscode-metadata) | 290K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-metadata "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Metadata operations for Salesforce development |
 | [**Agentforce DX**](vscode:extension/salesforce.salesforcedx-vscode-agents) | 284K | `1.17.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-agents "View on Marketplace") [📂](https://github.com/salesforcecli/vsode-agents.git "GitHub") [🐛](https://github.com/salesforcecli/vsode-agents/issues "Issues") | Provides a suite of tools to iteratively build, preview… |
 | [**Salesforce Org Browser**](vscode:extension/salesforce.salesforcedx-vscode-org-browser) | 277K | `68.19.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-org-browser "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | View and retrieve metadata from your Salesforce org |
 | [**Agent Script**](vscode:extension/salesforce.agent-script-language-client) | 275K | `2.14.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.agent-script-language-client "View on Marketplace") | VS Code extension for Agent Script language support |
-| [**Metadata Visualizer**](vscode:extension/salesforce.salesforcedx-metadata-visualizer-vscode) | 173K | `1.5.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-metadata-visualizer-vscode "View on Marketplace") [📂](https://github.com/forcedotcom/salesforce-metadata-visualizer-support.git "GitHub") [🐛](https://github.com/forcedotcom/salesforce-metadata-visualizer-support/issues "Issues") | VS Code Extension to visualize Salesforce metadata with… |
+| [**Metadata Visualizer**](vscode:extension/salesforce.salesforcedx-metadata-visualizer-vscode) | 174K | `1.5.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-metadata-visualizer-vscode "View on Marketplace") [📂](https://github.com/forcedotcom/salesforce-metadata-visualizer-support.git "GitHub") [🐛](https://github.com/forcedotcom/salesforce-metadata-visualizer-support/issues "Issues") | VS Code Extension to visualize Salesforce metadata with… |
 | [**Salesforce Live Preview**](vscode:extension/salesforce.salesforcedx-vscode-ui-preview) | 149K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode-ui-preview "View on Marketplace") [📂](https://github.com/forcedotcom/salesforcedx-vscode.git "GitHub") [🐛](https://github.com/forcedotcom/salesforcedx-vscode/issues "Issues") | Salesforce Live Preview for Lightning Web Components |
 | [**Agentforce Vibes Autocomplete**](vscode:extension/salesforce.agentforce-vibes-autocomplete) | 149K | `1.0.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.agentforce-vibes-autocomplete "View on Marketplace") [📂](https://github.com/forcedotcom/Einstein-GPT-for-Developers.git "GitHub") [🐛](https://github.com/forcedotcom/Einstein-GPT-for-Developers/issues "Issues") | AI-powered code completions for Salesforce development |
 | [**Anypoint Code Builder - Dependencies Extension**](vscode:extension/salesforce.mule-dx-dependencies) | 103K | `1.8.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=salesforce.mule-dx-dependencies "View on Marketplace") [📂](https://github.com/mulesoft/mule-dx-dependencies.git "GitHub") [🐛](https://github.com/mulesoft/mule-dx-dependencies/issues "Issues") | Contains Anypoint Code Builder dependencies. |
@@ -5436,7 +5428,7 @@ rating_coverage: 90.3%
 | [**XML**](vscode:extension/redhat.vscode-xml) | 11.1M | `0.31.2026121009` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml "View on Marketplace") [📂](https://github.com/redhat-developer/vscode-xml.git "GitHub") [🐛](https://github.com/redhat-developer/vscode-xml/issues "Issues") | XML Language Support by Red Hat |
 | [**Red Hat Dependency Analytics**](vscode:extension/redhat.fabric8-analytics) | 3.2M | `1.1.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.fabric8-analytics "View on Marketplace") [📂](https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension.git "GitHub") [🐛](https://github.com/fabric8-analytics/fabric8-analytics-vscode-extension/issues "Issues") | Provides insights on security vulnerabilities and licen… |
 | [**Red Hat Commons**](vscode:extension/redhat.vscode-commons) | 2.4M | `0.0.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-commons "View on Marketplace") [📂](https://github.com/redhat-developer/vscode-commons/ "GitHub") [🐛](https://github.com/redhat-developer/vscode-commons/issues "Issues") | Base utilities for Red Hat extensions. Notably controls… |
-| [**Ansible**](vscode:extension/redhat.ansible) | 1.3M | `26.13.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.ansible "View on Marketplace") [📂](https://github.com/ansible/vscode-ansible.git "GitHub") [🐛](https://github.com/ansible/vscode-ansible/issues "Issues") | A VS Code extension for managing Ansible development en… |
+| [**Ansible**](vscode:extension/redhat.ansible) | 1.4M | `26.13.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.ansible "View on Marketplace") [📂](https://github.com/ansible/vscode-ansible.git "GitHub") [🐛](https://github.com/ansible/vscode-ansible/issues "Issues") | A VS Code extension for managing Ansible development en… |
 | [**Runtime Server Protocol UI**](vscode:extension/redhat.vscode-rsp-ui) | 801K | `0.24.13` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-rsp-ui "View on Marketplace") [📂](https://github.com/redhat-developer/vscode-rsp-ui.git "GitHub") [🐛](https://github.com/redhat-developer/vscode-rsp-ui/issues/ "Issues") | Provides a unified UI to interact with runtimes and ser… |
 | [**Community Server Connectors**](vscode:extension/redhat.vscode-community-server-connector) | 636K | `0.26.22` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-community-server-connector "View on Marketplace") [📂](https://github.com/redhat-developer/rsp-server-community.git "GitHub") [🐛](https://github.com/redhat-developer/rsp-server-community.git "Issues") | Connects vscode with open source community-driven serve… |
 | [**Tools for MicroProfile**](vscode:extension/redhat.vscode-microprofile) | 480K | `0.19.2026112708` | [🌐](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-microprofile "View on Marketplace") [📂](https://github.com/redhat-developer/vscode-microprofile.git "GitHub") [🐛](https://github.com/redhat-developer/vscode-microprofile/issues "Issues") | Language Support for Eclipse MicroProfile |
@@ -5545,7 +5537,7 @@ rating_coverage: 90.3%
 | [**MySQL**](vscode:extension/cweijan.vscode-mysql-client2) | 3.1M | `9.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-mysql-client2 "View on Marketplace") [📂](https://github.com/cweijan/vscode-database-client.git "GitHub") [🐛](https://github.com/cweijan/vscode-database-client/issues "Issues") | Database Management for MySQL/MariaDB, PostgreSQL, Redi… |
 | [**Office Viewer**](vscode:extension/cweijan.vscode-office) | 1.7M | `4.2.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-office "View on Marketplace") [📂](https://github.com/cweijan/vscode-office.git "GitHub") [🐛](https://github.com/cweijan/vscode-office/issues "Issues") | View word, excel, powerpoint files and using WYSIWYG ed… |
 | [**Database Client**](vscode:extension/cweijan.vscode-database-client2) | 1.4M | `9.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-database-client2 "View on Marketplace") [📂](https://github.com/cweijan/vscode-database-client.git "GitHub") [🐛](https://github.com/cweijan/vscode-database-client/issues "Issues") | Database Management for MariaDB/SQLite, supports execut… |
-| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | 948K | `9.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-postgresql-client2 "View on Marketplace") [📂](https://github.com/cweijan/vscode-database-client.git "GitHub") [🐛](https://github.com/cweijan/vscode-database-client/issues "Issues") | PostgreSQL Client for Visual Studio Code. |
+| [**PostgreSQL**](vscode:extension/cweijan.vscode-postgresql-client2) | 949K | `9.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-postgresql-client2 "View on Marketplace") [📂](https://github.com/cweijan/vscode-database-client.git "GitHub") [🐛](https://github.com/cweijan/vscode-database-client/issues "Issues") | PostgreSQL Client for Visual Studio Code. |
 | [**Redis**](vscode:extension/cweijan.vscode-redis-client) | 391K | `9.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-redis-client "View on Marketplace") [📂](https://github.com/cweijan/vscode-database-client.git "GitHub") [🐛](https://github.com/cweijan/vscode-database-client/issues "Issues") | Redis Client for Visual Studio Code. |
 | [**AutoHotkey Plus (AHK V1)**](vscode:extension/cweijan.vscode-autohotkey-plus) | 269K | `2.7.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-autohotkey-plus "View on Marketplace") [📂](https://github.com/vscode-autohotkey/autohotkey-plus.git "GitHub") [🐛](https://github.com/vscode-autohotkey/autohotkey-plus/issues "Issues") | AutoHotkey language support for VS Code |
 | [**SQL Server Client (mssql)**](vscode:extension/cweijan.vscode-myssql-client2) | 182K | `8.4.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-myssql-client2 "View on Marketplace") [📂](https://github.com/cweijan/vscode-database-client.git "GitHub") [🐛](https://github.com/cweijan/vscode-database-client/issues "Issues") | SQL Server Client for Visual Studio Code. |
@@ -5584,13 +5576,13 @@ rating_coverage: 90.3%
 | [**STM32CubeIDE for Visual Studio Code**](vscode:extension/stmicroelectronics.stm32-vscode-extension) | 429K | `3.12.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32-vscode-extension "View on Marketplace") | STM32 embedded development support added to Visual Stud… |
 | [**STM32Cube CMake Support**](vscode:extension/stmicroelectronics.stm32cube-ide-build-cmake) | 321K | `1.48.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-build-cmake "View on Marketplace") | Provides CMake awareness to STM32Cube projects |
 | [**STM32Cube Core**](vscode:extension/stmicroelectronics.stm32cube-ide-core) | 321K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-core "View on Marketplace") | STM32CubeIDE for Visual Studio Code core |
-| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | 309K | `1.2.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") | C/C++ completion, navigation, and insights |
+| [**STM32Cube clangd**](vscode:extension/stmicroelectronics.stm32cube-ide-clangd) | 310K | `1.2.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-clangd "View on Marketplace") | C/C++ completion, navigation, and insights |
 | [**STM32Cube Debug Core**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-core) | 309K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-debug-core "View on Marketplace") | Debug core features in STM32Cube context |
 | [**STM32Cube Debug STLink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-stlink-gdbserver) | 306K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-debug-stlink-gdbserver "View on Marketplace") | Debug for STLink GDB server |
 | [**STM32Cube Debug Jlink GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver) | 302K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver "View on Marketplace") | Debug for JLink GDB server |
 | [**STM32Cube Registers View**](vscode:extension/stmicroelectronics.stm32cube-ide-registers) | 302K | `1.6.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-registers "View on Marketplace") | STM32Cube registers view extension |
 | [**STM32Cube Build Analyzer**](vscode:extension/stmicroelectronics.stm32cube-ide-build-analyzer) | 301K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-build-analyzer "View on Marketplace") | Provides memories analysis with *.map files generated b… |
-| [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | 300K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-rtos "View on Marketplace") | STM32Cube RTOS views for microcontrollers |
+| [**STM32Cube RTOS Views**](vscode:extension/stmicroelectronics.stm32cube-ide-rtos) | 301K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-rtos "View on Marketplace") | STM32Cube RTOS views for microcontrollers |
 | [**STM32Cube Bundles Manager**](vscode:extension/stmicroelectronics.stm32cube-ide-bundles-manager) | 300K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-bundles-manager "View on Marketplace") | Provides a way to add, remove, update and lock STM32Cub… |
 | [**STM32Cube Debug Generic GDB Server**](vscode:extension/stmicroelectronics.stm32cube-ide-debug-generic-gdbserver) | 300K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-debug-generic-gdbserver "View on Marketplace") | Generic GDB debug adapter in STM32Cube context |
 | [**STM32Cube Project Manager**](vscode:extension/stmicroelectronics.stm32cube-ide-project-manager) | 298K | `1.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32cube-ide-project-manager "View on Marketplace") | STM32Cube project manager |
@@ -5611,7 +5603,7 @@ rating_coverage: 90.3%
 </table>
 
 <details>
-<summary><strong><a id="microchip"></a>📦 Microchip</strong> — Microchip Technology — <em>13 extensions</em> — <strong>820K installs</strong></summary>
+<summary><strong><a id="microchip"></a>📦 Microchip</strong> — Microchip Technology — <em>13 extensions</em> — <strong>821K installs</strong></summary>
 
 <br>
 
@@ -5684,7 +5676,7 @@ rating_coverage: 90.3%
 </table>
 
 <details>
-<summary><strong><a id="github"></a>📦 GitHub</strong> — GitHub — <em>10 extensions</em> — <strong>239.4M installs</strong></summary>
+<summary><strong><a id="github"></a>📦 GitHub</strong> — GitHub — <em>10 extensions</em> — <strong>239.5M installs</strong></summary>
 
 <br>
 
@@ -5699,7 +5691,7 @@ rating_coverage: 90.3%
 | [**GitHub Actions**](vscode:extension/GitHub.vscode-github-actions) | 9.3M | `0.32.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions "View on Marketplace") [📂](https://github.com/github/vscode-github-actions.git "GitHub") [🐛](https://github.com/github/vscode-github-actions/issues "Issues") | GitHub Actions workflows and runs for github.com hosted… |
 | [**GitHub Codespaces**](vscode:extension/GitHub.codespaces) | 8.7M | `1.18.17` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces "View on Marketplace") | Your instant dev environment |
 | [**GitHub Repositories**](vscode:extension/GitHub.remotehub) | 7.3M | `0.66.2026102901` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub "View on Marketplace") [📂](https://github.com/microsoft/vscode-remote-repositories-github.git "GitHub") [🐛](https://github.com/microsoft/vscode-remote-repositories-github/issues "Issues") | Remotely browse and edit any GitHub repository |
-| [**CodeQL**](vscode:extension/GitHub.vscode-codeql) | 318K | `1.17.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql "View on Marketplace") [📂](https://github.com/github/vscode-codeql.git "GitHub") [🐛](https://github.com/github/vscode-codeql/issues "Issues") | CodeQL for Visual Studio Code |
+| [**CodeQL**](vscode:extension/GitHub.vscode-codeql) | 319K | `1.17.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-codeql "View on Marketplace") [📂](https://github.com/github/vscode-codeql.git "GitHub") [🐛](https://github.com/github/vscode-codeql/issues "Issues") | CodeQL for Visual Studio Code |
 | [**GitHub Classroom**](vscode:extension/GitHub.classroom) | 310K | `0.0.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.classroom "View on Marketplace") [🐛](https://github.com/orgs/community/discussions/categories/github-education "Issues") | Browse, edit and collaborate on your GitHub Classroom a… |
 | [**GitHub Copilot Workspace**](vscode:extension/GitHub.copilot-workspace) | 91K | `0.5.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-workspace "View on Marketplace") | Use GitHub Copilot Workspace from the comfort of VS Cod… |
 
@@ -5793,10 +5785,10 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | 306K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-core "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Qt Core |
-| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | 243K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Qt QML Support |
+| [**Qt Core**](vscode:extension/TheQtCompany.qt-core) | 307K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-core "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Qt Core |
+| [**Qt QML**](vscode:extension/TheQtCompany.qt-qml) | 244K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-qml "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Qt QML Support |
 | [**Qt C++**](vscode:extension/TheQtCompany.qt-cpp) | 222K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-cpp "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Qt C++ Support |
-| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | 212K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Deprecated: Qt UI support is now part of the Qt Core ex… |
+| [**Qt UI (Deprecated)**](vscode:extension/TheQtCompany.qt-ui) | 213K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-ui "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Deprecated: Qt UI support is now part of the Qt Core ex… |
 | [**Qt Extension Pack**](vscode:extension/TheQtCompany.qt) | 143K | `1.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Recommended extensions for Qt development. |
 | [**Qt C++ Extension Pack**](vscode:extension/TheQtCompany.qt-cpp-pack) | 87K | `1.1.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-cpp-pack "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Recommended extensions for Qt C++ development. |
 | [**Qt Python**](vscode:extension/TheQtCompany.qt-python) | 55K | `1.17.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.qt-python "View on Marketplace") [📂](https://github.com/qt-labs/vscodeext.git "GitHub") [🐛](https://qt-project.atlassian.net/jira/software/c/projects/VSCODEEXT/issues "Issues") | Qt Python Support |
@@ -5837,37 +5829,6 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-imgil-dev"></a>🏢 imgil.dev
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://imgil.dev/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 6</td>
-</tr>
-</table>
-
-<details>
-<summary><strong><a id="imgildev"></a>📦 imgildev</strong> — Manuel Gil — <em>6 extensions</em> — <strong>353K installs</strong></summary>
-
-<br>
-
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/imgildev) · [📂 GitHub](https://github.com/ManuelGil/vscode-auto-barrel.git) · [🐛 Issues](https://github.com/ManuelGil/vscode-auto-barrel/issues) · [💖 Sponsor](https://github.com/sponsors/ManuelGil)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Auto Barrel for VSCode**](vscode:extension/imgildev.vscode-auto-barrel) | 86K | `1.23.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-auto-barrel "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-auto-barrel.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-auto-barrel/issues "Issues") | 🛢️ Automatically generate index files for your project… |
-| [**JSON Flow - Graph Explorer**](vscode:extension/imgildev.vscode-json-flow) | 79K | `2.9.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-json-flow "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-json-flow.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-json-flow/issues "Issues") | VS Code JSON graph explorer with structured search and… |
-| [**T3 Stack / Next.js / React File Generator**](vscode:extension/imgildev.vscode-nextjs-generator) | 54K | `2.8.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nextjs-generator "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-nextjs-generator.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-nextjs-generator/issues "Issues") | ⚛ Generate boilerplate files for Next.js, React, Prisma… |
-| [**NestJS Snippets - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-snippets-extension) | 53K | `1.5.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-snippets-extension "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-nestjs-snippets.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-nestjs-snippets/issues "Issues") | Fast, TypeScript-first NestJS snippets for VS Code: con… |
-| [**Mustache Templates - Syntax Highlighting, Snippets & Autocomplete**](vscode:extension/imgildev.vscode-mustache-snippets) | 47K | `2.8.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-mustache-snippets "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-mustache-snippets.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-mustache-snippets/issues "Issues") | Advanced Mustache template engine support for VS Code:… |
-| [**NestJS File Generator - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-generator) | 34K | `2.15.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-generator "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-nestjs-generator.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-nestjs-generator/issues "Issues") | One-click NestJS scaffolding from Explorer/Command Pale… |
-
-</details>
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
 ## <a id="domain-shopify-com"></a>🏢 shopify.com
 
 <table>
@@ -5893,6 +5854,37 @@ rating_coverage: 90.3%
 | [**Shopify Liquid**](vscode:extension/Shopify.theme-check-vscode) | 377K | `3.12.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.theme-check-vscode "View on Marketplace") [📂](https://github.com/Shopify/theme-tools.git "GitHub") [🐛](https://github.com/Shopify/theme-tools/issues "Issues") | A complete developer experience for Shopify themes |
 | [**RuboCop LSP**](vscode:extension/Shopify.rubocop-lsp) | 89K | `0.1.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.rubocop-lsp "View on Marketplace") [📂](https://github.com/Shopify/rubocop-lsp "GitHub") | VS Code Integration for RuboCop, the Ruby Linter/Format… |
 | [**shadowenv**](vscode:extension/Shopify.vscode-shadowenv) | 66K | `0.1.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Shopify.vscode-shadowenv "View on Marketplace") [📂](https://github.com/Shopify/vscode-shadowenv.git "GitHub") [🐛](https://github.com/Shopify/vscode-shadowenv/issues "Issues") | Automatically detect and load shadowenv when opening VS… |
+
+</details>
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-imgil-dev"></a>🏢 imgil.dev
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://imgil.dev/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 6</td>
+</tr>
+</table>
+
+<details>
+<summary><strong><a id="imgildev"></a>📦 imgildev</strong> — Manuel Gil — <em>6 extensions</em> — <strong>353K installs</strong></summary>
+
+<br>
+
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/imgildev) · [📂 GitHub](https://github.com/ManuelGil/vscode-auto-barrel.git) · [🐛 Issues](https://github.com/ManuelGil/vscode-auto-barrel/issues) · [💖 Sponsor](https://github.com/sponsors/ManuelGil)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Auto Barrel for VSCode**](vscode:extension/imgildev.vscode-auto-barrel) | 86K | `1.23.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-auto-barrel "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-auto-barrel.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-auto-barrel/issues "Issues") | 🛢️ Automatically generate index files for your project… |
+| [**JSON Flow - Graph Explorer**](vscode:extension/imgildev.vscode-json-flow) | 79K | `2.9.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-json-flow "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-json-flow.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-json-flow/issues "Issues") | VS Code JSON graph explorer with structured search and… |
+| [**T3 Stack / Next.js / React File Generator**](vscode:extension/imgildev.vscode-nextjs-generator) | 54K | `2.8.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nextjs-generator "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-nextjs-generator.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-nextjs-generator/issues "Issues") | ⚛ Generate boilerplate files for Next.js, React, Prisma… |
+| [**NestJS Snippets - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-snippets-extension) | 53K | `1.5.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-snippets-extension "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-nestjs-snippets.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-nestjs-snippets/issues "Issues") | Fast, TypeScript-first NestJS snippets for VS Code: con… |
+| [**Mustache Templates - Syntax Highlighting, Snippets & Autocomplete**](vscode:extension/imgildev.vscode-mustache-snippets) | 47K | `2.8.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-mustache-snippets "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-mustache-snippets.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-mustache-snippets/issues "Issues") | Advanced Mustache template engine support for VS Code:… |
+| [**NestJS File Generator - NestJS Tools Collection**](vscode:extension/imgildev.vscode-nestjs-generator) | 34K | `2.15.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=imgildev.vscode-nestjs-generator "View on Marketplace") [📂](https://github.com/ManuelGil/vscode-nestjs-generator.git "GitHub") [🐛](https://github.com/ManuelGil/vscode-nestjs-generator/issues "Issues") | One-click NestJS scaffolding from Explorer/Command Pale… |
 
 </details>
 
@@ -5939,7 +5931,7 @@ rating_coverage: 90.3%
 
 ### <a id="google"></a>📦 Google
 
-> **Google** — 5 extension(s) — **9.1M total installs**
+> **Google** — 5 extension(s) — **9.2M total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Google) · [📂 GitHub](https://github.com/google-gemini/gemini-cli.git) · [🐛 Issues](https://github.com/google-gemini/gemini-cli/issues)
 
@@ -5948,7 +5940,7 @@ rating_coverage: 90.3%
 | [**Gemini Code Assist**](vscode:extension/Google.geminicodeassist) | 5.9M | `2.113.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist "View on Marketplace") | AI-assisted development powered by Gemini |
 | [**Google Antigravity**](vscode:extension/Google.google-antigravity) | 1.3M | `1.14.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity "View on Marketplace") | Bring Google's agent-first development platform to Visu… |
 | [**Gemini CLI Companion**](vscode:extension/Google.gemini-cli-vscode-ide-companion) | 1.2M | `0.20.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.gemini-cli-vscode-ide-companion "View on Marketplace") [📂](https://github.com/google-gemini/gemini-cli.git "GitHub") [🐛](https://github.com/google-gemini/gemini-cli/issues "Issues") | Enable Gemini CLI with direct access to your IDE worksp… |
-| [**Colab**](vscode:extension/Google.colab) | 650K | `0.9.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") [📂](https://github.com/googlecolab/colab-vscode.git "GitHub") [🐛](https://github.com/googlecolab/colab-vscode/issues "Issues") | Connect notebooks to Colab servers. |
+| [**Colab**](vscode:extension/Google.colab) | 651K | `0.9.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.colab "View on Marketplace") [📂](https://github.com/googlecolab/colab-vscode.git "GitHub") [🐛](https://github.com/googlecolab/colab-vscode/issues "Issues") | Connect notebooks to Colab servers. |
 | [**ARB Editor**](vscode:extension/Google.arb-editor) | 116K | `0.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Google.arb-editor "View on Marketplace") [📂](https://github.com/google/arb-editor.git "GitHub") [🐛](https://github.com/google/arb-editor/issues "Issues") | Editor for Application Resource Bundle files, used for… |
 
 
@@ -6092,33 +6084,6 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-broadcom-com"></a>🏢 broadcom.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://broadcom.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 4</td>
-</tr>
-</table>
-
-### <a id="broadcommfd"></a>📦 broadcomMFD
-
-> **Broadcom** — 4 extension(s) — **345K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/broadcomMFD) · [📂 GitHub](https://github.com/BroadcomMFD/debugger-for-mainframe.git) · [🐛 Issues](https://github.com/BroadcomMFD/debugger-for-mainframe/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Debugger for Mainframe**](vscode:extension/broadcomMFD.debugger-for-mainframe) | 177K | `1.14.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.debugger-for-mainframe "View on Marketplace") [📂](https://github.com/BroadcomMFD/debugger-for-mainframe.git "GitHub") [🐛](https://github.com/BroadcomMFD/debugger-for-mainframe/issues "Issues") | Code4z debugging extension for CICS and Batch applicati… |
-| [**COBOL Language Support**](vscode:extension/broadcomMFD.cobol-language-support) | 94K | `2.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.cobol-language-support "View on Marketplace") [📂](https://github.com/eclipse/che-che4z-lsp-for-cobol.git "GitHub") [🐛](https://github.com/eclipse/che-che4z-lsp-for-cobol/issues "Issues") | Code4z rich language support extension for COBOL code a… |
-| [**COBOL Control Flow**](vscode:extension/broadcomMFD.ccf) | 40K | `1.2.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.ccf "View on Marketplace") [📂](https://github.com/BroadcomMFD/cobol-control-flow.git "GitHub") [🐛](https://github.com/BroadcomMFD/cobol-control-flow/issues "Issues") | Code4z graphical visualization extension for COBOL prog… |
-| [**HLASM Language Support**](vscode:extension/broadcomMFD.hlasm-language-support) | 34K | `1.23.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.hlasm-language-support "View on Marketplace") [📂](https://github.com/eclipse-che4z/che-che4z-lsp-for-hlasm.git "GitHub") [🐛](https://github.com/eclipse-che4z/che-che4z-lsp-for-hlasm/issues "Issues") | Code4z rich language support and macro tracing extensio… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
 ## <a id="domain-devsense-com"></a>🏢 devsense.com
 
 <table>
@@ -6146,6 +6111,33 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-broadcom-com"></a>🏢 broadcom.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://broadcom.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 4</td>
+</tr>
+</table>
+
+### <a id="broadcommfd"></a>📦 broadcomMFD
+
+> **Broadcom** — 4 extension(s) — **345K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/broadcomMFD) · [📂 GitHub](https://github.com/BroadcomMFD/debugger-for-mainframe.git) · [🐛 Issues](https://github.com/BroadcomMFD/debugger-for-mainframe/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Debugger for Mainframe**](vscode:extension/broadcomMFD.debugger-for-mainframe) | 177K | `1.14.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.debugger-for-mainframe "View on Marketplace") [📂](https://github.com/BroadcomMFD/debugger-for-mainframe.git "GitHub") [🐛](https://github.com/BroadcomMFD/debugger-for-mainframe/issues "Issues") | Code4z debugging extension for CICS and Batch applicati… |
+| [**COBOL Language Support**](vscode:extension/broadcomMFD.cobol-language-support) | 94K | `2.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.cobol-language-support "View on Marketplace") [📂](https://github.com/eclipse/che-che4z-lsp-for-cobol.git "GitHub") [🐛](https://github.com/eclipse/che-che4z-lsp-for-cobol/issues "Issues") | Code4z rich language support extension for COBOL code a… |
+| [**COBOL Control Flow**](vscode:extension/broadcomMFD.ccf) | 40K | `1.2.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.ccf "View on Marketplace") [📂](https://github.com/BroadcomMFD/cobol-control-flow.git "GitHub") [🐛](https://github.com/BroadcomMFD/cobol-control-flow/issues "Issues") | Code4z graphical visualization extension for COBOL prog… |
+| [**HLASM Language Support**](vscode:extension/broadcomMFD.hlasm-language-support) | 34K | `1.23.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=broadcomMFD.hlasm-language-support "View on Marketplace") [📂](https://github.com/eclipse-che4z/che-che4z-lsp-for-hlasm.git "GitHub") [🐛](https://github.com/eclipse-che4z/che-che4z-lsp-for-hlasm/issues "Issues") | Code4z rich language support and macro tracing extensio… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-oracle-com"></a>🏢 oracle.com
 
 <table>
@@ -6164,7 +6156,7 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Java**](vscode:extension/Oracle.oracle-java) | 6.8M | `27.0.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") [📂](https://github.com/oracle/javavscode.git "GitHub") [🐛](https://github.com/oracle/javavscode/issues "Issues") | Java Platform Extension for Visual Studio Code |
+| [**Java**](vscode:extension/Oracle.oracle-java) | 6.9M | `27.0.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.oracle-java "View on Marketplace") [📂](https://github.com/oracle/javavscode.git "GitHub") [🐛](https://github.com/oracle/javavscode/issues "Issues") | Java Platform Extension for Visual Studio Code |
 | [**Oracle SQL Developer for VSCode**](vscode:extension/Oracle.sql-developer) | 1.1M | `26.3.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.sql-developer "View on Marketplace") [🐛](https://forums.oracle.com/ords/apexds/domain/dev-community/category/sqldev-for-vscode "Issues") | Unified development of Oracle SQL, PL/SQL, and APEX |
 | [**MySQL Shell for VS Code**](vscode:extension/Oracle.mysql-shell-for-vs-code) | 474K | `2026.5.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.mysql-shell-for-vs-code "View on Marketplace") [📂](https://github.com/mysql/mysql-shell-plugins.git "GitHub") [🐛](https://github.com/mysql/mysql-shell-plugins/issues "Issues") | The power of MySQL Shell as part of your VS Code workfl… |
 | [**SuiteCloud Extension for Visual Studio Code**](vscode:extension/Oracle.suitecloud-vscode-extension) | 47K | `4.1.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Oracle.suitecloud-vscode-extension "View on Marketplace") [📂](https://github.com/oracle/netsuite-suitecloud-sdk.git "GitHub") [🐛](https://github.com/oracle/netsuite-suitecloud-sdk/issues "Issues") | Develop and deploy SuiteCloud Projects with SuiteCloud… |
@@ -6173,53 +6165,27 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-emberjs-com"></a>🏢 emberjs.com
+## <a id="domain-graphql-org"></a>🏢 graphql.org
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://emberjs.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://graphql.org</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 3</td>
 </tr>
 </table>
 
-### <a id="embertooling"></a>📦 EmberTooling
+### <a id="graphql"></a>📦 GraphQL
 
-> **Ember Tooling** — 3 extension(s) — **146K total installs**
+> **GraphQL Foundation** — 3 extension(s) — **6.1M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/EmberTooling) · [📂 GitHub](https://github.com/ember-tooling/prettier-for-handlebars-vscode.git) · [🐛 Issues](https://github.com/ember-tooling/vscode-ember/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/GraphQL) · [📂 GitHub](https://github.com/graphql/graphiql.git) · [🐛 Issues](https://github.com/graphql/graphiql/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Ember Cli in Visual Studio Code**](vscode:extension/EmberTooling.vsc-ember-cli) | 58K | `0.3.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.vsc-ember-cli "View on Marketplace") | Turn Visual Studio Code into an Ember Cli IDE |
-| [**Prettier for Handlebars**](vscode:extension/EmberTooling.prettier-for-handlebars-vscode) | 48K | `3.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.prettier-for-handlebars-vscode "View on Marketplace") [📂](https://github.com/ember-tooling/prettier-for-handlebars-vscode.git "GitHub") | Prettier formatting for Handlebars files - Clone of han… |
-| [**Ember Language Server**](vscode:extension/EmberTooling.vscode-ember) | 40K | `3.0.69` | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.vscode-ember "View on Marketplace") [📂](https://github.com/ember-tooling/vscode-ember.git "GitHub") [🐛](https://github.com/ember-tooling/vscode-ember/issues "Issues") | Provides features like auto complete, goto definition a… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-hediet-de"></a>🏢 hediet.de
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://hediet.de</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 3</td>
-</tr>
-</table>
-
-### <a id="hediet"></a>📦 hediet
-
-> **Henning Dieterichs** — 3 extension(s) — **4.8M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/hediet) · [📂 GitHub](https://github.com/hediet/vscode-drawio.git) · [🐛 Issues](https://github.com/hediet/vscode-drawio/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Draw.io Integration**](vscode:extension/hediet.vscode-drawio) | 4.4M | `1.24.261210087` | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio "View on Marketplace") [📂](https://github.com/hediet/vscode-drawio.git "GitHub") [🐛](https://github.com/hediet/vscode-drawio/issues "Issues") | This unofficial extension integrates Draw.io into VS Co… |
-| [**Debug Visualizer**](vscode:extension/hediet.debug-visualizer) | 335K | `2.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.debug-visualizer "View on Marketplace") [📂](https://github.com/hediet/vscode-debug-visualizer.git "GitHub") [🐛](https://github.com/hediet/vscode-debug-visualizer/issues "Issues") | A visual watch window that lets you visualize your data… |
-| [**Draw.io Integration - Insiders Build**](vscode:extension/hediet.vscode-drawio-insiders-build) | 58K | `1.6.606` | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio-insiders-build "View on Marketplace") [📂](https://github.com/hediet/vscode-drawio.git "GitHub") | This is the unstable Insiders Build |
+| [**GraphQL: Language Feature Support**](vscode:extension/GraphQL.vscode-graphql) | 2.9M | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql "View on Marketplace") [📂](https://github.com/graphql/graphiql.git "GitHub") [🐛](https://github.com/graphql/graphiql/issues "Issues") | GraphQL LSP extension that adds autocompletion, validat… |
+| [**GraphQL: Syntax Highlighting**](vscode:extension/GraphQL.vscode-graphql-syntax) | 2.9M | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-syntax "View on Marketplace") [📂](https://github.com/graphql/graphiql.git "GitHub") [🐛](https://github.com/graphql/graphiql/issues "Issues") | Adds syntax highlighting support for .graphql & embedde… |
+| [**GraphQL: Inline Operation Execution**](vscode:extension/GraphQL.vscode-graphql-execution) | 286K | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-execution "View on Marketplace") [📂](https://github.com/graphql/graphiql.git "GitHub") [🐛](https://github.com/graphql/graphiql/issues "Issues") | Execute graphql operations from your code (revived!) |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6263,7 +6229,7 @@ rating_coverage: 90.3%
 
 ### <a id="jetbrains"></a>📦 JetBrains
 
-> **JetBrains** — 3 extension(s) — **189K total installs**
+> **JetBrains** — 3 extension(s) — **190K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/JetBrains) · [📂 GitHub](https://github.com/Kotlin/kotlin-lsp.git) · [🐛 Issues](https://youtrack.jetbrains.com/issues/VSRS)
 
@@ -6271,85 +6237,7 @@ rating_coverage: 90.3%
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**C# by ReSharper**](vscode:extension/JetBrains.resharper-code) | 83K | `2026.3.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.resharper-code "View on Marketplace") [🐛](https://youtrack.jetbrains.com/issues/VSRS "Issues") | C#, Razor, and Blazor support from JetBrains: debugger,… |
 | [**Kotlin by JetBrains**](vscode:extension/JetBrains.kotlin-server) | 70K | `0.0.162` | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.kotlin-server "View on Marketplace") [📂](https://github.com/Kotlin/kotlin-lsp.git "GitHub") [🐛](https://github.com/Kotlin/kotlin-lsp "Issues") | Language Support for Kotlin by JetBrains |
-| [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | 37K | `1.0.228` | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.intellij-server "View on Marketplace") [🐛](https://intellij-support.jetbrains.com/hc/en-us/requests/new?ticket_form_id=66731&product=intellij_for_vs_code "Issues") | Java and Kotlin intelligence wherever you code |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-graphql-org"></a>🏢 graphql.org
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://graphql.org</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 3</td>
-</tr>
-</table>
-
-### <a id="graphql"></a>📦 GraphQL
-
-> **GraphQL Foundation** — 3 extension(s) — **6.1M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/GraphQL) · [📂 GitHub](https://github.com/graphql/graphiql.git) · [🐛 Issues](https://github.com/graphql/graphiql/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**GraphQL: Language Feature Support**](vscode:extension/GraphQL.vscode-graphql) | 2.9M | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql "View on Marketplace") [📂](https://github.com/graphql/graphiql.git "GitHub") [🐛](https://github.com/graphql/graphiql/issues "Issues") | GraphQL LSP extension that adds autocompletion, validat… |
-| [**GraphQL: Syntax Highlighting**](vscode:extension/GraphQL.vscode-graphql-syntax) | 2.9M | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-syntax "View on Marketplace") [📂](https://github.com/graphql/graphiql.git "GitHub") [🐛](https://github.com/graphql/graphiql/issues "Issues") | Adds syntax highlighting support for .graphql & embedde… |
-| [**GraphQL: Inline Operation Execution**](vscode:extension/GraphQL.vscode-graphql-execution) | 286K | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql-execution "View on Marketplace") [📂](https://github.com/graphql/graphiql.git "GitHub") [🐛](https://github.com/graphql/graphiql/issues "Issues") | Execute graphql operations from your code (revived!) |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-jakubkozera-dev"></a>🏢 jakubkozera.dev
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://jakubkozera.dev/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 3</td>
-</tr>
-</table>
-
-### <a id="jakubkozera"></a>📦 JakubKozera
-
-> **Jakub Kozera** — 3 extension(s) — **182K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/JakubKozera) · [📂 GitHub](https://github.com/jakubkozera/vsc-copilot-code-review.git) · [🐛 Issues](https://github.com/jakubkozera/vsc-copilot-code-review/issues) · [💖 Sponsor](https://github.com/sponsors/jakubkozera)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Github Copilot Code Reviewer**](vscode:extension/JakubKozera.github-copilot-code-reviewer) | 73K | `1.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.github-copilot-code-reviewer "View on Marketplace") [📂](https://github.com/jakubkozera/vsc-copilot-code-review.git "GitHub") [🐛](https://github.com/jakubkozera/vsc-copilot-code-review/issues "Issues") | Review source code changes in Git using GitHub Copilot |
-| [**C# Dev Tools**](vscode:extension/JakubKozera.csharp-dev-tools) | 59K | `1.18.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools "View on Marketplace") [📂](https://github.com/jakubkozera/vsc-csharp-dev-tools.git "GitHub") [🐛](https://github.com/jakubkozera/vsc-csharp-dev-tools/issues "Issues") | Enhanced development tools for C# and .NET in VS Code |
-| [**MS SQL Manager**](vscode:extension/JakubKozera.ms-sql-manager) | 51K | `0.22.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.ms-sql-manager "View on Marketplace") [📂](https://github.com/jakubkozera/vsc-ms-sql-manager.git "GitHub") [🐛](https://github.com/jakubkozera/vsc-ms-sql-manager/issues "Issues") | Manage Microsoft SQL Server databases with connection m… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-google-com"></a>🏢 google.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://google.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 3</td>
-</tr>
-</table>
-
-### <a id="googlecloudtools"></a>📦 GoogleCloudTools
-
-> **Google Cloud** — 3 extension(s) — **2.4M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/GoogleCloudTools) · [📂 GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode.git) · [🐛 Issues](https://github.com/GoogleCloudPlatform/cloud-code-vscode/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Google Cloud Code**](vscode:extension/GoogleCloudTools.cloudcode) | 2.2M | `2.43.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode "View on Marketplace") [📂](https://github.com/GoogleCloudPlatform/cloud-code-vscode.git "GitHub") [🐛](https://github.com/GoogleCloudPlatform/cloud-code-vscode/issues "Issues") | Tools for Google Cloud |
-| [**Google Cloud Data Agent Kit**](vscode:extension/GoogleCloudTools.datacloud) | 154K | `1.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.datacloud "View on Marketplace") | Bring the full power of Google Cloud Data Agent Kit to… |
-| [**Firebase SQL Connect**](vscode:extension/GoogleCloudTools.firebase-dataconnect-vscode) | 53K | `2.4.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.firebase-dataconnect-vscode "View on Marketplace") [📂](https://github.com/firebase/firebase-tools.git "GitHub") [🐛](https://github.com/firebase/firebase-tools/issues "Issues") | Firebase SQL Connect for VSCode |
+| [**Java and Kotlin by IntelliJ IDEA**](vscode:extension/JetBrains.intellij-server) | 37K | `1.0.231` | [🌐](https://marketplace.visualstudio.com/items?itemName=JetBrains.intellij-server "View on Marketplace") [🐛](https://intellij-support.jetbrains.com/hc/en-us/requests/new?ticket_form_id=66731&product=intellij_for_vs_code "Issues") | Java and Kotlin intelligence wherever you code |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6381,27 +6269,105 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-llvm-org"></a>🏢 llvm.org
+## <a id="domain-lextudio-com"></a>🏢 lextudio.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://llvm.org/</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://lextudio.com</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 3</td>
 </tr>
 </table>
 
-### <a id="llvm-vs-code-extensions"></a>📦 llvm-vs-code-extensions
+### <a id="lextudio"></a>📦 lextudio
 
-> **LLVM** — 3 extension(s) — **4.4M total installs**
+> **LeXtudio Inc.** — 3 extension(s) — **918K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/llvm-vs-code-extensions) · [📂 GitHub](https://github.com/clangd/vscode-clangd.git) · [🐛 Issues](https://github.com/clangd/vscode-clangd/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/lextudio) · [📂 GitHub](https://github.com/vscode-restructuredtext/vscode-restructuredtext.git) · [🐛 Issues](https://github.com/vscode-restructuredtext/vscode-restructuredtext/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**clangd**](vscode:extension/llvm-vs-code-extensions.vscode-clangd) | 3.3M | `0.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd "View on Marketplace") [📂](https://github.com/clangd/vscode-clangd.git "GitHub") [🐛](https://github.com/clangd/vscode-clangd/issues "Issues") | C/C++ completion, navigation, and insights |
-| [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | 1M | `0.7.20261212` | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.lldb-dap "View on Marketplace") [📂](https://github.com/llvm/llvm-project.git "GitHub") [🐛](https://github.com/llvm/llvm-project/issues "Issues") | Debugging with LLDB in Visual Studio Code |
-| [**MLIR**](vscode:extension/llvm-vs-code-extensions.vscode-mlir) | 50K | `0.0.15` | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-mlir "View on Marketplace") [📂](https://github.com/llvm/vscode-mlir.git "GitHub") [🐛](https://github.com/llvm/vscode-mlir/issues "Issues") | MLIR Language Extension |
+| [**reStructuredText**](vscode:extension/lextudio.restructuredtext) | 796K | `190.4.16` | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext "View on Marketplace") [📂](https://github.com/vscode-restructuredtext/vscode-restructuredtext.git "GitHub") [🐛](https://github.com/vscode-restructuredtext/vscode-restructuredtext/issues "Issues") | reStructuredText language support (RST/ReST linter, pre… |
+| [**IIS and IIS Express extension for Visual Studio Code**](vscode:extension/lextudio.iis) | 65K | `1.1.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.iis "View on Marketplace") [📂](https://github.com/jexuswebserver/vscode-iis.git "GitHub") [🐛](https://github.com/jexuswebserver/vscode-iis/issues "Issues") | IIS and IIS Express extension for Visual Studio Code. Q… |
+| [**Extension Pack for reStructuredText**](vscode:extension/lextudio.restructuredtext-pack) | 57K | `1.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext-pack "View on Marketplace") [📂](https://github.com/lextudio/vscode-restructuredtext-pack.git "GitHub") [🐛](https://github.com/lextudio/vscode-restructuredtext-pack "Issues") | Popular extensions for reStructuredText authoring that… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-google-com"></a>🏢 google.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://google.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 3</td>
+</tr>
+</table>
+
+### <a id="googlecloudtools"></a>📦 GoogleCloudTools
+
+> **Google Cloud** — 3 extension(s) — **2.4M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/GoogleCloudTools) · [📂 GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode.git) · [🐛 Issues](https://github.com/GoogleCloudPlatform/cloud-code-vscode/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Google Cloud Code**](vscode:extension/GoogleCloudTools.cloudcode) | 2.2M | `2.43.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode "View on Marketplace") [📂](https://github.com/GoogleCloudPlatform/cloud-code-vscode.git "GitHub") [🐛](https://github.com/GoogleCloudPlatform/cloud-code-vscode/issues "Issues") | Tools for Google Cloud |
+| [**Google Cloud Data Agent Kit**](vscode:extension/GoogleCloudTools.datacloud) | 154K | `1.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.datacloud "View on Marketplace") | Bring the full power of Google Cloud Data Agent Kit to… |
+| [**Firebase SQL Connect**](vscode:extension/GoogleCloudTools.firebase-dataconnect-vscode) | 53K | `2.4.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.firebase-dataconnect-vscode "View on Marketplace") [📂](https://github.com/firebase/firebase-tools.git "GitHub") [🐛](https://github.com/firebase/firebase-tools/issues "Issues") | Firebase SQL Connect for VSCode |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-hashicorp-com"></a>🏢 hashicorp.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://www.hashicorp.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 3</td>
+</tr>
+</table>
+
+### <a id="hashicorp"></a>📦 HashiCorp
+
+> **HashiCorp** — 3 extension(s) — **7.7M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/HashiCorp) · [📂 GitHub](https://github.com/hashicorp/vscode-terraform.git) · [🐛 Issues](https://github.com/hashicorp/vscode-terraform/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**HashiCorp Terraform**](vscode:extension/HashiCorp.terraform) | 7M | `2.40.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") [📂](https://github.com/hashicorp/vscode-terraform.git "GitHub") [🐛](https://github.com/hashicorp/vscode-terraform/issues "Issues") | Syntax highlighting and autocompletion for Terraform |
+| [**HashiCorp HCL**](vscode:extension/HashiCorp.HCL) | 685K | `0.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.HCL "View on Marketplace") [📂](https://github.com/hashicorp/vscode-hcl.git "GitHub") [🐛](https://github.com/hashicorp/vscode-hcl/issues "Issues") | HashiCorp HCL syntax |
+| [**HashiCorp Sentinel**](vscode:extension/HashiCorp.sentinel) | 36K | `0.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.sentinel "View on Marketplace") [📂](https://github.com/hashicorp/vscode-sentinel.git "GitHub") [🐛](https://github.com/hashicorp/vscode-sentinel/issues "Issues") | Syntax highlighting for HashiCorp Sentinel |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-emberjs-com"></a>🏢 emberjs.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://emberjs.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 3</td>
+</tr>
+</table>
+
+### <a id="embertooling"></a>📦 EmberTooling
+
+> **Ember Tooling** — 3 extension(s) — **146K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/EmberTooling) · [📂 GitHub](https://github.com/ember-tooling/prettier-for-handlebars-vscode.git) · [🐛 Issues](https://github.com/ember-tooling/vscode-ember/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Ember Cli in Visual Studio Code**](vscode:extension/EmberTooling.vsc-ember-cli) | 58K | `0.3.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.vsc-ember-cli "View on Marketplace") | Turn Visual Studio Code into an Ember Cli IDE |
+| [**Prettier for Handlebars**](vscode:extension/EmberTooling.prettier-for-handlebars-vscode) | 48K | `3.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.prettier-for-handlebars-vscode "View on Marketplace") [📂](https://github.com/ember-tooling/prettier-for-handlebars-vscode.git "GitHub") | Prettier formatting for Handlebars files - Clone of han… |
+| [**Ember Language Server**](vscode:extension/EmberTooling.vscode-ember) | 40K | `3.0.69` | [🌐](https://marketplace.visualstudio.com/items?itemName=EmberTooling.vscode-ember "View on Marketplace") [📂](https://github.com/ember-tooling/vscode-ember.git "GitHub") [🐛](https://github.com/ember-tooling/vscode-ember/issues "Issues") | Provides features like auto complete, goto definition a… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6459,53 +6425,27 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-lextudio-com"></a>🏢 lextudio.com
+## <a id="domain-hediet-de"></a>🏢 hediet.de
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://lextudio.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://hediet.de</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 3</td>
 </tr>
 </table>
 
-### <a id="lextudio"></a>📦 lextudio
+### <a id="hediet"></a>📦 hediet
 
-> **LeXtudio Inc.** — 3 extension(s) — **918K total installs**
+> **Henning Dieterichs** — 3 extension(s) — **4.8M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/lextudio) · [📂 GitHub](https://github.com/vscode-restructuredtext/vscode-restructuredtext.git) · [🐛 Issues](https://github.com/vscode-restructuredtext/vscode-restructuredtext/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/hediet) · [📂 GitHub](https://github.com/hediet/vscode-drawio.git) · [🐛 Issues](https://github.com/hediet/vscode-drawio/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**reStructuredText**](vscode:extension/lextudio.restructuredtext) | 796K | `190.4.16` | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext "View on Marketplace") [📂](https://github.com/vscode-restructuredtext/vscode-restructuredtext.git "GitHub") [🐛](https://github.com/vscode-restructuredtext/vscode-restructuredtext/issues "Issues") | reStructuredText language support (RST/ReST linter, pre… |
-| [**IIS and IIS Express extension for Visual Studio Code**](vscode:extension/lextudio.iis) | 65K | `1.1.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.iis "View on Marketplace") [📂](https://github.com/jexuswebserver/vscode-iis.git "GitHub") [🐛](https://github.com/jexuswebserver/vscode-iis/issues "Issues") | IIS and IIS Express extension for Visual Studio Code. Q… |
-| [**Extension Pack for reStructuredText**](vscode:extension/lextudio.restructuredtext-pack) | 57K | `1.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext-pack "View on Marketplace") [📂](https://github.com/lextudio/vscode-restructuredtext-pack.git "GitHub") [🐛](https://github.com/lextudio/vscode-restructuredtext-pack "Issues") | Popular extensions for reStructuredText authoring that… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-hashicorp-com"></a>🏢 hashicorp.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.hashicorp.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 3</td>
-</tr>
-</table>
-
-### <a id="hashicorp"></a>📦 HashiCorp
-
-> **HashiCorp** — 3 extension(s) — **7.7M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/HashiCorp) · [📂 GitHub](https://github.com/hashicorp/vscode-terraform.git) · [🐛 Issues](https://github.com/hashicorp/vscode-terraform/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**HashiCorp Terraform**](vscode:extension/HashiCorp.terraform) | 7M | `2.40.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform "View on Marketplace") [📂](https://github.com/hashicorp/vscode-terraform.git "GitHub") [🐛](https://github.com/hashicorp/vscode-terraform/issues "Issues") | Syntax highlighting and autocompletion for Terraform |
-| [**HashiCorp HCL**](vscode:extension/HashiCorp.HCL) | 684K | `0.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.HCL "View on Marketplace") [📂](https://github.com/hashicorp/vscode-hcl.git "GitHub") [🐛](https://github.com/hashicorp/vscode-hcl/issues "Issues") | HashiCorp HCL syntax |
-| [**HashiCorp Sentinel**](vscode:extension/HashiCorp.sentinel) | 36K | `0.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=HashiCorp.sentinel "View on Marketplace") [📂](https://github.com/hashicorp/vscode-sentinel.git "GitHub") [🐛](https://github.com/hashicorp/vscode-sentinel/issues "Issues") | Syntax highlighting for HashiCorp Sentinel |
+| [**Draw.io Integration**](vscode:extension/hediet.vscode-drawio) | 4.4M | `1.24.261210087` | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio "View on Marketplace") [📂](https://github.com/hediet/vscode-drawio.git "GitHub") [🐛](https://github.com/hediet/vscode-drawio/issues "Issues") | This unofficial extension integrates Draw.io into VS Co… |
+| [**Debug Visualizer**](vscode:extension/hediet.debug-visualizer) | 335K | `2.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.debug-visualizer "View on Marketplace") [📂](https://github.com/hediet/vscode-debug-visualizer.git "GitHub") [🐛](https://github.com/hediet/vscode-debug-visualizer/issues "Issues") | A visual watch window that lets you visualize your data… |
+| [**Draw.io Integration - Insiders Build**](vscode:extension/hediet.vscode-drawio-insiders-build) | 58K | `1.6.606` | [🌐](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio-insiders-build "View on Marketplace") [📂](https://github.com/hediet/vscode-drawio.git "GitHub") | This is the unstable Insiders Build |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6537,6 +6477,58 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-jakubkozera-dev"></a>🏢 jakubkozera.dev
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://jakubkozera.dev/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 3</td>
+</tr>
+</table>
+
+### <a id="jakubkozera"></a>📦 JakubKozera
+
+> **Jakub Kozera** — 3 extension(s) — **183K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/JakubKozera) · [📂 GitHub](https://github.com/jakubkozera/vsc-copilot-code-review.git) · [🐛 Issues](https://github.com/jakubkozera/vsc-copilot-code-review/issues) · [💖 Sponsor](https://github.com/sponsors/jakubkozera)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Github Copilot Code Reviewer**](vscode:extension/JakubKozera.github-copilot-code-reviewer) | 73K | `1.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.github-copilot-code-reviewer "View on Marketplace") [📂](https://github.com/jakubkozera/vsc-copilot-code-review.git "GitHub") [🐛](https://github.com/jakubkozera/vsc-copilot-code-review/issues "Issues") | Review source code changes in Git using GitHub Copilot |
+| [**C# Dev Tools**](vscode:extension/JakubKozera.csharp-dev-tools) | 59K | `1.18.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools "View on Marketplace") [📂](https://github.com/jakubkozera/vsc-csharp-dev-tools.git "GitHub") [🐛](https://github.com/jakubkozera/vsc-csharp-dev-tools/issues "Issues") | Enhanced development tools for C# and .NET in VS Code |
+| [**MS SQL Manager**](vscode:extension/JakubKozera.ms-sql-manager) | 51K | `0.22.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=JakubKozera.ms-sql-manager "View on Marketplace") [📂](https://github.com/jakubkozera/vsc-ms-sql-manager.git "GitHub") [🐛](https://github.com/jakubkozera/vsc-ms-sql-manager/issues "Issues") | Manage Microsoft SQL Server databases with connection m… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-llvm-org"></a>🏢 llvm.org
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://llvm.org/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 3</td>
+</tr>
+</table>
+
+### <a id="llvm-vs-code-extensions"></a>📦 llvm-vs-code-extensions
+
+> **LLVM** — 3 extension(s) — **4.4M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/llvm-vs-code-extensions) · [📂 GitHub](https://github.com/clangd/vscode-clangd.git) · [🐛 Issues](https://github.com/clangd/vscode-clangd/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**clangd**](vscode:extension/llvm-vs-code-extensions.vscode-clangd) | 3.3M | `0.6.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd "View on Marketplace") [📂](https://github.com/clangd/vscode-clangd.git "GitHub") [🐛](https://github.com/clangd/vscode-clangd/issues "Issues") | C/C++ completion, navigation, and insights |
+| [**LLDB DAP**](vscode:extension/llvm-vs-code-extensions.lldb-dap) | 1M | `0.7.20261213` | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.lldb-dap "View on Marketplace") [📂](https://github.com/llvm/llvm-project.git "GitHub") [🐛](https://github.com/llvm/llvm-project/issues "Issues") | Debugging with LLDB in Visual Studio Code |
+| [**MLIR**](vscode:extension/llvm-vs-code-extensions.vscode-mlir) | 50K | `0.0.15` | [🌐](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-mlir "View on Marketplace") [📂](https://github.com/llvm/vscode-mlir.git "GitHub") [🐛](https://github.com/llvm/vscode-mlir/issues "Issues") | MLIR Language Extension |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-databricks-com"></a>🏢 databricks.com
 
 <table>
@@ -6563,27 +6555,27 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-arbs-io"></a>🏢 arbs.io
+## <a id="domain-catppuccin-com"></a>🏢 catppuccin.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://arbs.io/</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://catppuccin.com</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 3</td>
 </tr>
 </table>
 
-### <a id="andrewbutson"></a>📦 AndrewButson
+### <a id="catppuccin"></a>📦 Catppuccin
 
-> **Andrew Butson** — 3 extension(s) — **235K total installs**
+> **Catppuccin** — 3 extension(s) — **2.3M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/AndrewButson) · [📂 GitHub](https://github.com/arbs-io/vscode-openai.git) · [🐛 Issues](https://github.com/arbs-io/vscode-openai/issues) · [💖 Sponsor](https://github.com/sponsors/arbs-io)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Catppuccin) · [📂 GitHub](https://github.com/catppuccin/vscode.git) · [🐛 Issues](https://github.com/catppuccin/vscode/issues) · [💖 Sponsor](https://opencollective.com/catppuccin)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**vscode-openai**](vscode:extension/AndrewButson.vscode-openai) | 129K | `1.6.19` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openai "View on Marketplace") [📂](https://github.com/arbs-io/vscode-openai.git "GitHub") [🐛](https://github.com/arbs-io/vscode-openai/issues "Issues") | vscode-openai seamlessly incorporates OpenAI features i… |
-| [**GitHub Copilot LLM Gateway**](vscode:extension/AndrewButson.github-copilot-llm-gateway) | 61K | `1.13.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrewButson.github-copilot-llm-gateway "View on Marketplace") [📂](https://github.com/arbs-io/github-copilot-llm-gateway.git "GitHub") [🐛](https://github.com/arbs-io/github-copilot-llm-gateway/issues "Issues") | Connect GitHub Copilot to self-hosted models on any Ope… |
-| [**vscode-openapi-viewer**](vscode:extension/AndrewButson.vscode-openapi-viewer) | 45K | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openapi-viewer "View on Marketplace") [📂](https://github.com/arbs-io/vscode-openapi-viewer.git "GitHub") [🐛](https://github.com/arbs-io/vscode-openapi-viewer/issues "Issues") | Live, interactive preview of OpenAPI 3.2, 3.1, 3.0 and… |
+| [**Catppuccin for VSCode**](vscode:extension/Catppuccin.catppuccin-vsc) | 1.5M | `3.19.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc "View on Marketplace") [📂](https://github.com/catppuccin/vscode.git "GitHub") [🐛](https://github.com/catppuccin/vscode/issues "Issues") | 🦌 Soothing pastel theme for VSCode |
+| [**Catppuccin Icons for VSCode**](vscode:extension/Catppuccin.catppuccin-vsc-icons) | 692K | `1.26.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-icons "View on Marketplace") [📂](https://github.com/catppuccin/vscode-icons.git "GitHub") [🐛](https://github.com/catppuccin/vscode-icons/issues "Issues") | 🦊 Soothing pastel icon theme for VSCode |
+| [**Catppuccin Pack**](vscode:extension/Catppuccin.catppuccin-vsc-pack) | 53K | `1.0.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-pack "View on Marketplace") [📂](https://github.com/catppuccin/vscode.git "GitHub") [🐛](https://github.com/catppuccin/vscode/issues "Issues") | Soothing pastel theme pack for VSCode |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6625,102 +6617,77 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-catppuccin-com"></a>🏢 catppuccin.com
+## <a id="domain-arbs-io"></a>🏢 arbs.io
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://catppuccin.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://arbs.io/</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 3</td>
 </tr>
 </table>
 
-### <a id="catppuccin"></a>📦 Catppuccin
+### <a id="andrewbutson"></a>📦 AndrewButson
 
-> **Catppuccin** — 3 extension(s) — **2.3M total installs**
+> **Andrew Butson** — 3 extension(s) — **235K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Catppuccin) · [📂 GitHub](https://github.com/catppuccin/vscode.git) · [🐛 Issues](https://github.com/catppuccin/vscode/issues) · [💖 Sponsor](https://opencollective.com/catppuccin)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/AndrewButson) · [📂 GitHub](https://github.com/arbs-io/vscode-openai.git) · [🐛 Issues](https://github.com/arbs-io/vscode-openai/issues) · [💖 Sponsor](https://github.com/sponsors/arbs-io)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Catppuccin for VSCode**](vscode:extension/Catppuccin.catppuccin-vsc) | 1.5M | `3.19.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc "View on Marketplace") [📂](https://github.com/catppuccin/vscode.git "GitHub") [🐛](https://github.com/catppuccin/vscode/issues "Issues") | 🦌 Soothing pastel theme for VSCode |
-| [**Catppuccin Icons for VSCode**](vscode:extension/Catppuccin.catppuccin-vsc-icons) | 692K | `1.26.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-icons "View on Marketplace") [📂](https://github.com/catppuccin/vscode-icons.git "GitHub") [🐛](https://github.com/catppuccin/vscode-icons/issues "Issues") | 🦊 Soothing pastel icon theme for VSCode |
-| [**Catppuccin Pack**](vscode:extension/Catppuccin.catppuccin-vsc-pack) | 53K | `1.0.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-pack "View on Marketplace") [📂](https://github.com/catppuccin/vscode.git "GitHub") [🐛](https://github.com/catppuccin/vscode/issues "Issues") | Soothing pastel theme pack for VSCode |
+| [**vscode-openai**](vscode:extension/AndrewButson.vscode-openai) | 129K | `1.6.19` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openai "View on Marketplace") [📂](https://github.com/arbs-io/vscode-openai.git "GitHub") [🐛](https://github.com/arbs-io/vscode-openai/issues "Issues") | vscode-openai seamlessly incorporates OpenAI features i… |
+| [**GitHub Copilot LLM Gateway**](vscode:extension/AndrewButson.github-copilot-llm-gateway) | 61K | `1.13.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrewButson.github-copilot-llm-gateway "View on Marketplace") [📂](https://github.com/arbs-io/github-copilot-llm-gateway.git "GitHub") [🐛](https://github.com/arbs-io/github-copilot-llm-gateway/issues "Issues") | Connect GitHub Copilot to self-hosted models on any Ope… |
+| [**vscode-openapi-viewer**](vscode:extension/AndrewButson.vscode-openapi-viewer) | 45K | `2.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openapi-viewer "View on Marketplace") [📂](https://github.com/arbs-io/vscode-openapi-viewer.git "GitHub") [🐛](https://github.com/arbs-io/vscode-openapi-viewer/issues "Issues") | Live, interactive preview of OpenAPI 3.2, 3.1, 3.0 and… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-huggingface-co"></a>🏢 huggingface.co
+## <a id="domain-amazon-com"></a>🏢 amazon.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://huggingface.co</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://amazon.com</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 2</td>
 </tr>
 </table>
 
-### <a id="huggingface"></a>📦 HuggingFace
+### <a id="amazonwebservices"></a>📦 AmazonWebServices
 
-> **Hugging Face** — 2 extension(s) — **137K total installs**
+> **Amazon Web Services** — 2 extension(s) — **7.3M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/HuggingFace) · [📂 GitHub](https://github.com/huggingface/llm-vscode.git) · [🐛 Issues](https://github.com/huggingface/llm-vscode/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/AmazonWebServices) · [📂 GitHub](https://github.com/aws/aws-toolkit-vscode.git) · [🐛 Issues](https://github.com/aws/aws-toolkit-vscode/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**llm-vscode**](vscode:extension/HuggingFace.huggingface-vscode) | 76K | `0.2.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode "View on Marketplace") [📂](https://github.com/huggingface/llm-vscode.git "GitHub") [🐛](https://github.com/huggingface/llm-vscode/issues "Issues") | LLM powered development for VS Code |
-| [**Hugging Face Provider for GitHub Copilot Chat**](vscode:extension/HuggingFace.huggingface-vscode-chat) | 61K | `0.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode-chat "View on Marketplace") [📂](https://github.com/huggingface/huggingface-vscode-chat.git "GitHub") [🐛](https://github.com/huggingface/huggingface-vscode-chat/issues "Issues") | An extension that integrates Hugging Face Inference Pro… |
+| [**AWS Toolkit**](vscode:extension/AmazonWebServices.aws-toolkit-vscode) | 5.4M | `4.21.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.aws-toolkit-vscode "View on Marketplace") [📂](https://github.com/aws/aws-toolkit-vscode.git "GitHub") [🐛](https://github.com/aws/aws-toolkit-vscode/issues "Issues") | Including CodeCatalyst, Infrastructure Composer, and su… |
+| [**Amazon Q**](vscode:extension/AmazonWebServices.amazon-q-vscode) | 1.9M | `2.12.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode "View on Marketplace") [📂](https://github.com/aws/amazon-q-vscode.git "GitHub") [🐛](https://github.com/aws/amazon-q-vscode/issues "Issues") | The most capable generative AI–powered assistant for so… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-vuejs-org"></a>🏢 vuejs.org
+## <a id="domain-astro-build"></a>🏢 astro.build
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://vuejs.org</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://astro.build</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 2</td>
 </tr>
 </table>
 
-### <a id="vue"></a>📦 Vue
+### <a id="astro-build"></a>📦 astro-build
 
-> **Vue** — 2 extension(s) — **20.2M total installs**
+> **Astro** — 2 extension(s) — **1.8M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Vue) · [📂 GitHub](https://github.com/vuejs/language-tools.git) · [🐛 Issues](https://github.com/vuejs/language-tools/issues) · [💖 Sponsor](https://github.com/sponsors/johnsoncodehk)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/astro-build) · [📂 GitHub](https://github.com/withastro/astro.git) · [🐛 Issues](https://github.com/withastro/astro/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Vue (Official)**](vscode:extension/Vue.volar) | 10.1M | `3.4.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") [📂](https://github.com/vuejs/language-tools.git "GitHub") [🐛](https://github.com/vuejs/language-tools/issues "Issues") | Language Support for Vue |
-| [**Vue (Official)**](vscode:extension/Vue.volar) | 10.1M | `3.4.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") [📂](https://github.com/vuejs/language-tools.git "GitHub") [🐛](https://github.com/vuejs/language-tools/issues "Issues") | Language Support for Vue |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-wix-com"></a>🏢 wix.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.wix.com/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="wix"></a>📦 wix
-
-> **Wix** — 2 extension(s) — **5.9M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/wix) · [📂 GitHub](https://github.com/wix/import-cost.git) · [🐛 Issues](https://github.com/wix/import-cost/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Import Cost**](vscode:extension/wix.vscode-import-cost) | 5.6M | `3.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost "View on Marketplace") [📂](https://github.com/wix/import-cost.git "GitHub") [🐛](https://github.com/wix/import-cost/issues "Issues") | Display import/require package size in the editor |
-| [**glean**](vscode:extension/wix.glean) | 271K | `5.2.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.glean "View on Marketplace") [📂](https://github.com/wix/vscode-glean.git "GitHub") | The extension provides refactoring tools for your React… |
+| [**Astro**](vscode:extension/astro-build.astro-vscode) | 1.7M | `2.17.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=astro-build.astro-vscode "View on Marketplace") [📂](https://github.com/withastro/astro.git "GitHub") [🐛](https://github.com/withastro/astro/issues "Issues") | Language support for Astro |
+| [**Houston**](vscode:extension/astro-build.houston) | 96K | `0.1.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=astro-build.houston "View on Marketplace") [📂](https://github.com/withastro/houston-vscode.git "GitHub") [🐛](https://github.com/withastro/houston-vscode/issues "Issues") | A theme featuring cool blues, minty greens, and soft pu… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6794,33 +6761,8 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | 71K | `1.30.625` | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-vibe-code "View on Marketplace") [📂](https://github.com/mistralai/mistral-vibe.git "GitHub") [🐛](https://github.com/mistralai/mistral-vibe/issues "Issues") | Mistral Vibe is an AI coding agent for VS Code that wor… |
-| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | 34K | `1.15.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") | Your AI coding copilot powered by state-of-the-art Mist… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-checkmarx-com"></a>🏢 checkmarx.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.checkmarx.com/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="checkmarx"></a>📦 checkmarx
-
-> **Checkmarx** — 2 extension(s) — **88K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/checkmarx) · [📂 GitHub](https://github.com/Checkmarx/ast-vscode-extension.git) · [🐛 Issues](https://github.com/Checkmarx/ast-vscode-extension/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Checkmarx**](vscode:extension/checkmarx.ast-results) | 52K | `2.76.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=checkmarx.ast-results "View on Marketplace") [📂](https://github.com/Checkmarx/ast-vscode-extension.git "GitHub") [🐛](https://github.com/Checkmarx/ast-vscode-extension/issues "Issues") | Beat vulnerabilities with more-secure code |
-| [**Checkmarx SAST 9.x**](vscode:extension/checkmarx.cxvscode) | 36K | `2026.2.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=checkmarx.cxvscode "View on Marketplace") [📂](https://github.com/checkmarx-ltd/cxvscode.git "GitHub") [🐛](https://github.com/checkmarx-ltd/cxvscode/issues "Issues") | Checkmarx SAST 9.x is a Checkmarx IDE extension that en… |
+| [**Mistral Vibe**](vscode:extension/mistralai.mistral-vibe-code) | 71K | `1.30.627` | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-vibe-code "View on Marketplace") [📂](https://github.com/mistralai/mistral-vibe.git "GitHub") [🐛](https://github.com/mistralai/mistral-vibe/issues "Issues") | Mistral Vibe is an AI coding agent for VS Code that wor… |
+| [**Mistral Code Enterprise**](vscode:extension/mistralai.mistral-code) | 35K | `1.15.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-code "View on Marketplace") | Your AI coding copilot powered by state-of-the-art Mist… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6861,26 +6803,26 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-astro-build"></a>🏢 astro.build
+## <a id="domain-checkmarx-com"></a>🏢 checkmarx.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://astro.build</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://www.checkmarx.com/</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 2</td>
 </tr>
 </table>
 
-### <a id="astro-build"></a>📦 astro-build
+### <a id="checkmarx"></a>📦 checkmarx
 
-> **Astro** — 2 extension(s) — **1.8M total installs**
+> **Checkmarx** — 2 extension(s) — **88K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/astro-build) · [📂 GitHub](https://github.com/withastro/astro.git) · [🐛 Issues](https://github.com/withastro/astro/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/checkmarx) · [📂 GitHub](https://github.com/Checkmarx/ast-vscode-extension.git) · [🐛 Issues](https://github.com/Checkmarx/ast-vscode-extension/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Astro**](vscode:extension/astro-build.astro-vscode) | 1.7M | `2.17.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=astro-build.astro-vscode "View on Marketplace") [📂](https://github.com/withastro/astro.git "GitHub") [🐛](https://github.com/withastro/astro/issues "Issues") | Language support for Astro |
-| [**Houston**](vscode:extension/astro-build.houston) | 96K | `0.1.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=astro-build.houston "View on Marketplace") [📂](https://github.com/withastro/houston-vscode.git "GitHub") [🐛](https://github.com/withastro/houston-vscode/issues "Issues") | A theme featuring cool blues, minty greens, and soft pu… |
+| [**Checkmarx**](vscode:extension/checkmarx.ast-results) | 52K | `2.76.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=checkmarx.ast-results "View on Marketplace") [📂](https://github.com/Checkmarx/ast-vscode-extension.git "GitHub") [🐛](https://github.com/Checkmarx/ast-vscode-extension/issues "Issues") | Beat vulnerabilities with more-secure code |
+| [**Checkmarx SAST 9.x**](vscode:extension/checkmarx.cxvscode) | 36K | `2026.2.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=checkmarx.cxvscode "View on Marketplace") [📂](https://github.com/checkmarx-ltd/cxvscode.git "GitHub") [🐛](https://github.com/checkmarx-ltd/cxvscode/issues "Issues") | Checkmarx SAST 9.x is a Checkmarx IDE extension that en… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6921,6 +6863,31 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-runme-dev"></a>🏢 runme.dev
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://runme.dev</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="stateful"></a>📦 stateful
+
+> **Runme** — 2 extension(s) — **96K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/stateful) · [📂 GitHub](https://github.com/stateful/vscode-marquee.git) · [🐛 Issues](https://github.com/stateful/vscode-marquee/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Marquee**](vscode:extension/stateful.marquee) | 50K | `3.3.1682654242` | [🌐](https://marketplace.visualstudio.com/items?itemName=stateful.marquee "View on Marketplace") [📂](https://github.com/stateful/vscode-marquee.git "GitHub") [🐛](https://github.com/stateful/vscode-marquee/issues "Issues") | Stay organized with minimal context switching, all insi… |
+| [**Runme Notebooks for DevOps**](vscode:extension/stateful.runme) | 46K | `3.17.1795547468` | [🌐](https://marketplace.visualstudio.com/items?itemName=stateful.runme "View on Marketplace") [📂](https://github.com/runmedev/vscode-runme.git "GitHub") [🐛](https://github.com/runmedev/vscode-runme/issues "Issues") | Notebooks for DevOps written in Markdown. Runnable, con… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-meta-com"></a>🏢 meta.com
 
 <table>
@@ -6941,6 +6908,31 @@ rating_coverage: 90.3%
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**Relay GraphQL**](vscode:extension/meta.relay) | 239K | `2.5.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.relay "View on Marketplace") [📂](https://github.com/facebook/relay.git "GitHub") [🐛](https://github.com/facebook/relay/issues "Issues") | Relay-powered IDE experience |
 | [**Pyrefly - Python Language Tooling**](vscode:extension/meta.pyrefly) | 117K | `1.5.9004` | [🌐](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly "View on Marketplace") [📂](https://github.com/pyrefly-org/pyrefly.git "GitHub") [🐛](https://github.com/pyrefly-org/pyrefly/issues "Issues") | Python autocomplete, typechecking, code navigation and… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-wix-com"></a>🏢 wix.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://www.wix.com/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="wix"></a>📦 wix
+
+> **Wix** — 2 extension(s) — **5.9M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/wix) · [📂 GitHub](https://github.com/wix/import-cost.git) · [🐛 Issues](https://github.com/wix/import-cost/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Import Cost**](vscode:extension/wix.vscode-import-cost) | 5.6M | `3.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost "View on Marketplace") [📂](https://github.com/wix/import-cost.git "GitHub") [🐛](https://github.com/wix/import-cost/issues "Issues") | Display import/require package size in the editor |
+| [**glean**](vscode:extension/wix.glean) | 271K | `5.2.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=wix.glean "View on Marketplace") [📂](https://github.com/wix/vscode-glean.git "GitHub") | The extension provides refactoring tools for your React… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -6981,31 +6973,6 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-runme-dev"></a>🏢 runme.dev
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://runme.dev</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="stateful"></a>📦 stateful
-
-> **Runme** — 2 extension(s) — **96K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/stateful) · [📂 GitHub](https://github.com/stateful/vscode-marquee.git) · [🐛 Issues](https://github.com/stateful/vscode-marquee/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Marquee**](vscode:extension/stateful.marquee) | 50K | `3.3.1682654242` | [🌐](https://marketplace.visualstudio.com/items?itemName=stateful.marquee "View on Marketplace") [📂](https://github.com/stateful/vscode-marquee.git "GitHub") [🐛](https://github.com/stateful/vscode-marquee/issues "Issues") | Stay organized with minimal context switching, all insi… |
-| [**Runme Notebooks for DevOps**](vscode:extension/stateful.runme) | 46K | `3.17.1795547468` | [🌐](https://marketplace.visualstudio.com/items?itemName=stateful.runme "View on Marketplace") [📂](https://github.com/runmedev/vscode-runme.git "GitHub") [🐛](https://github.com/runmedev/vscode-runme/issues "Issues") | Notebooks for DevOps written in Markdown. Runnable, con… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
 ## <a id="domain-vexrobotics-com"></a>🏢 vexrobotics.com
 
 <table>
@@ -7031,56 +6998,6 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-amazon-com"></a>🏢 amazon.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://amazon.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="amazonwebservices"></a>📦 AmazonWebServices
-
-> **Amazon Web Services** — 2 extension(s) — **7.3M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/AmazonWebServices) · [📂 GitHub](https://github.com/aws/aws-toolkit-vscode.git) · [🐛 Issues](https://github.com/aws/aws-toolkit-vscode/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**AWS Toolkit**](vscode:extension/AmazonWebServices.aws-toolkit-vscode) | 5.4M | `4.21.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.aws-toolkit-vscode "View on Marketplace") [📂](https://github.com/aws/aws-toolkit-vscode.git "GitHub") [🐛](https://github.com/aws/aws-toolkit-vscode/issues "Issues") | Including CodeCatalyst, Infrastructure Composer, and su… |
-| [**Amazon Q**](vscode:extension/AmazonWebServices.amazon-q-vscode) | 1.9M | `2.12.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode "View on Marketplace") [📂](https://github.com/aws/amazon-q-vscode.git "GitHub") [🐛](https://github.com/aws/amazon-q-vscode/issues "Issues") | The most capable generative AI–powered assistant for so… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-go-dev"></a>🏢 go.dev
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://go.dev</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="golang"></a>📦 golang
-
-> **Go Team at Google** — 2 extension(s) — **20.9M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/golang) · [📂 GitHub](https://github.com/golang/vscode-go.git) · [🐛 Issues](https://github.com/golang/vscode-go/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Go**](vscode:extension/golang.Go) | 20.3M | `0.59.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.Go "View on Marketplace") [📂](https://github.com/golang/vscode-go.git "GitHub") [🐛](https://github.com/golang/vscode-go/issues "Issues") | Rich Go language support for Visual Studio Code |
-| [**Go Nightly**](vscode:extension/golang.go-nightly) | 582K | `2024.8.2217` | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") [📂](https://github.com/golang/vscode-go.git "GitHub") [🐛](https://github.com/golang/vscode-go/issues "Issues") | Rich Go language support for Visual Studio Code (Nightl… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
 ## <a id="domain-robotcode-io"></a>🏢 robotcode.io
 
 <table>
@@ -7099,158 +7016,8 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | 423K | `2.8.100345` | [🌐](https://marketplace.visualstudio.com/items?itemName=d-biehl.robotcode "View on Marketplace") [📂](https://github.com/robotcodedev/robotcode.git "GitHub") [🐛](https://github.com/robotcodedev/robotcode/issues "Issues") | Robot Framework IntelliSense, linting, test execution a… |
+| [**RobotCode - Robot Framework Support**](vscode:extension/d-biehl.robotcode) | 423K | `2.8.100354` | [🌐](https://marketplace.visualstudio.com/items?itemName=d-biehl.robotcode "View on Marketplace") [📂](https://github.com/robotcodedev/robotcode.git "GitHub") [🐛](https://github.com/robotcodedev/robotcode/issues "Issues") | Robot Framework IntelliSense, linting, test execution a… |
 | [**RobotCode GherkinParser Support**](vscode:extension/d-biehl.robotcode-gherkin) | 41K | `0.3.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=d-biehl.robotcode-gherkin "View on Marketplace") [📂](https://github.com/d-biehl/robotframework-gherkin-parser.git "GitHub") [🐛](https://github.com/d-biehl/robotframework-gherkin-parser/issues "Issues") | GherkinParser Support for RobotCode and Robot Framework |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-xdebug-org"></a>🏢 xdebug.org
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://xdebug.org</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="xdebug"></a>📦 xdebug
-
-> **Xdebug** — 2 extension(s) — **22.4M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/xdebug) · [📂 GitHub](https://github.com/xdebug/vscode-php-debug.git) · [🐛 Issues](https://github.com/xdebug/vscode-php-debug/issues) · [💖 Sponsor](https://github.com/sponsors/zobo)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**PHP Debug**](vscode:extension/xdebug.php-debug) | 15.9M | `1.40.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug "View on Marketplace") [📂](https://github.com/xdebug/vscode-php-debug.git "GitHub") [🐛](https://github.com/xdebug/vscode-php-debug/issues "Issues") | Debug support for PHP with Xdebug |
-| [**PHP Extension Pack**](vscode:extension/xdebug.php-pack) | 6.5M | `1.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-pack "View on Marketplace") [📂](https://github.com/zobo/vscode-php-pack.git "GitHub") [🐛](https://github.com/zobo/vscode-php-pack/issues "Issues") | Everything you need for PHP development |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-nvidia-com"></a>🏢 nvidia.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://nvidia.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="nvidia"></a>📦 NVIDIA
-
-> **NVIDIA** — 2 extension(s) — **342K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/NVIDIA) · [📂 GitHub](https://github.com/NVIDIA/nsight-vscode-edition.git) · [🐛 Issues](https://github.com/NVIDIA/nsight-vscode-edition/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Nsight Visual Studio Code Edition**](vscode:extension/NVIDIA.nsight-vscode-edition) | 291K | `2026.2.39292080` | [🌐](https://marketplace.visualstudio.com/items?itemName=NVIDIA.nsight-vscode-edition "View on Marketplace") [📂](https://github.com/NVIDIA/nsight-vscode-edition.git "GitHub") [🐛](https://github.com/NVIDIA/nsight-vscode-edition/issues "Issues") | CUDA development and debugging support for VS Code |
-| [**Blue Bazel**](vscode:extension/NVIDIA.bluebazel) | 51K | `1.0.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=NVIDIA.bluebazel "View on Marketplace") [📂](https://github.com/NVIDIA/bluebazel.git "GitHub") [🐛](https://github.com/NVIDIA/bluebazel/issues "Issues") | Bazel vscode UI integration to build, debug, and test t… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-sourcegraph-com"></a>🏢 sourcegraph.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://sourcegraph.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="sourcegraph"></a>📦 sourcegraph
-
-> **Sourcegraph** — 2 extension(s) — **1.1M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/sourcegraph) · [📂 GitHub](https://github.com/sourcegraph/cody.git) · [🐛 Issues](mailto:support@sourcegraph.com)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | 912K | `1.156.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") [📂](https://github.com/sourcegraph/cody.git "GitHub") [🐛](mailto:support@sourcegraph.com "Issues") | Sourcegraph’s AI code assistant goes beyond individual… |
-| [**Search by Sourcegraph**](vscode:extension/sourcegraph.sourcegraph) | 143K | `2.6.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.sourcegraph "View on Marketplace") [📂](https://github.com/sourcegraph/sourcegraph.git "GitHub") [🐛](https://github.com/sourcegraph/sourcegraph/issues "Issues") | Search all of your repositories across all branches and… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-openai-com"></a>🏢 openai.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://openai.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="openai"></a>📦 openai
-
-> **OpenAI** — 2 extension(s) — **20.7M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/openai)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | 17.7M | `26.51209.32027` | [🌐](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt "View on Marketplace") | Codex is a coding agent that works with you everywhere… |
-| [**Codex Audio**](vscode:extension/openai.codex-audio) | 3M | `26.1209.32027` | [🌐](https://marketplace.visualstudio.com/items?itemName=openai.codex-audio "View on Marketplace") | Local microphone support for Codex dictation, including… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-iar-com"></a>🏢 iar.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.iar.com/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="iarsystems"></a>📦 iarsystems
-
-> **IAR** — 2 extension(s) — **112K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/iarsystems) · [📂 GitHub](https://github.com/IARSystems/iar-vsc-build.git) · [🐛 Issues](https://github.com/IARSystems/iar-vsc-build/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**IAR Build**](vscode:extension/iarsystems.iar-build) | 60K | `1.32.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-build "View on Marketplace") [📂](https://github.com/IARSystems/iar-vsc-build.git "GitHub") [🐛](https://github.com/IARSystems/iar-vsc-build/issues "Issues") | Develop IAR projects with intellisense, C-STAT and buil… |
-| [**IAR C-SPY Debug**](vscode:extension/iarsystems.iar-debug) | 52K | `1.42.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-debug "View on Marketplace") [📂](https://github.com/IARSystems/iar-vsc-debug.git "GitHub") [🐛](https://github.com/IARSystems/iar-vsc-debug/issues "Issues") | Debug embedded applications using the IAR C-SPY debugge… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-dartcode-org"></a>🏢 dartcode.org
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://dartcode.org/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="dart-code"></a>📦 Dart-Code
-
-> **Dart Code** — 2 extension(s) — **31.7M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Dart-Code) · [📂 GitHub](https://github.com/Dart-Code/Dart-Code.git) · [🐛 Issues](https://github.com/Dart-Code/Dart-Code/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Dart**](vscode:extension/Dart-Code.dart-code) | 16.4M | `3.149.20261204` | [🌐](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code "View on Marketplace") [📂](https://github.com/Dart-Code/Dart-Code.git "GitHub") [🐛](https://github.com/Dart-Code/Dart-Code/issues "Issues") | Dart language support and debugger for Visual Studio Co… |
-| [**Flutter**](vscode:extension/Dart-Code.flutter) | 15.3M | `3.149.20261204` | [🌐](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter "View on Marketplace") [📂](https://github.com/Dart-Code/Dart-Code.git "GitHub") [🐛](https://github.com/Dart-Code/Dart-Code/issues "Issues") | Flutter support and debugger for Visual Studio Code. |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7281,126 +7048,51 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-calva-io"></a>🏢 calva.io
+## <a id="domain-go-dev"></a>🏢 go.dev
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://calva.io</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://go.dev</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 2</td>
 </tr>
 </table>
 
-### <a id="betterthantomorrow"></a>📦 betterthantomorrow
+### <a id="golang"></a>📦 golang
 
-> **Better Than Tomorrow** — 2 extension(s) — **390K total installs**
+> **Go Team at Google** — 2 extension(s) — **20.9M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/betterthantomorrow) · [📂 GitHub](https://github.com/BetterThanTomorrow/calva.git) · [🐛 Issues](https://github.com/BetterThanTomorrow/calva/issues) · [💖 Sponsor](https://calva.io/sponsors/)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/golang) · [📂 GitHub](https://github.com/golang/vscode-go.git) · [🐛 Issues](https://github.com/golang/vscode-go/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Calva: Clojure & ClojureScript Interactive Programming**](vscode:extension/betterthantomorrow.calva) | 233K | `2.0.614` | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva "View on Marketplace") [📂](https://github.com/BetterThanTomorrow/calva.git "GitHub") [🐛](https://github.com/BetterThanTomorrow/calva/issues "Issues") | Integrated REPL, formatter, Paredit, and more. Powered… |
-| [**Calva Spritz**](vscode:extension/betterthantomorrow.calva-spritz) | 157K | `1.0.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva-spritz "View on Marketplace") [📂](https://github.com/BetterThanTomorrow/calva.git "GitHub") [🐛](https://github.com/BetterThanTomorrow/calva/issues "Issues") | A LiveShare + Calva enabling workaround, effervescently… |
+| [**Go**](vscode:extension/golang.Go) | 20.3M | `0.59.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.Go "View on Marketplace") [📂](https://github.com/golang/vscode-go.git "GitHub") [🐛](https://github.com/golang/vscode-go/issues "Issues") | Rich Go language support for Visual Studio Code |
+| [**Go Nightly**](vscode:extension/golang.go-nightly) | 582K | `2024.8.2217` | [🌐](https://marketplace.visualstudio.com/items?itemName=golang.go-nightly "View on Marketplace") [📂](https://github.com/golang/vscode-go.git "GitHub") [🐛](https://github.com/golang/vscode-go/issues "Issues") | Rich Go language support for Visual Studio Code (Nightl… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-rocketsoftware-com"></a>🏢 rocketsoftware.com
+## <a id="domain-xdebug-org"></a>🏢 xdebug.org
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.rocketsoftware.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://xdebug.org</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 2</td>
 </tr>
 </table>
 
-### <a id="rocketsoftware"></a>📦 RocketSoftware
+### <a id="xdebug"></a>📦 xdebug
 
-> **Rocket Software Inc.** — 2 extension(s) — **188K total installs**
+> **Xdebug** — 2 extension(s) — **22.4M total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/RocketSoftware)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/xdebug) · [📂 GitHub](https://github.com/xdebug/vscode-php-debug.git) · [🐛 Issues](https://github.com/xdebug/vscode-php-debug/issues) · [💖 Sponsor](https://github.com/sponsors/zobo)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Rocket MV BASIC**](vscode:extension/RocketSoftware.rocket-mvbasic) | 124K | `2.11.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-mvbasic "View on Marketplace") | Rocket MV BASIC for Visual Studio Code |
-| [**Rocket COBOL**](vscode:extension/RocketSoftware.rocket-cobol) | 64K | `2.0.20` | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-cobol "View on Marketplace") | Extension for COBOL application development |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-ng-alain-com"></a>🏢 ng-alain.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://ng-alain.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="cipchk"></a>📦 cipchk
-
-> **cipchk** — 2 extension(s) — **889K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/cipchk) · [📂 GitHub](https://github.com/cipchk/vscode-cssrem.git) · [🐛 Issues](https://github.com/cipchk/vscode-cssrem/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**px to rem & rpx & vw (cssrem)**](vscode:extension/cipchk.cssrem) | 826K | `4.1.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=cipchk.cssrem "View on Marketplace") [📂](https://github.com/cipchk/vscode-cssrem.git "GitHub") [🐛](https://github.com/cipchk/vscode-cssrem/issues "Issues") | Converts between px and rem & rpx & vw units in VSCode |
-| [**NG-ZORRO Snippets**](vscode:extension/cipchk.ng-zorro-vscode) | 63K | `22.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=cipchk.ng-zorro-vscode "View on Marketplace") [📂](https://github.com/cipchk/ng-zorro-vscode.git "GitHub") [🐛](https://github.com/cipchk/ng-zorro-vscode/issues "Issues") | Snippets based on NG-ZORRO |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-prisma-io"></a>🏢 prisma.io
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://prisma.io</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="prisma"></a>📦 Prisma
-
-> **Prisma** — 2 extension(s) — **3.9M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Prisma) · [📂 GitHub](https://github.com/prisma/language-tools.git) · [🐛 Issues](https://github.com/prisma/language-tools/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Prisma**](vscode:extension/Prisma.prisma) | 3.6M | `31.13.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma "View on Marketplace") [📂](https://github.com/prisma/language-tools.git "GitHub") [🐛](https://github.com/prisma/language-tools/issues "Issues") | Adds syntax highlighting, formatting, auto-completion,… |
-| [**Prisma - Insider**](vscode:extension/Prisma.prisma-insider) | 264K | `31.12.17` | [🌐](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma-insider "View on Marketplace") [📂](https://github.com/prisma/language-tools.git "GitHub") [🐛](https://github.com/prisma/language-tools/issues "Issues") | This is the Insider Build of the Prisma VS Code extensi… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-espressif-com"></a>🏢 espressif.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.espressif.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 2</td>
-</tr>
-</table>
-
-### <a id="espressif"></a>📦 espressif
-
-> **Espressif Systems** — 2 extension(s) — **1.9M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/espressif) · [📂 GitHub](https://github.com/espressif/vscode-esp-idf-extension.git) · [🐛 Issues](https://github.com/espressif/vscode-esp-idf-extension/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | 1.8M | `2.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension "View on Marketplace") [📂](https://github.com/espressif/vscode-esp-idf-extension.git "GitHub") [🐛](https://github.com/espressif/vscode-esp-idf-extension/issues "Issues") | Develop and debug applications for Espressif chips with… |
-| [**ESP-IDF WEB**](vscode:extension/espressif.esp-idf-web) | 79K | `0.0.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-web "View on Marketplace") [📂](https://github.com/espressif/vscode-esp-idf-web-extension.git "GitHub") [🐛](https://github.com/espressif/vscode-esp-idf-web-extension/issues "Issues") | Espressif ESP-IDF Web extension for Webserial communica… |
+| [**PHP Debug**](vscode:extension/xdebug.php-debug) | 15.9M | `1.40.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug "View on Marketplace") [📂](https://github.com/xdebug/vscode-php-debug.git "GitHub") [🐛](https://github.com/xdebug/vscode-php-debug/issues "Issues") | Debug support for PHP with Xdebug |
+| [**PHP Extension Pack**](vscode:extension/xdebug.php-pack) | 6.5M | `1.0.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=xdebug.php-pack "View on Marketplace") [📂](https://github.com/zobo/vscode-php-pack.git "GitHub") [🐛](https://github.com/zobo/vscode-php-pack/issues "Issues") | Everything you need for PHP development |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7431,6 +7123,156 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-prisma-io"></a>🏢 prisma.io
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://prisma.io</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="prisma"></a>📦 Prisma
+
+> **Prisma** — 2 extension(s) — **3.9M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Prisma) · [📂 GitHub](https://github.com/prisma/language-tools.git) · [🐛 Issues](https://github.com/prisma/language-tools/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Prisma**](vscode:extension/Prisma.prisma) | 3.6M | `31.13.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma "View on Marketplace") [📂](https://github.com/prisma/language-tools.git "GitHub") [🐛](https://github.com/prisma/language-tools/issues "Issues") | Adds syntax highlighting, formatting, auto-completion,… |
+| [**Prisma - Insider**](vscode:extension/Prisma.prisma-insider) | 264K | `31.12.17` | [🌐](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma-insider "View on Marketplace") [📂](https://github.com/prisma/language-tools.git "GitHub") [🐛](https://github.com/prisma/language-tools/issues "Issues") | This is the Insider Build of the Prisma VS Code extensi… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-nvidia-com"></a>🏢 nvidia.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://nvidia.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="nvidia"></a>📦 NVIDIA
+
+> **NVIDIA** — 2 extension(s) — **342K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/NVIDIA) · [📂 GitHub](https://github.com/NVIDIA/nsight-vscode-edition.git) · [🐛 Issues](https://github.com/NVIDIA/nsight-vscode-edition/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Nsight Visual Studio Code Edition**](vscode:extension/NVIDIA.nsight-vscode-edition) | 291K | `2026.2.39292080` | [🌐](https://marketplace.visualstudio.com/items?itemName=NVIDIA.nsight-vscode-edition "View on Marketplace") [📂](https://github.com/NVIDIA/nsight-vscode-edition.git "GitHub") [🐛](https://github.com/NVIDIA/nsight-vscode-edition/issues "Issues") | CUDA development and debugging support for VS Code |
+| [**Blue Bazel**](vscode:extension/NVIDIA.bluebazel) | 51K | `1.0.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=NVIDIA.bluebazel "View on Marketplace") [📂](https://github.com/NVIDIA/bluebazel.git "GitHub") [🐛](https://github.com/NVIDIA/bluebazel/issues "Issues") | Bazel vscode UI integration to build, debug, and test t… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-espressif-com"></a>🏢 espressif.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://www.espressif.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="espressif"></a>📦 espressif
+
+> **Espressif Systems** — 2 extension(s) — **1.9M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/espressif) · [📂 GitHub](https://github.com/espressif/vscode-esp-idf-extension.git) · [🐛 Issues](https://github.com/espressif/vscode-esp-idf-extension/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**ESP-IDF**](vscode:extension/espressif.esp-idf-extension) | 1.8M | `2.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension "View on Marketplace") [📂](https://github.com/espressif/vscode-esp-idf-extension.git "GitHub") [🐛](https://github.com/espressif/vscode-esp-idf-extension/issues "Issues") | Develop and debug applications for Espressif chips with… |
+| [**ESP-IDF WEB**](vscode:extension/espressif.esp-idf-web) | 79K | `0.0.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-web "View on Marketplace") [📂](https://github.com/espressif/vscode-esp-idf-web-extension.git "GitHub") [🐛](https://github.com/espressif/vscode-esp-idf-web-extension/issues "Issues") | Espressif ESP-IDF Web extension for Webserial communica… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-sourcegraph-com"></a>🏢 sourcegraph.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://sourcegraph.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="sourcegraph"></a>📦 sourcegraph
+
+> **Sourcegraph** — 2 extension(s) — **1.1M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/sourcegraph) · [📂 GitHub](https://github.com/sourcegraph/cody.git) · [🐛 Issues](mailto:support@sourcegraph.com)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Cody: AI Code Assistant**](vscode:extension/sourcegraph.cody-ai) | 913K | `1.156.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai "View on Marketplace") [📂](https://github.com/sourcegraph/cody.git "GitHub") [🐛](mailto:support@sourcegraph.com "Issues") | Sourcegraph’s AI code assistant goes beyond individual… |
+| [**Search by Sourcegraph**](vscode:extension/sourcegraph.sourcegraph) | 143K | `2.6.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=sourcegraph.sourcegraph "View on Marketplace") [📂](https://github.com/sourcegraph/sourcegraph.git "GitHub") [🐛](https://github.com/sourcegraph/sourcegraph/issues "Issues") | Search all of your repositories across all branches and… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-ng-alain-com"></a>🏢 ng-alain.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://ng-alain.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="cipchk"></a>📦 cipchk
+
+> **cipchk** — 2 extension(s) — **889K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/cipchk) · [📂 GitHub](https://github.com/cipchk/vscode-cssrem.git) · [🐛 Issues](https://github.com/cipchk/vscode-cssrem/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**px to rem & rpx & vw (cssrem)**](vscode:extension/cipchk.cssrem) | 826K | `4.1.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=cipchk.cssrem "View on Marketplace") [📂](https://github.com/cipchk/vscode-cssrem.git "GitHub") [🐛](https://github.com/cipchk/vscode-cssrem/issues "Issues") | Converts between px and rem & rpx & vw units in VSCode |
+| [**NG-ZORRO Snippets**](vscode:extension/cipchk.ng-zorro-vscode) | 63K | `22.0.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=cipchk.ng-zorro-vscode "View on Marketplace") [📂](https://github.com/cipchk/ng-zorro-vscode.git "GitHub") [🐛](https://github.com/cipchk/ng-zorro-vscode/issues "Issues") | Snippets based on NG-ZORRO |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-openai-com"></a>🏢 openai.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://openai.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="openai"></a>📦 openai
+
+> **OpenAI** — 2 extension(s) — **20.7M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/openai)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Codex – OpenAI’s coding agent**](vscode:extension/openai.chatgpt) | 17.7M | `26.51209.41427` | [🌐](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt "View on Marketplace") | Codex is a coding agent that works with you everywhere… |
+| [**Codex Audio**](vscode:extension/openai.codex-audio) | 3M | `26.1209.41427` | [🌐](https://marketplace.visualstudio.com/items?itemName=openai.codex-audio "View on Marketplace") | Local microphone support for Codex dictation, including… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-rust-lang-org"></a>🏢 rust-lang.org
 
 <table>
@@ -7449,56 +7291,157 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | 7M | `0.4.3151` | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer "View on Marketplace") [📂](https://github.com/rust-lang/rust-analyzer.git "GitHub") [🐛](https://github.com/rust-lang/rust-analyzer/issues "Issues") | Rust language support for Visual Studio Code |
+| [**rust-analyzer**](vscode:extension/rust-lang.rust-analyzer) | 7M | `0.4.3152` | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer "View on Marketplace") [📂](https://github.com/rust-lang/rust-analyzer.git "GitHub") [🐛](https://github.com/rust-lang/rust-analyzer/issues "Issues") | Rust language support for Visual Studio Code |
 | [**Rust (deprecated)**](vscode:extension/rust-lang.rust) | 1.9M | `0.7.9` | [🌐](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust "View on Marketplace") [📂](https://github.com/rust-lang/vscode-rust.git "GitHub") [🐛](https://github.com/rust-lang/vscode-rust/issues "Issues") | Rust for Visual Studio Code (powered by Rust Language S… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-traycer-ai"></a>🏢 traycer.ai
+## <a id="domain-calva-io"></a>🏢 calva.io
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://traycer.ai</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://calva.io</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
 </tr>
 </table>
 
-### <a id="traycer"></a>📦 Traycer
+### <a id="betterthantomorrow"></a>📦 betterthantomorrow
 
-> **Traycer** — 1 extension(s) — **43K total installs**
+> **Better Than Tomorrow** — 2 extension(s) — **390K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Traycer) · [📂 GitHub](https://github.com/traycerai/community.git) · [🐛 Issues](https://discord.gg/QYDzEyT7Fq)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/betterthantomorrow) · [📂 GitHub](https://github.com/BetterThanTomorrow/calva.git) · [🐛 Issues](https://github.com/BetterThanTomorrow/calva/issues) · [💖 Sponsor](https://calva.io/sponsors/)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Traycer**](vscode:extension/Traycer.traycer-vscode) | 43K | `2.16.10` | [🌐](https://marketplace.visualstudio.com/items?itemName=Traycer.traycer-vscode "View on Marketplace") [📂](https://github.com/traycerai/community.git "GitHub") [🐛](https://discord.gg/QYDzEyT7Fq "Issues") | An AI-powered coding assistant that plans, implements,… |
+| [**Calva: Clojure & ClojureScript Interactive Programming**](vscode:extension/betterthantomorrow.calva) | 233K | `2.0.614` | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva "View on Marketplace") [📂](https://github.com/BetterThanTomorrow/calva.git "GitHub") [🐛](https://github.com/BetterThanTomorrow/calva/issues "Issues") | Integrated REPL, formatter, Paredit, and more. Powered… |
+| [**Calva Spritz**](vscode:extension/betterthantomorrow.calva-spritz) | 157K | `1.0.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva-spritz "View on Marketplace") [📂](https://github.com/BetterThanTomorrow/calva.git "GitHub") [🐛](https://github.com/BetterThanTomorrow/calva/issues "Issues") | A LiveShare + Calva enabling workaround, effervescently… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-trysixth-com"></a>🏢 trysixth.com
+## <a id="domain-huggingface-co"></a>🏢 huggingface.co
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://trysixth.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://huggingface.co</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="huggingface"></a>📦 HuggingFace
+
+> **Hugging Face** — 2 extension(s) — **137K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/HuggingFace) · [📂 GitHub](https://github.com/huggingface/llm-vscode.git) · [🐛 Issues](https://github.com/huggingface/llm-vscode/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**llm-vscode**](vscode:extension/HuggingFace.huggingface-vscode) | 76K | `0.2.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode "View on Marketplace") [📂](https://github.com/huggingface/llm-vscode.git "GitHub") [🐛](https://github.com/huggingface/llm-vscode/issues "Issues") | LLM powered development for VS Code |
+| [**Hugging Face Provider for GitHub Copilot Chat**](vscode:extension/HuggingFace.huggingface-vscode-chat) | 61K | `0.3.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode-chat "View on Marketplace") [📂](https://github.com/huggingface/huggingface-vscode-chat.git "GitHub") [🐛](https://github.com/huggingface/huggingface-vscode-chat/issues "Issues") | An extension that integrates Hugging Face Inference Pro… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-rocketsoftware-com"></a>🏢 rocketsoftware.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://www.rocketsoftware.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="rocketsoftware"></a>📦 RocketSoftware
+
+> **Rocket Software Inc.** — 2 extension(s) — **188K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/RocketSoftware)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Rocket MV BASIC**](vscode:extension/RocketSoftware.rocket-mvbasic) | 124K | `2.11.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-mvbasic "View on Marketplace") | Rocket MV BASIC for Visual Studio Code |
+| [**Rocket COBOL**](vscode:extension/RocketSoftware.rocket-cobol) | 64K | `2.0.20` | [🌐](https://marketplace.visualstudio.com/items?itemName=RocketSoftware.rocket-cobol "View on Marketplace") | Extension for COBOL application development |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-dartcode-org"></a>🏢 dartcode.org
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://dartcode.org/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="dart-code"></a>📦 Dart-Code
+
+> **Dart Code** — 2 extension(s) — **31.7M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Dart-Code) · [📂 GitHub](https://github.com/Dart-Code/Dart-Code.git) · [🐛 Issues](https://github.com/Dart-Code/Dart-Code/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Dart**](vscode:extension/Dart-Code.dart-code) | 16.4M | `3.149.20261204` | [🌐](https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code "View on Marketplace") [📂](https://github.com/Dart-Code/Dart-Code.git "GitHub") [🐛](https://github.com/Dart-Code/Dart-Code/issues "Issues") | Dart language support and debugger for Visual Studio Co… |
+| [**Flutter**](vscode:extension/Dart-Code.flutter) | 15.3M | `3.149.20261204` | [🌐](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter "View on Marketplace") [📂](https://github.com/Dart-Code/Dart-Code.git "GitHub") [🐛](https://github.com/Dart-Code/Dart-Code/issues "Issues") | Flutter support and debugger for Visual Studio Code. |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-iar-com"></a>🏢 iar.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://www.iar.com/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 2</td>
+</tr>
+</table>
+
+### <a id="iarsystems"></a>📦 iarsystems
+
+> **IAR** — 2 extension(s) — **112K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/iarsystems) · [📂 GitHub](https://github.com/IARSystems/iar-vsc-build.git) · [🐛 Issues](https://github.com/IARSystems/iar-vsc-build/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**IAR Build**](vscode:extension/iarsystems.iar-build) | 60K | `1.32.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-build "View on Marketplace") [📂](https://github.com/IARSystems/iar-vsc-build.git "GitHub") [🐛](https://github.com/IARSystems/iar-vsc-build/issues "Issues") | Develop IAR projects with intellisense, C-STAT and buil… |
+| [**IAR C-SPY Debug**](vscode:extension/iarsystems.iar-debug) | 52K | `1.42.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=iarsystems.iar-debug "View on Marketplace") [📂](https://github.com/IARSystems/iar-vsc-debug.git "GitHub") [🐛](https://github.com/IARSystems/iar-vsc-debug/issues "Issues") | Debug embedded applications using the IAR C-SPY debugge… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-tylerleonhardt-com"></a>🏢 tylerleonhardt.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://tylerleonhardt.com</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 1</td>
 </tr>
 </table>
 
-### <a id="sixth"></a>📦 Sixth
+### <a id="tylerleonhardt"></a>📦 TylerLeonhardt
 
-> **Sixth** — 1 extension(s) — **540K total installs**
+> **Tyler Leonhardt** — 1 extension(s) — **119K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Sixth) · [📂 GitHub](https://github.com/SixHq/docs.git) · [🐛 Issues](https://github.com/SixHq/docs/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/TylerLeonhardt) · [📂 GitHub](https://github.com/TylerLeonhardt/vscode-inline-values-powershell.git) · [🐛 Issues](https://github.com/TylerLeonhardt/vscode-inline-values-powershell/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Kimi k3.1, Grok 4.7, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | 540K | `0.5.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") [📂](https://github.com/SixHq/docs.git "GitHub") [🐛](https://github.com/SixHq/docs/issues "Issues") | Claude Opus 5.5, Fable 5.1, GPT-6.2 Astra, Google Neon,… |
+| [**Inline Values support for PowerShell**](vscode:extension/TylerLeonhardt.vscode-inline-values-powershell) | 119K | `0.0.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=TylerLeonhardt.vscode-inline-values-powershell "View on Marketplace") [📂](https://github.com/TylerLeonhardt/vscode-inline-values-powershell.git "GitHub") [🐛](https://github.com/TylerLeonhardt/vscode-inline-values-powershell/issues "Issues") | Enables inline values for variables when debugging Powe… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7528,6 +7471,54 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-traycer-ai"></a>🏢 traycer.ai
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://traycer.ai</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 1</td>
+</tr>
+</table>
+
+### <a id="traycer"></a>📦 Traycer
+
+> **Traycer** — 1 extension(s) — **43K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Traycer) · [📂 GitHub](https://github.com/traycerai/community.git) · [🐛 Issues](https://discord.gg/QYDzEyT7Fq)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Traycer**](vscode:extension/Traycer.traycer-vscode) | 43K | `2.16.10` | [🌐](https://marketplace.visualstudio.com/items?itemName=Traycer.traycer-vscode "View on Marketplace") [📂](https://github.com/traycerai/community.git "GitHub") [🐛](https://discord.gg/QYDzEyT7Fq "Issues") | An AI-powered coding assistant that plans, implements,… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-raspberrypi-com"></a>🏢 raspberrypi.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://raspberrypi.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 1</td>
+</tr>
+</table>
+
+### <a id="raspberry-pi"></a>📦 raspberry-pi
+
+> **Raspberry Pi** — 1 extension(s) — **313K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/raspberry-pi) · [📂 GitHub](https://github.com/raspberrypi/pico-vscode.git) · [🐛 Issues](https://github.com/raspberrypi/pico-vscode/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Raspberry Pi Pico**](vscode:extension/raspberry-pi.raspberry-pi-pico) | 313K | `0.23.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico "View on Marketplace") [📂](https://github.com/raspberrypi/pico-vscode.git "GitHub") [🐛](https://github.com/raspberrypi/pico-vscode/issues "Issues") | The official VS Code extension for Raspberry Pi Pico de… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-redis-io"></a>🏢 redis.io
 
 <table>
@@ -7540,13 +7531,13 @@ rating_coverage: 90.3%
 
 ### <a id="redis"></a>📦 Redis
 
-> **Redis** — 1 extension(s) — **315K total installs**
+> **Redis** — 1 extension(s) — **316K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Redis) · [📂 GitHub](https://github.com/RedisInsight/Redis-for-VS-Code.git) · [🐛 Issues](https://github.com/RedisInsight/Redis-for-VS-Code/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | 315K | `1.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode "View on Marketplace") [📂](https://github.com/RedisInsight/Redis-for-VS-Code.git "GitHub") [🐛](https://github.com/RedisInsight/Redis-for-VS-Code/issues "Issues") | Visually interact with data and build queries in Redis |
+| [**Redis for VS Code**](vscode:extension/Redis.redis-for-vscode) | 316K | `1.4.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode "View on Marketplace") [📂](https://github.com/RedisInsight/Redis-for-VS-Code.git "GitHub") [🐛](https://github.com/RedisInsight/Redis-for-VS-Code/issues "Issues") | Visually interact with data and build queries in Redis |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7576,25 +7567,25 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-raspberrypi-com"></a>🏢 raspberrypi.com
+## <a id="domain-trysixth-com"></a>🏢 trysixth.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://raspberrypi.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://trysixth.com</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 1</td>
 </tr>
 </table>
 
-### <a id="raspberry-pi"></a>📦 raspberry-pi
+### <a id="sixth"></a>📦 Sixth
 
-> **Raspberry Pi** — 1 extension(s) — **312K total installs**
+> **Sixth** — 1 extension(s) — **540K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/raspberry-pi) · [📂 GitHub](https://github.com/raspberrypi/pico-vscode.git) · [🐛 Issues](https://github.com/raspberrypi/pico-vscode/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Sixth) · [📂 GitHub](https://github.com/SixHq/docs.git) · [🐛 Issues](https://github.com/SixHq/docs/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Raspberry Pi Pico**](vscode:extension/raspberry-pi.raspberry-pi-pico) | 312K | `0.23.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico "View on Marketplace") [📂](https://github.com/raspberrypi/pico-vscode.git "GitHub") [🐛](https://github.com/raspberrypi/pico-vscode/issues "Issues") | The official VS Code extension for Raspberry Pi Pico de… |
+| [**Claude Fable 5.2, Opus 5.5, GPT-6.2, GPT-6.2-Astra, Google Neon, GLM 5.4, Grok 4.7,nKimi k3.1, Claude Code, Codex, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, **](vscode:extension/Sixth.sixth-ai) | 540K | `0.5.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai "View on Marketplace") [📂](https://github.com/SixHq/docs.git "GitHub") [🐛](https://github.com/SixHq/docs/issues "Issues") | Claude Opus 5.5, Fable 5.1, GPT-6.2 Astra, Google Neon,… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7643,30 +7634,6 @@ rating_coverage: 90.3%
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**XState VSCode**](vscode:extension/statelyai.stately-vscode) | 95K | `2.1.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=statelyai.stately-vscode "View on Marketplace") [📂](https://github.com/statelyai/xstate-tools.git "GitHub") [🐛](https://github.com/statelyai/xstate-tools/issues "Issues") | Visual editing, autocomplete and typegen for XState |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-tailwindcss-com"></a>🏢 tailwindcss.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://tailwindcss.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 1</td>
-</tr>
-</table>
-
-### <a id="bradlc"></a>📦 bradlc
-
-> **Tailwind Labs** — 1 extension(s) — **15.1M total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/bradlc) · [📂 GitHub](https://github.com/tailwindlabs/tailwindcss-intellisense.git) · [🐛 Issues](https://github.com/tailwindlabs/tailwindcss-intellisense/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Tailwind CSS IntelliSense**](vscode:extension/bradlc.vscode-tailwindcss) | 15.1M | `0.17.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss "View on Marketplace") [📂](https://github.com/tailwindlabs/tailwindcss-intellisense.git "GitHub") [🐛](https://github.com/tailwindlabs/tailwindcss-intellisense/issues "Issues") | Intelligent Tailwind CSS tooling for VS Code |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7744,25 +7711,25 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-tylerleonhardt-com"></a>🏢 tylerleonhardt.com
+## <a id="domain-snyk-io"></a>🏢 snyk.io
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://tylerleonhardt.com</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://snyk.io/</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 1</td>
 </tr>
 </table>
 
-### <a id="tylerleonhardt"></a>📦 TylerLeonhardt
+### <a id="snyk-security"></a>📦 snyk-security
 
-> **Tyler Leonhardt** — 1 extension(s) — **119K total installs**
+> **Snyk** — 1 extension(s) — **487K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/TylerLeonhardt) · [📂 GitHub](https://github.com/TylerLeonhardt/vscode-inline-values-powershell.git) · [🐛 Issues](https://github.com/TylerLeonhardt/vscode-inline-values-powershell/issues)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/snyk-security) · [📂 GitHub](https://github.com/snyk/vscode-extension.git) · [🐛 Issues](https://support.snyk.io/)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Inline Values support for PowerShell**](vscode:extension/TylerLeonhardt.vscode-inline-values-powershell) | 119K | `0.0.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=TylerLeonhardt.vscode-inline-values-powershell "View on Marketplace") [📂](https://github.com/TylerLeonhardt/vscode-inline-values-powershell.git "GitHub") [🐛](https://github.com/TylerLeonhardt/vscode-inline-values-powershell/issues "Issues") | Enables inline values for variables when debugging Powe… |
+| [**Snyk Security**](vscode:extension/snyk-security.snyk-vulnerability-scanner) | 487K | `2.33.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner "View on Marketplace") [📂](https://github.com/snyk/vscode-extension.git "GitHub") [🐛](https://support.snyk.io/ "Issues") | Easily find and fix issues in your code, open source de… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7816,25 +7783,25 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-snyk-io"></a>🏢 snyk.io
+## <a id="domain-snowflake-com"></a>🏢 snowflake.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://snyk.io/</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://snowflake.com</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 1</td>
 </tr>
 </table>
 
-### <a id="snyk-security"></a>📦 snyk-security
+### <a id="snowflake"></a>📦 snowflake
 
-> **Snyk** — 1 extension(s) — **487K total installs**
+> **Snowflake** — 1 extension(s) — **463K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/snyk-security) · [📂 GitHub](https://github.com/snyk/vscode-extension.git) · [🐛 Issues](https://support.snyk.io/)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/snowflake) · [🐛 Issues](https://community.snowflake.com/s/case-submission-form)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Snyk Security**](vscode:extension/snyk-security.snyk-vulnerability-scanner) | 487K | `2.33.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner "View on Marketplace") [📂](https://github.com/snyk/vscode-extension.git "GitHub") [🐛](https://support.snyk.io/ "Issues") | Easily find and fix issues in your code, open source de… |
+| [**Snowflake**](vscode:extension/snowflake.snowflake-vsc) | 463K | `1.45.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=snowflake.snowflake-vsc "View on Marketplace") [🐛](https://community.snowflake.com/s/case-submission-form "Issues") | Connect to Snowflake, write and execute sql queries, an… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7876,13 +7843,13 @@ rating_coverage: 90.3%
 
 ### <a id="swiftlang"></a>📦 swiftlang
 
-> **Swift** — 1 extension(s) — **951K total installs**
+> **Swift** — 1 extension(s) — **952K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/swiftlang) · [📂 GitHub](https://github.com/swiftlang/vscode-swift.git) · [🐛 Issues](https://github.com/swiftlang/vscode-swift/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Swift**](vscode:extension/swiftlang.swift-vscode) | 951K | `2.19.20261118` | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") [📂](https://github.com/swiftlang/vscode-swift.git "GitHub") [🐛](https://github.com/swiftlang/vscode-swift/issues "Issues") | Swift Language Support for Visual Studio Code. |
+| [**Swift**](vscode:extension/swiftlang.swift-vscode) | 952K | `2.19.20261118` | [🌐](https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode "View on Marketplace") [📂](https://github.com/swiftlang/vscode-swift.git "GitHub") [🐛](https://github.com/swiftlang/vscode-swift/issues "Issues") | Swift Language Support for Visual Studio Code. |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -7936,30 +7903,6 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-snowflake-com"></a>🏢 snowflake.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://snowflake.com</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 1</td>
-</tr>
-</table>
-
-### <a id="snowflake"></a>📦 snowflake
-
-> **Snowflake** — 1 extension(s) — **463K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/snowflake) · [🐛 Issues](https://community.snowflake.com/s/case-submission-form)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Snowflake**](vscode:extension/snowflake.snowflake-vsc) | 463K | `1.45.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=snowflake.snowflake-vsc "View on Marketplace") [🐛](https://community.snowflake.com/s/case-submission-form "Issues") | Connect to Snowflake, write and execute sql queries, an… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
 ## <a id="domain-slint-dev"></a>🏢 slint.dev
 
 <table>
@@ -8003,6 +7946,30 @@ rating_coverage: 90.3%
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**SemanticDiff**](vscode:extension/semanticdiff.semanticdiff) | 52K | `0.10.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=semanticdiff.semanticdiff "View on Marketplace") [🐛](https://github.com/Sysmagine/SemanticDiff/issues "Issues") | Programming language aware diffs for Visual Studio Code… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-tailwindcss-com"></a>🏢 tailwindcss.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://tailwindcss.com</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 1</td>
+</tr>
+</table>
+
+### <a id="bradlc"></a>📦 bradlc
+
+> **Tailwind Labs** — 1 extension(s) — **15.1M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/bradlc) · [📂 GitHub](https://github.com/tailwindlabs/tailwindcss-intellisense.git) · [🐛 Issues](https://github.com/tailwindlabs/tailwindcss-intellisense/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Tailwind CSS IntelliSense**](vscode:extension/bradlc.vscode-tailwindcss) | 15.1M | `0.17.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss "View on Marketplace") [📂](https://github.com/tailwindlabs/tailwindcss-intellisense.git "GitHub") [🐛](https://github.com/tailwindlabs/tailwindcss-intellisense/issues "Issues") | Intelligent Tailwind CSS tooling for VS Code |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -8578,7 +8545,7 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | 58K | `2.11.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=WizCloud.wiz-vscode "View on Marketplace") [🐛](https://docs.wiz.io/wiz-docs/docs/support "Issues") | Cloud security in your IDE |
+| [**Wiz Code**](vscode:extension/WizCloud.wiz-vscode) | 58K | `2.11.8` | [🌐](https://marketplace.visualstudio.com/items?itemName=WizCloud.wiz-vscode "View on Marketplace") [🐛](https://docs.wiz.io/wiz-docs/docs/support "Issues") | Cloud security in your IDE |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -8680,30 +8647,6 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-unfoldai-io"></a>🏢 unfoldai.io
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://unfoldai.io/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 1</td>
-</tr>
-</table>
-
-### <a id="taldennis-unfoldai-chatgpt-copilot"></a>📦 TalDennis-UnfoldAI-ChatGPT-Copilot
-
-> **Unfold AI** — 1 extension(s) — **104K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/TalDennis-UnfoldAI-ChatGPT-Copilot) · [📂 GitHub](https://github.com/codemachine8/Unfold-AI.git) · [🐛 Issues](https://github.com/codemachine8/Unfold-AI/issues)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**ChatGPT - Unfold AI**](vscode:extension/TalDennis-UnfoldAI-ChatGPT-Copilot.unfoldai) | 104K | `5.1.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=TalDennis-UnfoldAI-ChatGPT-Copilot.unfoldai "View on Marketplace") [📂](https://github.com/codemachine8/Unfold-AI.git "GitHub") [🐛](https://github.com/codemachine8/Unfold-AI/issues "Issues") | Catch agent failures early, recover safely, and review… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
 ## <a id="domain-kodezi-com"></a>🏢 kodezi.com
 
 <table>
@@ -8723,6 +8666,30 @@ rating_coverage: 90.3%
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**Kodezi AI, (Autocorrect & More) - for Python, JavaScript, TypeScript, C++, PHP, Java, C#, Ruby & more**](vscode:extension/kodezi.kodezi) | 107K | `3.0.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=kodezi.kodezi "View on Marketplace") [📂](https://github.com/Kodezi/kodezi-extension.git "GitHub") [🐛](https://github.com/Kodezi/kodezi-extension/issues "Issues") | Kodezi is an AI Dev-tool platform providing tools to ma… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
+## <a id="domain-gocodeo-com"></a>🏢 gocodeo.com
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://www.gocodeo.com/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 1</td>
+</tr>
+</table>
+
+### <a id="gocodeo"></a>📦 GoCodeo
+
+> **GoCodeo** — 1 extension(s) — **41K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/GoCodeo)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | 41K | `11.0.13` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") | AI agent for building and shipping full-stack apps insi… |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -8896,6 +8863,30 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-vuejs-org"></a>🏢 vuejs.org
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://vuejs.org</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 1</td>
+</tr>
+</table>
+
+### <a id="vue"></a>📦 Vue
+
+> **Vue** — 1 extension(s) — **10.1M total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Vue) · [📂 GitHub](https://github.com/vuejs/language-tools.git) · [🐛 Issues](https://github.com/vuejs/language-tools/issues) · [💖 Sponsor](https://github.com/sponsors/johnsoncodehk)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**Vue (Official)**](vscode:extension/Vue.volar) | 10.1M | `3.4.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=Vue.volar "View on Marketplace") [📂](https://github.com/vuejs/language-tools.git "GitHub") [🐛](https://github.com/vuejs/language-tools/issues "Issues") | Language Support for Vue |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-wakatime-com"></a>🏢 wakatime.com
 
 <table>
@@ -8932,13 +8923,13 @@ rating_coverage: 90.3%
 
 ### <a id="webnative"></a>📦 WebNative
 
-> **WebNative** — 1 extension(s) — **150K total installs**
+> **WebNative** — 1 extension(s) — **151K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/WebNative)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**WebNative**](vscode:extension/WebNative.webnative) | 150K | `2.2.20` | [🌐](https://marketplace.visualstudio.com/items?itemName=WebNative.webnative "View on Marketplace") [📂](https://webnative.dev "Source") | Create and maintain web and native projects |
+| [**WebNative**](vscode:extension/WebNative.webnative) | 151K | `2.2.20` | [🌐](https://marketplace.visualstudio.com/items?itemName=WebNative.webnative "View on Marketplace") [📂](https://webnative.dev "Source") | Create and maintain web and native projects |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -8968,6 +8959,30 @@ rating_coverage: 90.3%
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
+## <a id="domain-unfoldai-io"></a>🏢 unfoldai.io
+
+<table>
+<tr>
+<td>🔗 <strong>Domain:</strong> <code>https://unfoldai.io/</code></td>
+<td>👥 <strong>Publishers:</strong> 1</td>
+<td>📦 <strong>Extensions:</strong> 1</td>
+</tr>
+</table>
+
+### <a id="taldennis-unfoldai-chatgpt-copilot"></a>📦 TalDennis-UnfoldAI-ChatGPT-Copilot
+
+> **Unfold AI** — 1 extension(s) — **104K total installs**
+> 
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/TalDennis-UnfoldAI-ChatGPT-Copilot) · [📂 GitHub](https://github.com/codemachine8/Unfold-AI.git) · [🐛 Issues](https://github.com/codemachine8/Unfold-AI/issues)
+
+| Extension | Installs | Version | Links | Description |
+|:----------|:--------:|:-------:|:-----:|:-----------|
+| [**ChatGPT - Unfold AI**](vscode:extension/TalDennis-UnfoldAI-ChatGPT-Copilot.unfoldai) | 104K | `5.1.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=TalDennis-UnfoldAI-ChatGPT-Copilot.unfoldai "View on Marketplace") [📂](https://github.com/codemachine8/Unfold-AI.git "GitHub") [🐛](https://github.com/codemachine8/Unfold-AI/issues "Issues") | Catch agent failures early, recover safely, and review… |
+
+
+<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
+---
+
 ## <a id="domain-365businessdev-com"></a>🏢 365businessdev.com
 
 <table>
@@ -8987,30 +9002,6 @@ rating_coverage: 90.3%
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
 | [**AL XML Documentation**](vscode:extension/365businessdevelopment.bdev-al-xml-doc) | 96K | `1.1.7` | [🌐](https://marketplace.visualstudio.com/items?itemName=365businessdevelopment.bdev-al-xml-doc "View on Marketplace") [📂](https://github.com/365businessdev/vscode-alxmldocumentation.git "GitHub") [🐛](https://github.com/365businessdev/vscode-alxmldocumentation/issues "Issues") | Generate XML documentation comments for AL source code… |
-
-
-<p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
----
-
-## <a id="domain-quick-lint-js-com"></a>🏢 quick-lint-js.com
-
-<table>
-<tr>
-<td>🔗 <strong>Domain:</strong> <code>https://quick-lint-js.com/</code></td>
-<td>👥 <strong>Publishers:</strong> 1</td>
-<td>📦 <strong>Extensions:</strong> 1</td>
-</tr>
-</table>
-
-### <a id="quick-lint"></a>📦 quick-lint
-
-> **quick-lint** — 1 extension(s) — **46K total installs**
-> 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/quick-lint) · [📂 GitHub](https://github.com/quick-lint/quick-lint-js.git) · [🐛 Issues](https://github.com/quick-lint/quick-lint-js/issues) · [💖 Sponsor](https://github.com/sponsors/quick-lint)
-
-| Extension | Installs | Version | Links | Description |
-|:----------|:--------:|:-------:|:-----:|:-----------|
-| [**quick-lint-js**](vscode:extension/quick-lint.quick-lint-js) | 46K | `3.2.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=quick-lint.quick-lint-js "View on Marketplace") [📂](https://github.com/quick-lint/quick-lint-js.git "GitHub") [🐛](https://github.com/quick-lint/quick-lint-js/issues "Issues") | Find JavaScript bugs with quick-lint-js |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -9244,37 +9235,37 @@ rating_coverage: 90.3%
 
 ### <a id="emeraldwalk"></a>📦 emeraldwalk
 
-> **emeraldwalk** — 1 extension(s) — **837K total installs**
+> **emeraldwalk** — 1 extension(s) — **838K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/emeraldwalk) · [📂 GitHub](https://github.com/emeraldwalk/vscode-runonsave.git) · [🐛 Issues](https://github.com/emeraldwalk/vscode-runonsave/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Run on Save**](vscode:extension/emeraldwalk.RunOnSave) | 837K | `1.1.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave "View on Marketplace") [📂](https://github.com/emeraldwalk/vscode-runonsave.git "GitHub") [🐛](https://github.com/emeraldwalk/vscode-runonsave/issues "Issues") | Run commands when a file is saved in vscode. |
+| [**Run on Save**](vscode:extension/emeraldwalk.RunOnSave) | 838K | `1.1.5` | [🌐](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave "View on Marketplace") [📂](https://github.com/emeraldwalk/vscode-runonsave.git "GitHub") [🐛](https://github.com/emeraldwalk/vscode-runonsave/issues "Issues") | Run commands when a file is saved in vscode. |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
 ---
 
-## <a id="domain-gocodeo-com"></a>🏢 gocodeo.com
+## <a id="domain-quick-lint-js-com"></a>🏢 quick-lint-js.com
 
 <table>
 <tr>
-<td>🔗 <strong>Domain:</strong> <code>https://www.gocodeo.com/</code></td>
+<td>🔗 <strong>Domain:</strong> <code>https://quick-lint-js.com/</code></td>
 <td>👥 <strong>Publishers:</strong> 1</td>
 <td>📦 <strong>Extensions:</strong> 1</td>
 </tr>
 </table>
 
-### <a id="gocodeo"></a>📦 GoCodeo
+### <a id="quick-lint"></a>📦 quick-lint
 
-> **GoCodeo** — 1 extension(s) — **41K total installs**
+> **quick-lint** — 1 extension(s) — **46K total installs**
 > 
-> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/GoCodeo)
+> [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/quick-lint) · [📂 GitHub](https://github.com/quick-lint/quick-lint-js.git) · [🐛 Issues](https://github.com/quick-lint/quick-lint-js/issues) · [💖 Sponsor](https://github.com/sponsors/quick-lint)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**GoCodeo: Best of Cursor and Lovable, Combined**](vscode:extension/GoCodeo.gocodeo) | 41K | `11.0.13` | [🌐](https://marketplace.visualstudio.com/items?itemName=GoCodeo.gocodeo "View on Marketplace") | AI agent for building and shipping full-stack apps insi… |
+| [**quick-lint-js**](vscode:extension/quick-lint.quick-lint-js) | 46K | `3.2.0` | [🌐](https://marketplace.visualstudio.com/items?itemName=quick-lint.quick-lint-js "View on Marketplace") [📂](https://github.com/quick-lint/quick-lint-js.git "GitHub") [🐛](https://github.com/quick-lint/quick-lint-js/issues "Issues") | Find JavaScript bugs with quick-lint-js |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -9316,13 +9307,13 @@ rating_coverage: 90.3%
 
 ### <a id="ollama"></a>📦 Ollama
 
-> **Ollama** — 1 extension(s) — **422K total installs**
+> **Ollama** — 1 extension(s) — **423K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/Ollama) · [📂 GitHub](https://github.com/ollama/ollama-vscode.git) · [🐛 Issues](https://github.com/ollama/ollama-vscode/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Ollama**](vscode:extension/Ollama.ollama) | 422K | `0.0.14` | [🌐](https://marketplace.visualstudio.com/items?itemName=Ollama.ollama "View on Marketplace") [📂](https://github.com/ollama/ollama-vscode.git "GitHub") [🐛](https://github.com/ollama/ollama-vscode/issues "Issues") | Ollama language model provider for VS Code. |
+| [**Ollama**](vscode:extension/Ollama.ollama) | 423K | `0.0.14` | [🌐](https://marketplace.visualstudio.com/items?itemName=Ollama.ollama "View on Marketplace") [📂](https://github.com/ollama/ollama-vscode.git "GitHub") [🐛](https://github.com/ollama/ollama-vscode/issues "Issues") | Ollama language model provider for VS Code. |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -9364,13 +9355,13 @@ rating_coverage: 90.3%
 
 ### <a id="coder"></a>📦 coder
 
-> **Coder** — 1 extension(s) — **222K total installs**
+> **Coder** — 1 extension(s) — **223K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/coder) · [📂 GitHub](https://github.com/coder/vscode-coder.git) · [🐛 Issues](https://github.com/coder/vscode-coder/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Coder**](vscode:extension/coder.coder-remote) | 222K | `1.18.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=coder.coder-remote "View on Marketplace") [📂](https://github.com/coder/vscode-coder.git "GitHub") [🐛](https://github.com/coder/vscode-coder/issues "Issues") | Open any workspace with a single click. |
+| [**Coder**](vscode:extension/coder.coder-remote) | 223K | `1.18.6` | [🌐](https://marketplace.visualstudio.com/items?itemName=coder.coder-remote "View on Marketplace") [📂](https://github.com/coder/vscode-coder.git "GitHub") [🐛](https://github.com/coder/vscode-coder/issues "Issues") | Open any workspace with a single click. |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -10012,13 +10003,13 @@ rating_coverage: 90.3%
 
 ### <a id="andrepimenta"></a>📦 AndrePimenta
 
-> **Andre Pimenta** — 1 extension(s) — **612K total installs**
+> **Andre Pimenta** — 1 extension(s) — **613K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/AndrePimenta) · [📂 GitHub](https://github.com/andrepimenta/claude-code-chat.git) · [🐛 Issues](https://github.com/andrepimenta/claude-code-chat/issues) · [💖 Sponsor](https://github.com/sponsors/andrepimenta)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | 612K | `2.3.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") [📂](https://github.com/andrepimenta/claude-code-chat.git "GitHub") [🐛](https://github.com/andrepimenta/claude-code-chat/issues "Issues") | Beautiful Claude Code Chat Interface for VS Code |
+| [**Chat for Claude Code**](vscode:extension/AndrePimenta.claude-code-chat) | 613K | `2.3.1` | [🌐](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat "View on Marketplace") [📂](https://github.com/andrepimenta/claude-code-chat.git "GitHub") [🐛](https://github.com/andrepimenta/claude-code-chat/issues "Issues") | Beautiful Claude Code Chat Interface for VS Code |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -10516,13 +10507,13 @@ rating_coverage: 90.3%
 
 ### <a id="bufbuild"></a>📦 bufbuild
 
-> **Buf** — 1 extension(s) — **132K total installs**
+> **Buf** — 1 extension(s) — **133K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/bufbuild) · [📂 GitHub](https://github.com/bufbuild/vscode-buf.git) · [🐛 Issues](https://github.com/bufbuild/vscode-buf/issues)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Buf**](vscode:extension/bufbuild.vscode-buf) | 132K | `0.8.19` | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") [📂](https://github.com/bufbuild/vscode-buf.git "GitHub") [🐛](https://github.com/bufbuild/vscode-buf/issues "Issues") | Visual Studio Code support for Buf |
+| [**Buf**](vscode:extension/bufbuild.vscode-buf) | 133K | `0.8.19` | [🌐](https://marketplace.visualstudio.com/items?itemName=bufbuild.vscode-buf "View on Marketplace") [📂](https://github.com/bufbuild/vscode-buf.git "GitHub") [🐛](https://github.com/bufbuild/vscode-buf/issues "Issues") | Visual Studio Code support for Buf |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -10954,7 +10945,7 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | 132K | `3.103.100852` | [🌐](https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code "View on Marketplace") [📂](https://github.com/Zoo-Code-Org/Zoo-Code.git "GitHub") [🐛](https://github.com/Zoo-Code-Org/Zoo-Code/issues "Issues") | A whole dev team of AI agents in your editor. |
+| [**Zoo Code**](vscode:extension/ZooCodeOrganization.zoo-code) | 132K | `3.103.100853` | [🌐](https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code "View on Marketplace") [📂](https://github.com/Zoo-Code-Org/Zoo-Code.git "GitHub") [🐛](https://github.com/Zoo-Code-Org/Zoo-Code/issues "Issues") | A whole dev team of AI agents in your editor. |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -11044,13 +11035,13 @@ rating_coverage: 90.3%
 
 ### <a id="oxc"></a>📦 oxc
 
-> **oxc** — 1 extension(s) — **464K total installs**
+> **oxc** — 1 extension(s) — **465K total installs**
 > 
 > [🏪 Marketplace](https://marketplace.visualstudio.com/publishers/oxc) · [📂 GitHub](https://github.com/oxc-project/oxc-vscode.git) · [🐛 Issues](https://github.com/oxc-project/oxc-vscode/issues) · [💖 Sponsor](https://github.com/sponsors/boshen)
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**Oxc**](vscode:extension/oxc.oxc-vscode) | 464K | `1.64.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode "View on Marketplace") [📂](https://github.com/oxc-project/oxc-vscode.git "GitHub") [🐛](https://github.com/oxc-project/oxc-vscode/issues "Issues") | Oxlint and Oxfmt editor integration |
+| [**Oxc**](vscode:extension/oxc.oxc-vscode) | 465K | `1.64.2` | [🌐](https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode "View on Marketplace") [📂](https://github.com/oxc-project/oxc-vscode.git "GitHub") [🐛](https://github.com/oxc-project/oxc-vscode/issues "Issues") | Oxlint and Oxfmt editor integration |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -11554,7 +11545,7 @@ rating_coverage: 90.3%
 
 | Extension | Installs | Version | Links | Description |
 |:----------|:--------:|:-------:|:-----:|:-----------|
-| [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | 77K | `2.20.3` | [🌐](https://marketplace.visualstudio.com/items?itemName=html-validate.vscode-html-validate "View on Marketplace") [📂](https://gitlab.com/html-validate/vscode-html-validate.git "Source") [🐛](https://gitlab.com/html-validate/vscode-html-validate/issues/new "Issues") | vscode extension for html-validate |
+| [**HTML-validate**](vscode:extension/html-validate.vscode-html-validate) | 77K | `2.20.4` | [🌐](https://marketplace.visualstudio.com/items?itemName=html-validate.vscode-html-validate "View on Marketplace") [📂](https://gitlab.com/html-validate/vscode-html-validate.git "Source") [🐛](https://gitlab.com/html-validate/vscode-html-validate/issues/new "Issues") | vscode extension for html-validate |
 
 
 <p align="right"><a href="#-table-of-contents">⬆️ Back to Top</a></p>
@@ -12072,8 +12063,8 @@ For more details, see the [VS Code Publishing Documentation](https://code.visual
 | **API** | VS Code Marketplace Extension Query API |
 | **Filter** | `isDomainVerified = true` |
 | **Sort** | By install count (most popular first) |
-| **Generated** | 2026-12-12 18:09:44 |
-| **Build** | `9daa52a` / Run `49007889357` |
+| **Generated** | 2026-12-13 17:39:02 |
+| **Build** | `2eb357f` / Run `49141406278` |
 
 ### Generation Scripts
 
@@ -12088,6 +12079,6 @@ For more details, see the [VS Code Publishing Documentation](https://code.visual
 
 *Generated automatically from the VS Code Marketplace API*
 
-<sub>329 publishers • 782 extensions • 266 domains</sub>
+<sub>329 publishers • 781 extensions • 266 domains</sub>
 
 </div>
