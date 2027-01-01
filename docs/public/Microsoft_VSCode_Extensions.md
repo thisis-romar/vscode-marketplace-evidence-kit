@@ -2,15 +2,15 @@
 
 **Comprehensive listing of all Microsoft Visual Studio Code extensions**
 
-*Last Updated: December 31, 2026 at 10:52:35 UTC*
+*Last Updated: January 1, 2027 at 11:02:36 UTC*
 
-[`55da749`](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/commit/55da7495ebce63ef9b27b8949eefc2c0d3046e3a) • [Run #52951037410](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/actions/runs/52951037410)
+[`66c8e84`](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/commit/66c8e84579e78bdf7af7e3fc60eb1bbdfd326281) • [Run #53128896049](https://github.com/thisis-romar/vscode-marketplace-evidence-kit/actions/runs/53128896049)
 
 <!-- BUILD_METADATA
-timestamp: 2026-12-31T10:52:35Z
-commit: 55da749
-run_id: 52951037410
-extensions: 336
+timestamp: 2027-01-01T11:02:36Z
+commit: 66c8e84
+run_id: 53128896049
+extensions: 338
 categories: 25
 -->
 
@@ -18,24 +18,24 @@ categories: 25
 
 ## 📊 Quick Stats
 
-- **Total Extensions:** 336
+- **Total Extensions:** 338
 - **Categories:** 25
-- **Generated:** 2026-12-31 10:52:35
+- **Generated:** 2027-01-01 11:02:36
 - **Source:** [Microsoft Publisher Page](https://marketplace.visualstudio.com/publishers/Microsoft)
 
 ---
 
 ## 🏆 Top 10 Most Installed Extensions
-1. **[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)** - 250.83M installs
-2. **[Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)** - 217.34M installs
-3. **[Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)** - 156.22M installs
-4. **[Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)** - 112.64M installs
-5. **[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)** - 108.7M installs
-6. **[Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap)** - 92.19M installs
-7. **[Jupyter Notebook Renderers](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers)** - 91.41M installs
-8. **[Jupyter Cell Tags](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-cell-tags)** - 72.69M installs
-9. **[Jupyter Slide Show](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-slideshow)** - 72.61M installs
-10. **[Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs)** - 70.33M installs
+1. **[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)** - 250.89M installs
+2. **[Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)** - 217.41M installs
+3. **[Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)** - 156.28M installs
+4. **[Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)** - 112.66M installs
+5. **[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)** - 108.72M installs
+6. **[Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap)** - 92.21M installs
+7. **[Jupyter Notebook Renderers](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers)** - 91.42M installs
+8. **[Jupyter Cell Tags](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-cell-tags)** - 72.7M installs
+9. **[Jupyter Slide Show](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-slideshow)** - 72.62M installs
+10. **[Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs)** - 70.39M installs
 
 ---
 
@@ -43,48 +43,48 @@ categories: 25
 
 ### 🔥 Popular Categories (Top 3)
 
-- 🔮 **[Other Extensions](#other-extensions)** → 79 extensions (23.5%)
-- ☁️ **[Azure & Cloud Services](#azure-cloud-services)** → 63 extensions (18.8%)
-- 📦 **[Extension Packs](#extension-packs)** → 47 extensions (14%)
+- 🔮 **[Other Extensions](#other-extensions)** → 83 extensions (24.6%)
+- ☁️ **[Azure & Cloud Services](#azure-cloud-services)** → 59 extensions (17.5%)
+- 📦 **[Extension Packs](#extension-packs)** → 46 extensions (13.6%)
 
 ### 📚 All Categories (by Count)
 
 | # | Icon | Category | Count | % | Jump |
 |---|:---:|----------|------:|---:|------|
-| 1 | 🔮 | **Other Extensions** 🔥 | 79 | 23.5% | [View →](#other-extensions) |
-| 2 | ☁️ | **Azure & Cloud Services** 🔥 | 63 | 18.8% | [View →](#azure-cloud-services) |
-| 3 | 📦 | **Extension Packs** 🔥 | 47 | 14% | [View →](#extension-packs) |
+| 1 | 🔮 | **Other Extensions** 🔥 | 83 | 24.6% | [View →](#other-extensions) |
+| 2 | ☁️ | **Azure & Cloud Services** 🔥 | 59 | 17.5% | [View →](#azure-cloud-services) |
+| 3 | 📦 | **Extension Packs** 🔥 | 46 | 13.6% | [View →](#extension-packs) |
 | 4 | 🤖 | **AI & Machine Learning** | 32 | 9.5% | [View →](#ai-machine-learning) |
-| 5 | 📜 | **JavaScript & TypeScript** | 17 | 5.1% | [View →](#javascript-typescript) |
-| 6 | 🐍 | **Python Development** | 13 | 3.9% | [View →](#python-development) |
+| 5 | 📜 | **JavaScript & TypeScript** | 17 | 5% | [View →](#javascript-typescript) |
+| 6 | 🐍 | **Python Development** | 13 | 3.8% | [View →](#python-development) |
 | 7 | ⚡ | **.NET Development** | 11 | 3.3% | [View →](#net-development) |
-| 8 | 🌐 | **Remote Development** | 10 | 3% | [View →](#remote-development) |
-| 9 | 🐳 | **Containers & Kubernetes** | 9 | 2.7% | [View →](#containers-kubernetes) |
+| 8 | 🐳 | **Containers & Kubernetes** | 10 | 3% | [View →](#containers-kubernetes) |
+| 9 | 🌐 | **Remote Development** | 10 | 3% | [View →](#remote-development) |
 | 10 | 🎨 | **Themes & Appearance** | 8 | 2.4% | [View →](#themes-appearance) |
-| 11 | 🎓 | **Education & Learning** | 8 | 2.4% | [View →](#education-learning) |
-| 12 | 🧪 | **Testing Tools** | 7 | 2.1% | [View →](#testing-tools) |
-| 13 | ☕ | **Java Development** | 6 | 1.8% | [View →](#java-development) |
-| 14 | 🌍 | **Web Development** | 4 | 1.2% | [View →](#web-development) |
+| 11 | 🧪 | **Testing Tools** | 7 | 2.1% | [View →](#testing-tools) |
+| 12 | 🎓 | **Education & Learning** | 7 | 2.1% | [View →](#education-learning) |
+| 13 | ☕ | **Java Development** | 7 | 2.1% | [View →](#java-development) |
+| 14 | 🌍 | **Web Development** | 6 | 1.8% | [View →](#web-development) |
 | 15 | 🔌 | **IoT & Hardware** | 4 | 1.2% | [View →](#iot-hardware) |
 | 16 | 🔧 | **C/C++ Development** | 3 | 0.9% | [View →](#c-c-development) |
-| 17 | 🐛 | **Debugging Tools** | 2 | 0.6% | [View →](#debugging-tools) |
-| 18 | ⚛️ | **Quantum Computing** | 2 | 0.6% | [View →](#quantum-computing) |
-| 19 | 📈 | **Data Science & Notebooks** | 2 | 0.6% | [View →](#data-science-notebooks) |
-| 20 | 📊 | **Business Central (AL)** | 2 | 0.6% | [View →](#business-central-al) |
-| 21 | ✨ | **Linters & Formatters** | 2 | 0.6% | [View →](#linters-formatters) |
-| 22 | 👥 | **Collaboration Tools** | 2 | 0.6% | [View →](#collaboration-tools) |
-| 23 | 💻 | **PowerShell Development** | 1 | 0.3% | [View →](#powershell-development) |
-| 24 | ⚠️ | **Deprecated Extensions** | 1 | 0.3% | [View →](#deprecated-extensions) |
-| 25 | 🔀 | **Version Control** | 1 | 0.3% | [View →](#version-control) |
+| 17 | 📊 | **Business Central (AL)** | 2 | 0.6% | [View →](#business-central-al) |
+| 18 | 📈 | **Data Science & Notebooks** | 2 | 0.6% | [View →](#data-science-notebooks) |
+| 19 | 🐛 | **Debugging Tools** | 2 | 0.6% | [View →](#debugging-tools) |
+| 20 | ⚛️ | **Quantum Computing** | 2 | 0.6% | [View →](#quantum-computing) |
+| 21 | 👥 | **Collaboration Tools** | 2 | 0.6% | [View →](#collaboration-tools) |
+| 22 | ✨ | **Linters & Formatters** | 2 | 0.6% | [View →](#linters-formatters) |
+| 23 | ⚠️ | **Deprecated Extensions** | 1 | 0.3% | [View →](#deprecated-extensions) |
+| 24 | 🔀 | **Version Control** | 1 | 0.3% | [View →](#version-control) |
+| 25 | 💻 | **PowerShell Development** | 1 | 0.3% | [View →](#powershell-development) |
 
-**Total: 336 extensions across 25 categories**
+**Total: 338 extensions across 25 categories**
 
 ### 🚀 Quick Navigation
 
 - 🐍 [Python Development](#python-development) (13)
 - ⚡ [.NET Development](#net-development) (11)
 - 📜 [JavaScript & TypeScript](#javascript-typescript) (17)
-- ☁️ [Azure & Cloud Services](#azure-cloud-services) (63)
+- ☁️ [Azure & Cloud Services](#azure-cloud-services) (59)
 - 🌐 [Remote Development](#remote-development) (10)
 - 🤖 [AI & Machine Learning](#ai-machine-learning) (32)
 
@@ -98,9 +98,9 @@ categories: 25
 
 #### 🔮 Other Extensions
 
-**79 extensions** (23.5%) | [View Full Category →](#other-extensions)
+**83 extensions** (24.6%) | [View Full Category →](#other-extensions)
 
-1. **[CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)** - 66.34M installs
+1. **[CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)** - 66.36M installs
 2. **[Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server)** - 14.34M installs
 3. **[Makefile Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools)** - 11.14M installs
 4. **[Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor)** - 7.67M installs
@@ -110,82 +110,86 @@ categories: 25
 8. **[Unity](https://marketplace.visualstudio.com/items?itemName=VisualStudioToolsForUnity.vstuc)** - 2.87M installs
 9. **[Notepad++ keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.notepadplusplus-keybindings)** - 2.8M installs
 10. **[Sublime Text Keymap and Settings Importer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)** - 2.44M installs
-11. **[jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint)** - 2.43M installs
-12. **[Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor)** - 2.23M installs
-13. **[Foundry Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio)** - 1.67M installs
-14. **[VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech)** - 1.5M installs
-15. **[Lombok Annotations Support for VS Code](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)** - 1.34M installs
-16. **[Atom Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)** - 1.18M installs
-17. **[Chat Customizations Evaluations](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-chat-customizations-evaluations)** - 1.05M installs
-18. **[File Downloader](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader)** - 972K installs
-19. **[PostgreSQL](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql)** - 875K installs
-20. **[Visual Studio Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vs-keybindings)** - 726K installs
-21. **[Pyright](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright)** - 717K installs
-22. **[SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)** - 667K installs
-23. **[Microsoft 365 Agents Toolkit](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension)** - 536K installs
-24. **[Inkling](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling)** - 464K installs
-25. **[Power Platform Tools](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode)** - 396K installs
-26. **[Word Count](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wordcount)** - 338K installs
-27. **[anycode](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode)** - 323K installs
-28. **[Power BI Authoring MCP Server](https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp)** - 300K installs
-29. **[Brackets Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings)** - 217K installs
+11. **[Sublime Text Keymap and Settings Importer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)** - 2.44M installs
+12. **[jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint)** - 2.43M installs
+13. **[Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor)** - 2.23M installs
+14. **[Foundry Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio)** - 1.67M installs
+15. **[VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech)** - 1.5M installs
+16. **[Lombok Annotations Support for VS Code](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)** - 1.34M installs
+17. **[Atom Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)** - 1.18M installs
+18. **[Chat Customizations Evaluations](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-chat-customizations-evaluations)** - 1.05M installs
+19. **[File Downloader](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader)** - 972K installs
+20. **[PostgreSQL](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql)** - 876K installs
+21. **[Visual Studio Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vs-keybindings)** - 726K installs
+22. **[Pyright](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright)** - 718K installs
+23. **[SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)** - 667K installs
+24. **[Microsoft 365 Agents Toolkit](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension)** - 536K installs
+25. **[Inkling](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling)** - 464K installs
+26. **[Power Platform Tools](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode)** - 396K installs
+27. **[Word Count](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wordcount)** - 338K installs
+28. **[anycode](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode)** - 323K installs
+29. **[Power BI Authoring MCP Server](https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp)** - 300K installs
 30. **[Brackets Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings)** - 217K installs
-31. **[Power Query / M Language](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery)** - 178K installs
-32. **[JS Debug Value Editor (Experimental)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.debug-value-editor)** - 133K installs
-33. **[Fabric Data Engineering VS Code](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse)** - 132K installs
-34. **[anycode-kotlin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-kotlin)** - 127K installs
-35. **[anycode-rust](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-rust)** - 116K installs
-36. **[Microsoft Fabric](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric)** - 101K installs
-37. **[Prompt flow for VS Code](https://marketplace.visualstudio.com/items?itemName=prompt-flow.prompt-flow)** - 99K installs
-38. **[TMDL](https://marketplace.visualstudio.com/items?itemName=analysis-services.TMDL)** - 77K installs
-39. **[Resharper 9 Keybindings](https://marketplace.visualstudio.com/items?itemName=ms-vscode.resharper9-keybindings)** - 68K installs
-40. **[Adaptive Card Previewer](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-adaptive-cards)** - 64K installs
-41. **[anycode-c-sharp](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-c-sharp)** - 61K installs
-42. **[Semantic Kernel Tools](https://marketplace.visualstudio.com/items?itemName=ms-semantic-kernel.semantic-kernel)** - 60K installs
-43. **[Power Query SDK](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery-sdk)** - 58K installs
-44. **[anycode-php](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-php)** - 56K installs
-45. **[SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)** - 53K installs
-46. **[SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)** - 53K installs
-47. **[Microsoft Fabric MCP Server](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server)** - 53K installs
-48. **[anycode-go](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-go)** - 53K installs
-49. **[Terraform AzApi Provider](https://marketplace.visualstudio.com/items?itemName=azapi-vscode.azapi)** - 47K installs
-50. **[GN Language Server](https://marketplace.visualstudio.com/items?itemName=msedge-dev.gnls)** - 43K installs
-51. **[Security IntelliSense](https://marketplace.visualstudio.com/items?itemName=azsdktm.SecurityIntelliSense)** - 28K installs
-52. **[VS Code Commander](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-commander)** - 28K installs
-53. **[Mock Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.mock-debug)** - 28K installs
-54. **[DTDL](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-dtdl)** - 28K installs
-55. **[Dev Box](https://marketplace.visualstudio.com/items?itemName=DevCenter.ms-devbox)** - 25K installs
-56. **[Microsoft MakeCode Arcade](https://marketplace.visualstudio.com/items?itemName=ms-edu.pxt-vscode-web)** - 21K installs
-57. **[SharePoint Embedded](https://marketplace.visualstudio.com/items?itemName=SharepointEmbedded.ms-sharepoint-embedded-vscode-extension)** - 18K installs
-58. **[Extension Manifest Editor](https://marketplace.visualstudio.com/items?itemName=ms-devlabs.extension-manifest-editor)** - 15K installs
-59. **[Fabric User data functions](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-functions)** - 14K installs
-60. **[DebugMCP — Agentic Debugging for VS Code, Cursor & More](https://marketplace.visualstudio.com/items?itemName=ozzafar.debugmcpextension)** - 10K installs
-61. **[MSSQL Database Management Keymap](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql-database-management-keymap)** - 10K installs
-62. **[POML](https://marketplace.visualstudio.com/items?itemName=poml-team.poml)** - 8K installs
-63. **[TS/JS Relative File Path Support](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-file-path-support)** - 6K installs
-64. **[Power Platform Tools [PREVIEW]](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode-preview)** - 6K installs
-65. **[Akusto Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.kusto-client)** - 5K installs
-66. **[Browse Published Extensions](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-marketplace-extension-browser)** - 4K installs
-67. **[VS Code Diagnostic Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-diagnostic-tools)** - 3K installs
-68. **[Mezzurite](https://marketplace.visualstudio.com/items?itemName=mezzurite-devs.mezzurite)** - 3K installs
-69. **[TS/JS VS Code Customized Language Service](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-customized-language-service)** - 3K installs
-70. **[Claude Agent SDK](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-claude-sdk)** - 2K installs
-71. **[PSRule](https://marketplace.visualstudio.com/items?itemName=ps-rule.vscode-ps-rule)** - 1K installs
-72. **[Atlas Design System Tools](https://marketplace.visualstudio.com/items?itemName=docsmsft.atlas-design-system-tools)** - 1K installs
-73. **[dbgjs](https://marketplace.visualstudio.com/items?itemName=ms-vscode.dbgjs)** - 1K installs
-74. **[Touch Adaptation Kit Editor](https://marketplace.visualstudio.com/items?itemName=xbox-tools.vscode-xbox-input-editor-extension)** - 920 installs
-75. **[Chartifact](https://marketplace.visualstudio.com/items?itemName=msrvida.chartifact)** - 320 installs
-76. **[VS Code Code Review](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-eng-codereview)** - 312 installs
-77. **[Kanagawa Language Support](https://marketplace.visualstudio.com/items?itemName=microsoft-kanagawa.kanagawalang)** - 252 installs
-78. **[VS Code Team Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-team-tools)** - 186 installs
-79. **[JS/TS Chat Features](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.jsts-chat-features)** - 89 installs
+31. **[Brackets Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings)** - 217K installs
+32. **[Power Query / M Language](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery)** - 178K installs
+33. **[SandDance for VSCode](https://marketplace.visualstudio.com/items?itemName=msrvida.vscode-sanddance)** - 153K installs
+34. **[JS Debug Value Editor (Experimental)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.debug-value-editor)** - 133K installs
+35. **[Fabric Data Engineering VS Code](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse)** - 132K installs
+36. **[anycode-kotlin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-kotlin)** - 127K installs
+37. **[anycode-rust](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-rust)** - 116K installs
+38. **[Microsoft Fabric](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric)** - 102K installs
+39. **[Prompt flow for VS Code](https://marketplace.visualstudio.com/items?itemName=prompt-flow.prompt-flow)** - 99K installs
+40. **[TMDL](https://marketplace.visualstudio.com/items?itemName=analysis-services.TMDL)** - 77K installs
+41. **[DevSkim](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim)** - 74K installs
+42. **[DevSkim](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim)** - 74K installs
+43. **[Resharper 9 Keybindings](https://marketplace.visualstudio.com/items?itemName=ms-vscode.resharper9-keybindings)** - 68K installs
+44. **[Adaptive Card Previewer](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-adaptive-cards)** - 64K installs
+45. **[anycode-c-sharp](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-c-sharp)** - 61K installs
+46. **[Semantic Kernel Tools](https://marketplace.visualstudio.com/items?itemName=ms-semantic-kernel.semantic-kernel)** - 60K installs
+47. **[Power Query SDK](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery-sdk)** - 58K installs
+48. **[Aspire](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode)** - 56K installs
+49. **[Aspire](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode)** - 56K installs
+50. **[SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)** - 53K installs
+51. **[SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)** - 53K installs
+52. **[Microsoft Fabric MCP Server](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server)** - 53K installs
+53. **[anycode-go](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-go)** - 53K installs
+54. **[Terraform AzApi Provider](https://marketplace.visualstudio.com/items?itemName=azapi-vscode.azapi)** - 47K installs
+55. **[GN Language Server](https://marketplace.visualstudio.com/items?itemName=msedge-dev.gnls)** - 43K installs
+56. **[Security IntelliSense](https://marketplace.visualstudio.com/items?itemName=azsdktm.SecurityIntelliSense)** - 28K installs
+57. **[VS Code Commander](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-commander)** - 28K installs
+58. **[Mock Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.mock-debug)** - 28K installs
+59. **[DTDL](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-dtdl)** - 28K installs
+60. **[Dev Box](https://marketplace.visualstudio.com/items?itemName=DevCenter.ms-devbox)** - 25K installs
+61. **[Microsoft MakeCode Arcade](https://marketplace.visualstudio.com/items?itemName=ms-edu.pxt-vscode-web)** - 21K installs
+62. **[Extension Manifest Editor](https://marketplace.visualstudio.com/items?itemName=ms-devlabs.extension-manifest-editor)** - 15K installs
+63. **[Fabric User data functions](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-functions)** - 14K installs
+64. **[DebugMCP — Agentic Debugging for VS Code, Cursor & More](https://marketplace.visualstudio.com/items?itemName=ozzafar.debugmcpextension)** - 10K installs
+65. **[MSSQL Database Management Keymap](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql-database-management-keymap)** - 10K installs
+66. **[POML](https://marketplace.visualstudio.com/items?itemName=poml-team.poml)** - 8K installs
+67. **[TS/JS Relative File Path Support](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-file-path-support)** - 6K installs
+68. **[Power Platform Tools [PREVIEW]](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode-preview)** - 6K installs
+69. **[Akusto Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.kusto-client)** - 5K installs
+70. **[Browse Published Extensions](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-marketplace-extension-browser)** - 4K installs
+71. **[VS Code Diagnostic Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-diagnostic-tools)** - 3K installs
+72. **[Mezzurite](https://marketplace.visualstudio.com/items?itemName=mezzurite-devs.mezzurite)** - 3K installs
+73. **[TS/JS VS Code Customized Language Service](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-customized-language-service)** - 3K installs
+74. **[Claude Agent SDK](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-claude-sdk)** - 2K installs
+75. **[PSRule](https://marketplace.visualstudio.com/items?itemName=ps-rule.vscode-ps-rule)** - 1K installs
+76. **[Atlas Design System Tools](https://marketplace.visualstudio.com/items?itemName=docsmsft.atlas-design-system-tools)** - 1K installs
+77. **[dbgjs](https://marketplace.visualstudio.com/items?itemName=ms-vscode.dbgjs)** - 1K installs
+78. **[Touch Adaptation Kit Editor](https://marketplace.visualstudio.com/items?itemName=xbox-tools.vscode-xbox-input-editor-extension)** - 920 installs
+79. **[Chartifact](https://marketplace.visualstudio.com/items?itemName=msrvida.chartifact)** - 320 installs
+80. **[VS Code Code Review](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-eng-codereview)** - 312 installs
+81. **[Kanagawa Language Support](https://marketplace.visualstudio.com/items?itemName=microsoft-kanagawa.kanagawalang)** - 252 installs
+82. **[VS Code Team Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-team-tools)** - 186 installs
+83. **[JS/TS Chat Features](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.jsts-chat-features)** - 89 installs
 
 #### ☁️ Azure & Cloud Services
 
-**63 extensions** (18.8%) | [View Full Category →](#azure-cloud-services)
+**59 extensions** (17.5%) | [View Full Category →](#azure-cloud-services)
 
-1. **[Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)** - 53.67M installs
-2. **[Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)** - 20.8M installs
+1. **[Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)** - 53.68M installs
+2. **[Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)** - 20.81M installs
 3. **[SQL Server (mssql)](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql)** - 10.16M installs
 4. **[Azure Account](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-account)** - 9.24M installs
 5. **[Azure Resources](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups)** - 8.09M installs
@@ -198,26 +202,26 @@ categories: 25
 12. **[Azure CLI Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azurecli)** - 2.65M installs
 13. **[Azure Virtual Machines](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurevirtualmachines)** - 2.55M installs
 14. **[Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack)** - 2.51M installs
-15. **[Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack)** - 2.51M installs
-16. **[GitHub Copilot for Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-github-copilot)** - 2.42M installs
-17. **[Azure Developer CLI](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-dev)** - 2.37M installs
+15. **[GitHub Copilot for Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-github-copilot)** - 2.42M installs
+16. **[Azure Developer CLI](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-dev)** - 2.37M installs
+17. **[GitHub Copilot modernization](https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure)** - 2.02M installs
 18. **[Azure Container Apps](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurecontainerapps)** - 2.02M installs
-19. **[GitHub Copilot modernization](https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure)** - 2.02M installs
-20. **[Azure MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server)** - 1.86M installs
-21. **[Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)** - 1.77M installs
-22. **[Azure Pipelines](https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines)** - 1.52M installs
-23. **[Azure Resource Manager (ARM) Tools](https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools)** - 1.51M installs
-24. **[Microsoft Terraform](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform)** - 1.38M installs
-25. **[Azurite](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite)** - 631K installs
-26. **[Azure IoT Hub](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit)** - 449K installs
-27. **[Azure Data Lake Tools](https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext)** - 312K installs
-28. **[Azure Devops Codespaces Authentication](https://marketplace.visualstudio.com/items?itemName=ms-codespaces-tools.ado-codespaces-auth)** - 301K installs
-29. **[Azure API Management](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-apimanagement)** - 268K installs
-30. **[Azure IoT Edge](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-edge)** - 266K installs
-31. **[Azure Logic Apps (Consumption)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-logicapps)** - 190K installs
-32. **[vscode-dev-azurecloudshell-helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper)** - 158K installs
-33. **[Azure PowerShell Tools](https://marketplace.visualstudio.com/items?itemName=azps-tools.azps-tools)** - 153K installs
-34. **[Azure Logic Apps (Standard)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps)** - 141K installs
+19. **[Azure MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server)** - 1.87M installs
+20. **[Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)** - 1.77M installs
+21. **[Azure Pipelines](https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines)** - 1.52M installs
+22. **[Azure Resource Manager (ARM) Tools](https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools)** - 1.51M installs
+23. **[Microsoft Terraform](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform)** - 1.38M installs
+24. **[Azurite](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite)** - 631K installs
+25. **[Azure IoT Hub](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit)** - 449K installs
+26. **[Azure Data Lake Tools](https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext)** - 313K installs
+27. **[Azure Devops Codespaces Authentication](https://marketplace.visualstudio.com/items?itemName=ms-codespaces-tools.ado-codespaces-auth)** - 301K installs
+28. **[Azure API Management](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-apimanagement)** - 268K installs
+29. **[Azure IoT Edge](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-edge)** - 266K installs
+30. **[Azure Logic Apps (Consumption)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-logicapps)** - 190K installs
+31. **[vscode-dev-azurecloudshell-helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper)** - 158K installs
+32. **[Azure PowerShell Tools](https://marketplace.visualstudio.com/items?itemName=azps-tools.azps-tools)** - 153K installs
+33. **[Azure Logic Apps (Standard)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps)** - 141K installs
+34. **[Azure Automation](https://marketplace.visualstudio.com/items?itemName=azure-automation.vscode-azureautomation)** - 112K installs
 35. **[Azure Policy](https://marketplace.visualstudio.com/items?itemName=AzurePolicy.azurepolicyextension)** - 82K installs
 36. **[Dapr](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dapr)** - 82K installs
 37. **[Spark & Hive Tools](https://marketplace.visualstudio.com/items?itemName=mshdinsight.azure-hdinsight)** - 80K installs
@@ -225,91 +229,86 @@ categories: 25
 39. **[Azure Stream Analytics Tools](https://marketplace.visualstudio.com/items?itemName=ms-bigdatatools.vscode-asa)** - 48K installs
 40. **[Azure Event Grid](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureeventgrid)** - 38K installs
 41. **[DocumentDB](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-documentdb)** - 33K installs
-42. **[Azure Sphere](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools)** - 23K installs
-43. **[Microsoft Entra External ID](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.ms-entra)** - 23K installs
-44. **[Azure Serverless](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureserverlesspack)** - 21K installs
-45. **[Azure API Center](https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center)** - 21K installs
-46. **[Azure Sphere UI](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools-ui)** - 19K installs
-47. **[Azure Spring Apps](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-azurespringcloud)** - 19K installs
-48. **[VS Code Azure Functions Web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-web)** - 18K installs
-49. **[Azure Video Analyzer](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-video-analyzer)** - 14K installs
-50. **[Azure AI Speech Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit)** - 14K installs
-51. **[vscode-azure-functions-remote-web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-remote-web)** - 11K installs
-52. **[FHIR Converter](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-health-fhir-converter)** - 10K installs
-53. **[Tye](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-tye)** - 10K installs
-54. **[Azure Arc-enabled machines](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurearcenabledmachines)** - 5K installs
-55. **[Azure Arc](https://marketplace.visualstudio.com/items?itemName=azurearc-dev.azurearc)** - 5K installs
-56. **[Learn Cloud](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)** - 3K installs
-57. **[Template MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-template-mcp-server)** - 3K installs
-58. **[Azure Web PubSub](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub)** - 3K installs
-59. **[Azure Web PubSub](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub)** - 3K installs
-60. **[Azure Terraform Helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azureterraform-vscode-web-opener)** - 2K installs
-61. **[Azure OSConfig](https://marketplace.visualstudio.com/items?itemName=edge-security.osconfig)** - 2K installs
-62. **[VS Code for the Web - Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell)** - 1K installs
-63. **[Logic Apps Migration Agent](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.logicapps-migration-agent)** - 1K installs
+42. **[Microsoft Entra External ID](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.ms-entra)** - 23K installs
+43. **[Azure Sphere UI](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools-ui)** - 19K installs
+44. **[Azure Spring Apps](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-azurespringcloud)** - 19K installs
+45. **[VS Code Azure Functions Web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-web)** - 18K installs
+46. **[Azure Video Analyzer](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-video-analyzer)** - 14K installs
+47. **[Azure AI Speech Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit)** - 14K installs
+48. **[vscode-azure-functions-remote-web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-remote-web)** - 11K installs
+49. **[FHIR Converter](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-health-fhir-converter)** - 10K installs
+50. **[Tye](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-tye)** - 10K installs
+51. **[Azure Arc-enabled machines](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurearcenabledmachines)** - 5K installs
+52. **[Azure Arc](https://marketplace.visualstudio.com/items?itemName=azurearc-dev.azurearc)** - 5K installs
+53. **[Learn Cloud](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)** - 3K installs
+54. **[Template MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-template-mcp-server)** - 3K installs
+55. **[Azure Web PubSub](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub)** - 3K installs
+56. **[Azure Terraform Helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azureterraform-vscode-web-opener)** - 2K installs
+57. **[Azure OSConfig](https://marketplace.visualstudio.com/items?itemName=edge-security.osconfig)** - 2K installs
+58. **[VS Code for the Web - Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell)** - 1K installs
+59. **[Logic Apps Migration Agent](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.logicapps-migration-agent)** - 1K installs
 
 #### 📦 Extension Packs
 
-**47 extensions** (14%) | [View Full Category →](#extension-packs)
+**46 extensions** (13.6%) | [View Full Category →](#extension-packs)
 
-1. **[C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)** - 60.8M installs
-2. **[Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans)** - 58.24M installs
-3. **[Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)** - 48.37M installs
-4. **[Japanese Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja)** - 16.26M installs
+1. **[C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)** - 60.81M installs
+2. **[Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans)** - 58.25M installs
+3. **[Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)** - 48.38M installs
+4. **[Japanese Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja)** - 16.27M installs
 5. **[Spanish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)** - 12.52M installs
 6. **[Portuguese (Brazil) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR)** - 9.95M installs
-7. **[Russian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ru)** - 9.55M installs
+7. **[Russian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ru)** - 9.56M installs
 8. **[Korean Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ko)** - 7.43M installs
 9. **[French Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-fr)** - 6.88M installs
 10. **[German Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-de)** - 5.96M installs
 11. **[Chinese (Traditional) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hant)** - 5.44M installs
 12. **[Italian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-it)** - 3.82M installs
-13. **[Polish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pl)** - 3.28M installs
+13. **[Polish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pl)** - 3.29M installs
 14. **[Czech Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-cs)** - 2.68M installs
-15. **[Hungarian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-hu)** - 2.05M installs
+15. **[Hungarian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-hu)** - 2.06M installs
 16. **[Bulgarian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-bg)** - 1.78M installs
 17. **[Turkish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-tr)** - 1.19M installs
 18. **[Chinese (Simplified, China) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-cn)** - 187K installs
 19. **[Learn Authoring Pack](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-authoring-pack)** - 128K installs
 20. **[Brackets Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-pack)** - 105K installs
-21. **[Pseudo Language Language Pack](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-qps-ploc)** - 63K installs
-22. **[Spanish (Spain) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-es)** - 34K installs
-23. **[Portuguese (Brazil) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-br)** - 29K installs
-24. **[Microsoft AI Tools Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.microsoft-ai-tools-pack)** - 27K installs
-25. **[Russian (Russia) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ru-ru)** - 24K installs
-26. **[French (France) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-fr-fr)** - 21K installs
-27. **[Japanese (Japan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ja-jp)** - 21K installs
-28. **[German language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-de-de)** - 17K installs
-29. **[Chinese (Traditional, Taiwan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-tw)** - 12K installs
-30. **[Spanish (Mexico) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-mx)** - 9K installs
-31. **[English (United Kingdom) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-gb)** - 8K installs
-32. **[Korean (South Korea) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ko-kr)** - 7K installs
-33. **[Turkish (Turkey) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-tr-tr)** - 5K installs
-34. **[Italian (Italy) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-it-it)** - 5K installs
-35. **[Portuguese (Portugal) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-pt)** - 4K installs
-36. **[English (India) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-in)** - 3K installs
+21. **[Brackets Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-pack)** - 105K installs
+22. **[Pseudo Language Language Pack](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-qps-ploc)** - 63K installs
+23. **[Spanish (Spain) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-es)** - 34K installs
+24. **[Portuguese (Brazil) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-br)** - 29K installs
+25. **[Microsoft AI Tools Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.microsoft-ai-tools-pack)** - 27K installs
+26. **[Russian (Russia) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ru-ru)** - 24K installs
+27. **[French (France) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-fr-fr)** - 21K installs
+28. **[Japanese (Japan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ja-jp)** - 21K installs
+29. **[German language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-de-de)** - 17K installs
+30. **[Chinese (Traditional, Taiwan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-tw)** - 12K installs
+31. **[Spanish (Mexico) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-mx)** - 9K installs
+32. **[English (United Kingdom) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-gb)** - 8K installs
+33. **[Korean (South Korea) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ko-kr)** - 7K installs
+34. **[Turkish (Turkey) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-tr-tr)** - 5K installs
+35. **[Italian (Italy) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-it-it)** - 5K installs
+36. **[Portuguese (Portugal) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-pt)** - 4K installs
 37. **[Hindi (India) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-hi-in)** - 2K installs
 38. **[Dutch (Netherlands) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-nl-nl)** - 2K installs
 39. **[English (Canada) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ca)** - 1K installs
 40. **[French (Canada) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-fr-ca)** - 1K installs
 41. **[English (Australia) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-au)** - 1K installs
 42. **[Swedish (Sweden) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-sv-se)** - 1K installs
-43. **[Chinese (Traditional, Hong Kong) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-hk)** - 795 installs
+43. **[Chinese (Traditional, Hong Kong) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-hk)** - 797 installs
 44. **[English (Ireland) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ie)** - 536 installs
-45. **[English (Ireland) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ie)** - 536 installs
-46. **[Danish (Denmark) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-da-dk)** - 514 installs
-47. **[English (New Zealand) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-nz)** - 494 installs
+45. **[Danish (Denmark) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-da-dk)** - 514 installs
+46. **[English (New Zealand) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-nz)** - 494 installs
 
 #### 🤖 AI & Machine Learning
 
 **32 extensions** (9.5%) | [View Full Category →](#ai-machine-learning)
 
-1. **[Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)** - 112.64M installs
-2. **[Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap)** - 92.19M installs
-3. **[Jupyter Notebook Renderers](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers)** - 91.41M installs
-4. **[Jupyter Cell Tags](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-cell-tags)** - 72.69M installs
-5. **[Jupyter Slide Show](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-slideshow)** - 72.61M installs
-6. **[IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)** - 62.89M installs
+1. **[Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)** - 112.66M installs
+2. **[Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap)** - 92.21M installs
+3. **[Jupyter Notebook Renderers](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers)** - 91.42M installs
+4. **[Jupyter Cell Tags](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-cell-tags)** - 72.7M installs
+5. **[Jupyter Slide Show](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-slideshow)** - 72.62M installs
+6. **[IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)** - 62.9M installs
 7. **[IntelliCode API Usage Examples](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.intellicode-api-usage-examples)** - 47.38M installs
 8. **[Azure Machine Learning](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai)** - 2.78M installs
 9. **[Azure Machine Learning - Remote](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote)** - 2.64M installs
@@ -325,48 +324,48 @@ categories: 25
 19. **[Copilot Studio](https://marketplace.visualstudio.com/items?itemName=ms-CopilotStudio.vscode-copilotstudio)** - 148K installs
 20. **[vscode-mermAId](https://marketplace.visualstudio.com/items?itemName=ms-vscode.copilot-mermaid-diagram)** - 115K installs
 21. **[Vision for Copilot Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-vision)** - 105K installs
-22. **[Python Data Science](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.python-ds-extension-pack)** - 53K installs
-23. **[Prompty](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.prompty)** - 52K installs
-24. **[Data Analysis for Copilot](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis)** - 45K installs
-25. **[Git DevOps Assistant (MCP Powered)](https://marketplace.visualstudio.com/items?itemName=MS-DAW-TCA.ado-productivity-copilot)** - 28K installs
-26. **[Azure Machine Learning - Inference](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-inference)** - 18K installs
-27. **[Azure Machine Learning - Remote (Web)](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote-web)** - 14K installs
-28. **[Vision AI DevKit](https://marketplace.visualstudio.com/items?itemName=VisionAIDevKit.vision-ai-devkit)** - 11K installs
-29. **[AI-Powered Content Creator](https://marketplace.visualstudio.com/items?itemName=PDETs-prod.new-module-creation)** - 1K installs
-30. **[AI Gallery](https://marketplace.visualstudio.com/items?itemName=ai-gallery.ai-gallery)** - 626 installs
-31. **[Foundry Training Workbench](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.vscode-foundry-training)** - 385 installs
+22. **[Prompty](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.prompty)** - 52K installs
+23. **[Data Analysis for Copilot](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis)** - 45K installs
+24. **[Git DevOps Assistant (MCP Powered)](https://marketplace.visualstudio.com/items?itemName=MS-DAW-TCA.ado-productivity-copilot)** - 28K installs
+25. **[Azure Machine Learning - Inference](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-inference)** - 18K installs
+26. **[Azure Machine Learning - Remote (Web)](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote-web)** - 14K installs
+27. **[Vision AI DevKit](https://marketplace.visualstudio.com/items?itemName=VisionAIDevKit.vision-ai-devkit)** - 11K installs
+28. **[AI-Powered Content Creator](https://marketplace.visualstudio.com/items?itemName=PDETs-prod.new-module-creation)** - 1K installs
+29. **[AI Gallery](https://marketplace.visualstudio.com/items?itemName=ai-gallery.ai-gallery)** - 626 installs
+30. **[Foundry Training Workbench](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.vscode-foundry-training)** - 387 installs
+31. **[Machine Learning Workbench](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-foundry-remote)** - 381 installs
 32. **[Machine Learning Workbench](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-foundry-remote)** - 381 installs
 
 #### 📜 JavaScript & TypeScript
 
-**17 extensions** (5.1%) | [View Full Category →](#javascript-typescript)
+**17 extensions** (5%) | [View Full Category →](#javascript-typescript)
 
 1. **[[Deprecated] Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)** - 11.05M installs
 2. **[JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next)** - 7.33M installs
 3. **[React Native Tools](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native)** - 6.32M installs
 4. **[JavaScript Debugger (Nightly)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-nightly)** - 3.56M installs
-5. **[TypeScript 7](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview)** - 911K installs
+5. **[TypeScript 7](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview)** - 913K installs
 6. **[Cordova Tools](https://marketplace.visualstudio.com/items?itemName=msjsdiag.cordova-tools)** - 529K installs
 7. **[JavaScript Atom Grammar](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-atom-grammar)** - 271K installs
 8. **[JavaScript Debugger Companion Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-companion)** - 162K installs
 9. **[Flame Chart Visualizer for JavaScript Profiles](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-js-profile-flame)** - 131K installs
 10. **[JavaScript Debugger](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug)** - 125K installs
 11. **[Debugger for Chrome (Nightly)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome-nightly)** - 92K installs
-12. **[React Native Tools (Preview)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native-preview)** - 81K installs
-13. **[anycode-typescript](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-typescript)** - 49K installs
+12. **[Debugger for Chrome (Nightly)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome-nightly)** - 92K installs
+13. **[React Native Tools (Preview)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native-preview)** - 81K installs
 14. **[anycode-typescript](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-typescript)** - 49K installs
 15. **[Table Visualizer for JavaScript Profiles](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-js-profile-table)** - 19K installs
-16. **[TypeScript 7 Nightly](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.vscode-typescript-nightly)** - 915 installs
-17. **[TypeScript 7 Nightly](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.vscode-typescript-nightly)** - 915 installs
+16. **[TypeScript 7 Nightly](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.vscode-typescript-nightly)** - 916 installs
+17. **[TypeScript 7 Nightly](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.vscode-typescript-nightly)** - 916 installs
 
 #### 🐍 Python Development
 
-**13 extensions** (3.9%) | [View Full Category →](#python-development)
+**13 extensions** (3.8%) | [View Full Category →](#python-development)
 
-1. **[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)** - 250.83M installs
-2. **[Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)** - 217.34M installs
-3. **[Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)** - 156.22M installs
-4. **[Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs)** - 70.33M installs
+1. **[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)** - 250.89M installs
+2. **[Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)** - 217.41M installs
+3. **[Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)** - 156.28M installs
+4. **[Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs)** - 70.39M installs
 5. **[isort](https://marketplace.visualstudio.com/items?itemName=ms-python.isort)** - 26.07M installs
 6. **[autopep8](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8)** - 8.97M installs
 7. **[Black Formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter)** - 7.93M installs
@@ -382,16 +381,31 @@ categories: 25
 **11 extensions** (3.3%) | [View Full Category →](#net-development)
 
 1. **[C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)** - 45.14M installs
-2. **[.NET Install Tool](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime)** - 32.28M installs
-3. **[C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)** - 19.5M installs
+2. **[.NET Install Tool](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime)** - 32.29M installs
+3. **[C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)** - 19.51M installs
 4. **[IntelliCode for C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscodeintellicode-csharp)** - 4.33M installs
 5. **[Polyglot Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode)** - 1.99M installs
 6. **[.NET Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack)** - 1.56M installs
 7. **[.NET MAUI](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui)** - 464K installs
 8. **[GitHub Copilot modernization for .NET](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize)** - 411K installs
-9. **[GitHub Copilot upgrade](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent)** - 337K installs
+9. **[GitHub Copilot upgrade](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent)** - 338K installs
 10. **[Microsoft.AspNetCore.Razor.VSCode.BlazorWasmDebuggingExtension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.blazorwasm-companion)** - 192K installs
 11. **[MSBuild Binlog Analyzer for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.msbuild-binlog-analyzer)** - 2K installs
+
+#### 🐳 Containers & Kubernetes
+
+**10 extensions** (3%) | [View Full Category →](#containers-kubernetes)
+
+1. **[Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools)** - 7.79M installs
+2. **[Bridge to Kubernetes](https://marketplace.visualstudio.com/items?itemName=mindaro.mindaro)** - 499K installs
+3. **[Azure Kubernetes Service (AKS)](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools)** - 443K installs
+4. **[Kubernetes Kind](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kind-vscode)** - 117K installs
+5. **[Developer Tools for Azure Kubernetes Service (AKS)](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.aks-devx-tools)** - 22K installs
+6. **[Open Policy Agent for Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kubernetes-opa-vscode)** - 5K installs
+7. **[Open Policy Agent for Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kubernetes-opa-vscode)** - 5K installs
+8. **[Duffle](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-vscode)** - 4K installs
+9. **[Duffle Coat](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-coat)** - 2K installs
+10. **[DALEC VSCode Tools](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.dalec-vscode-tools)** - 128 installs
 
 #### 🌐 Remote Development
 
@@ -399,34 +413,20 @@ categories: 25
 
 1. **[Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)** - 43.34M installs
 2. **[WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)** - 41.72M installs
-3. **[Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)** - 39.43M installs
-4. **[Remote - SSH: Editing Configuration Files](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh-edit)** - 37.24M installs
-5. **[Remote Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer)** - 31.86M installs
+3. **[Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)** - 39.44M installs
+4. **[Remote - SSH: Editing Configuration Files](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh-edit)** - 37.25M installs
+5. **[Remote Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer)** - 31.87M installs
 6. **[Remote - Tunnels](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server)** - 9.38M installs
 7. **[Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)** - 9.22M installs
 8. **[Remote Repositories](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-repositories)** - 6.97M installs
 9. **[WSL: Recommender](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl-recommender)** - 91K installs
 10. **[Fabric Data Engineering VS Code - Remote](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.vscode-synapse-remote)** - 17K installs
 
-#### 🐳 Containers & Kubernetes
-
-**9 extensions** (2.7%) | [View Full Category →](#containers-kubernetes)
-
-1. **[Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools)** - 7.79M installs
-2. **[Bridge to Kubernetes](https://marketplace.visualstudio.com/items?itemName=mindaro.mindaro)** - 499K installs
-3. **[Azure Kubernetes Service (AKS)](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools)** - 443K installs
-4. **[Kubernetes Kind](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kind-vscode)** - 117K installs
-5. **[Developer Tools for Azure Kubernetes Service (AKS)](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.aks-devx-tools)** - 22K installs
-6. **[Duffle](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-vscode)** - 4K installs
-7. **[Porter](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.porter-vscode)** - 3K installs
-8. **[Duffle Coat](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-coat)** - 2K installs
-9. **[DALEC VSCode Tools](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.dalec-vscode-tools)** - 128 installs
-
 #### 🎨 Themes & Appearance
 
 **8 extensions** (2.4%) | [View Full Category →](#themes-appearance)
 
-1. **[C/C++ Themes](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes)** - 62.74M installs
+1. **[C/C++ Themes](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes)** - 62.75M installs
 2. **[Markdown Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-MarkdownKit)** - 601K installs
 3. **[Material Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-MaterialKit)** - 467K installs
 4. **[Tomorrow and Tomorrow Night Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-TomorrowKit)** - 220K installs
@@ -435,9 +435,21 @@ categories: 25
 7. **[3024 Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-3024Kit)** - 27K installs
 8. **[Theme Tester](https://marketplace.visualstudio.com/items?itemName=ms-vscode.theme-tester)** - 3K installs
 
+#### 🧪 Testing Tools
+
+**7 extensions** (2.1%) | [View Full Category →](#testing-tools)
+
+1. **[Test Runner for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-test)** - 49.21M installs
+2. **[Test Adapter Converter](https://marketplace.visualstudio.com/items?itemName=ms-vscode.test-adapter-converter)** - 5.43M installs
+3. **[Playwright Test for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright)** - 3.38M installs
+4. **[Azure Load Testing](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing)** - 858K installs
+5. **[Extension Test Runner](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner)** - 301K installs
+6. **[vscode-smoketest-check](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-smoketest-check)** - 214K installs
+7. **[Web Template Studio (Preview)](https://marketplace.visualstudio.com/items?itemName=WASTeamAccount.WebTemplateStudio-dev-nightly)** - 136K installs
+
 #### 🎓 Education & Learning
 
-**8 extensions** (2.4%) | [View Full Category →](#education-learning)
+**7 extensions** (2.1%) | [View Full Category →](#education-learning)
 
 1. **[learn-markdown](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-markdown)** - 513K installs
 2. **[learn-yaml](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml)** - 508K installs
@@ -446,39 +458,29 @@ categories: 25
 5. **[learn-article-templates](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-article-templates)** - 135K installs
 6. **[learn-scaffolding](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-scaffolding)** - 99K installs
 7. **[Microsoft Learn Authoring Assistant](https://marketplace.visualstudio.com/items?itemName=docsmsft.learn-authoring-assistant)** - 6K installs
-8. **[Learn Linter](https://marketplace.visualstudio.com/items?itemName=docsmsft.learnlinter)** - 3K installs
-
-#### 🧪 Testing Tools
-
-**7 extensions** (2.1%) | [View Full Category →](#testing-tools)
-
-1. **[Test Runner for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-test)** - 49.2M installs
-2. **[Test Adapter Converter](https://marketplace.visualstudio.com/items?itemName=ms-vscode.test-adapter-converter)** - 5.43M installs
-3. **[Playwright Test for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright)** - 3.38M installs
-4. **[Azure Load Testing](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing)** - 858K installs
-5. **[Extension Test Runner](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner)** - 301K installs
-6. **[vscode-smoketest-check](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-smoketest-check)** - 214K installs
-7. **[Web Template Studio (Preview)](https://marketplace.visualstudio.com/items?itemName=WASTeamAccount.WebTemplateStudio-dev-nightly)** - 136K installs
 
 #### ☕ Java Development
 
-**6 extensions** (1.8%) | [View Full Category →](#java-development)
+**7 extensions** (2.1%) | [View Full Category →](#java-development)
 
-1. **[Debugger for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug)** - 54.71M installs
-2. **[Maven for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven)** - 50.62M installs
+1. **[Debugger for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug)** - 54.72M installs
+2. **[Maven for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven)** - 50.63M installs
 3. **[Project Manager for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-dependency)** - 48.76M installs
-4. **[Gradle for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)** - 30.54M installs
+4. **[Gradle for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)** - 30.55M installs
 5. **[Spring Initializr Java Support](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-initializr)** - 7.1M installs
 6. **[anycode-java](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-java)** - 60K installs
+7. **[anycode-java](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-java)** - 60K installs
 
 #### 🌍 Web Development
 
-**4 extensions** (1.2%) | [View Full Category →](#web-development)
+**6 extensions** (1.8%) | [View Full Category →](#web-development)
 
 1. **[Microsoft Edge Tools for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools)** - 6.85M installs
 2. **[WASI based WebAssembly Execution Engine](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wasm-wasi-core)** - 74K installs
 3. **[WebAssembly DWARF Debugging](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wasm-dwarf-debugging)** - 27K installs
 4. **[Experimental - A shell for VS Code Web](https://marketplace.visualstudio.com/items?itemName=ms-vscode.webshell)** - 5K installs
+5. **[Experimental - A shell for VS Code Web](https://marketplace.visualstudio.com/items?itemName=ms-vscode.webshell)** - 5K installs
+6. **[Custom Web Editors (Experimental)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.web-editors)** - 4K installs
 
 #### 🔌 IoT & Hardware
 
@@ -493,9 +495,23 @@ categories: 25
 
 **3 extensions** (0.9%) | [View Full Category →](#c-c-development)
 
-1. **[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)** - 108.7M installs
-2. **[C/C++ DevTools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpp-devtools)** - 10.59M installs
+1. **[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)** - 108.72M installs
+2. **[C/C++ DevTools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpp-devtools)** - 10.6M installs
 3. **[anycode-cpp](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-cpp)** - 81K installs
+
+#### 📊 Business Central (AL)
+
+**2 extensions** (0.6%) | [View Full Category →](#business-central-al)
+
+1. **[AL Language extension for Microsoft Dynamics 365 Business Central](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al)** - 558K installs
+2. **[Performance Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt)** - 8K installs
+
+#### 📈 Data Science & Notebooks
+
+**2 extensions** (0.6%) | [View Full Category →](#data-science-notebooks)
+
+1. **[Markdown Notebook](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-markdown-notebook)** - 57K installs
+2. **[Microsoft Sentinel](https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel)** - 10K installs
 
 #### 🐛 Debugging Tools
 
@@ -511,27 +527,6 @@ categories: 25
 1. **[Microsoft Quantum Development Kit (QDK)](https://marketplace.visualstudio.com/items?itemName=quantum.qsharp-lang-vscode)** - 37K installs
 2. **[[DEV BUILD] Microsoft Quantum Development Kit (QDK)](https://marketplace.visualstudio.com/items?itemName=quantum.qsharp-lang-vscode-dev)** - 5K installs
 
-#### 📈 Data Science & Notebooks
-
-**2 extensions** (0.6%) | [View Full Category →](#data-science-notebooks)
-
-1. **[Markdown Notebook](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-markdown-notebook)** - 57K installs
-2. **[Microsoft Sentinel](https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel)** - 10K installs
-
-#### 📊 Business Central (AL)
-
-**2 extensions** (0.6%) | [View Full Category →](#business-central-al)
-
-1. **[AL Language extension for Microsoft Dynamics 365 Business Central](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al)** - 558K installs
-2. **[Performance Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt)** - 8K installs
-
-#### ✨ Linters & Formatters
-
-**2 extensions** (0.6%) | [View Full Category →](#linters-formatters)
-
-1. **[ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)** - 54.51M installs
-2. **[TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)** - 4.61M installs
-
 #### 👥 Collaboration Tools
 
 **2 extensions** (0.6%) | [View Full Category →](#collaboration-tools)
@@ -539,11 +534,12 @@ categories: 25
 1. **[Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)** - 24.66M installs
 2. **[[Deprecated] Live Share Audio](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-audio)** - 5.54M installs
 
-#### 💻 PowerShell Development
+#### ✨ Linters & Formatters
 
-**1 extensions** (0.3%) | [View Full Category →](#powershell-development)
+**2 extensions** (0.6%) | [View Full Category →](#linters-formatters)
 
-1. **[PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)** - 23.58M installs
+1. **[ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)** - 54.52M installs
+2. **[TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)** - 4.61M installs
 
 #### ⚠️ Deprecated Extensions
 
@@ -555,7 +551,13 @@ categories: 25
 
 **1 extensions** (0.3%) | [View Full Category →](#version-control)
 
-1. **[GitHub Issue Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-github-issue-notebooks)** - 359K installs
+1. **[GitHub Issue Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-github-issue-notebooks)** - 360K installs
+
+#### 💻 PowerShell Development
+
+**1 extensions** (0.3%) | [View Full Category →](#powershell-development)
+
+1. **[PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)** - 23.59M installs
 
 ---
 
@@ -565,14 +567,14 @@ categories: 25
 
 ## Other Extensions
 
-**Category Stats:** 79 extensions | Total Installs: 145.44M | Avg Rating: 4.4⭐
+**Category Stats:** 83 extensions | Total Installs: 148.24M | Avg Rating: 4.4⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
-*Extension #1 of 336*
+*Extension #1 of 338*
 
 Extended CMake support in Visual Studio Code
 
@@ -580,7 +582,7 @@ Extended CMake support in Visual Studio Code
 
 - **Extension ID:** `ms-vscode.cmake-tools`
 - **Version:** 1.26.9
-- **Installs:** 66.34M
+- **Installs:** 66.36M
 - **Rating:** ⭐ 4.5/5 (79 ratings)
 - **Published:** 2016-04-16
 - **Last Updated:** 2026-12-23
@@ -608,7 +610,7 @@ All Platforms
 ---
 
 ### 2. [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server)
-*Extension #2 of 336*
+*Extension #2 of 338*
 
 Hosts a local server in your workspace for you to preview your webpages on.
 
@@ -644,7 +646,7 @@ All Platforms
 ---
 
 ### 3. [Makefile Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools)
-*Extension #3 of 336*
+*Extension #3 of 338*
 
 Provide makefile support in VS Code: C/C++ IntelliSense, build, debug/run.
 
@@ -680,7 +682,7 @@ All Platforms
 ---
 
 ### 4. [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor)
-*Extension #4 of 336*
+*Extension #4 of 338*
 
 Allows viewing and editing files in a hex editor
 
@@ -716,7 +718,7 @@ All Platforms
 ---
 
 ### 5. [Data Workspace](https://marketplace.visualstudio.com/items?itemName=ms-mssql.data-workspace-vscode)
-*Extension #5 of 336*
+*Extension #5 of 338*
 
 Additional common functionality for database projects
 
@@ -748,7 +750,7 @@ All Platforms
 ---
 
 ### 6. [SQL Database Projects](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-database-projects-vscode)
-*Extension #6 of 336*
+*Extension #6 of 338*
 
 Enables users to develop and publish database schemas for MSSQL Databases
 
@@ -780,7 +782,7 @@ All Platforms
 ---
 
 ### 7. [Spring Boot Dashboard](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-boot-dashboard)
-*Extension #7 of 336*
+*Extension #7 of 338*
 
 Spring Boot Dashboard for VS Code
 
@@ -812,7 +814,7 @@ All Platforms
 ---
 
 ### 8. [Unity](https://marketplace.visualstudio.com/items?itemName=VisualStudioToolsForUnity.vstuc)
-*Extension #8 of 336*
+*Extension #8 of 338*
 
 Integrates Visual Studio Code with Unity
 
@@ -846,7 +848,7 @@ All Platforms
 ---
 
 ### 9. [Notepad++ keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.notepadplusplus-keybindings)
-*Extension #9 of 336*
+*Extension #9 of 338*
 
 Popular Notepad++ keybindings for Visual Studio Code
 
@@ -881,7 +883,7 @@ All Platforms
 ---
 
 ### 10. [Sublime Text Keymap and Settings Importer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)
-*Extension #10 of 336*
+*Extension #10 of 338*
 
 Import Sublime Text settings and keybindings into VS Code.
 
@@ -916,8 +918,44 @@ All Platforms
 
 ---
 
-### 11. [jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint)
-*Extension #11 of 336*
+### 11. [Sublime Text Keymap and Settings Importer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings)
+*Extension #11 of 338*
+
+Import Sublime Text settings and keybindings into VS Code.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.sublime-keybindings`
+- **Version:** 4.1.10
+- **Installs:** 2.44M
+- **Rating:** ⭐ 5/5 (37 ratings)
+- **Published:** 2016-03-11
+- **Last Updated:** 2024-01-19
+- **VS Code Engine:** ^1.75.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-sublime-keybindings.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-sublime-keybindings/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-sublime-keybindings#readme)
+
+**Marketplace Categories:**
+
+Keymaps
+
+**Tags:**
+
+__web_extension, Importer, keybindings, keymap, Settings, Sublime Text
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 12. [jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint)
+*Extension #12 of 338*
 
 Integrates JSHint into VS Code. JSHint is a linter for JavaScript
 
@@ -951,8 +989,8 @@ All Platforms
 
 ---
 
-### 12. [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor)
-*Extension #12 of 336*
+### 13. [Serial Monitor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor)
+*Extension #13 of 338*
 
 Send and receive text from serial ports.
 
@@ -988,8 +1026,8 @@ All Platforms
 
 ---
 
-### 13. [Foundry Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio)
-*Extension #13 of 336*
+### 14. [Foundry Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio)
+*Extension #14 of 338*
 
 Build AI agents and workflows in Microsoft Foundry, experiment with open or proprietary models.
 
@@ -1024,8 +1062,8 @@ Windows x64, Linux x64, Windows ARM64, macOS Intel, Linux ARM64, macOS Apple Sil
 
 ---
 
-### 14. [VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech)
-*Extension #14 of 336*
+### 15. [VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech)
+*Extension #15 of 338*
 
 A VS Code extension to bring speech-to-text and other voice capabilities to VS Code.
 
@@ -1060,8 +1098,8 @@ macOS Apple Silicon, Linux ARM64, Windows x64, Windows ARM64, macOS Intel, Linux
 
 ---
 
-### 15. [Lombok Annotations Support for VS Code](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)
-*Extension #15 of 336*
+### 16. [Lombok Annotations Support for VS Code](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok)
+*Extension #16 of 338*
 
 Refactor code with Lombok annotations, or remove Lombok annotations with actual methods.
 
@@ -1096,8 +1134,8 @@ All Platforms
 
 ---
 
-### 16. [Atom Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)
-*Extension #16 of 336*
+### 17. [Atom Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)
+*Extension #17 of 338*
 
 Popular Atom keybindings for Visual Studio Code
 
@@ -1132,8 +1170,8 @@ All Platforms
 
 ---
 
-### 17. [Chat Customizations Evaluations](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-chat-customizations-evaluations) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #17 of 336*
+### 18. [Chat Customizations Evaluations](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-chat-customizations-evaluations) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #18 of 338*
 
 Extension for analyzing, validating, and improving AI prompts
 
@@ -1168,8 +1206,8 @@ All Platforms
 
 ---
 
-### 18. [File Downloader](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader)
-*Extension #18 of 336*
+### 19. [File Downloader](https://marketplace.visualstudio.com/items?itemName=mindaro-dev.file-downloader)
+*Extension #19 of 338*
 
 Exposes an API that allows other extensions to download files.
 
@@ -1200,8 +1238,8 @@ All Platforms
 
 ---
 
-### 19. [PostgreSQL](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql)
-*Extension #19 of 336*
+### 20. [PostgreSQL](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql)
+*Extension #20 of 338*
 
 Develop, query, and manage PostgreSQL (Postgres) databases with IntelliSense, Object Explorer, schema tools, and AI-assisted workflows.
 
@@ -1209,7 +1247,7 @@ Develop, query, and manage PostgreSQL (Postgres) databases with IntelliSense, Ob
 
 - **Extension ID:** `ms-ossdata.vscode-pgsql`
 - **Version:** 1.37.1
-- **Installs:** 875K
+- **Installs:** 876K
 - **Rating:** ⭐ 4.4/5 (42 ratings)
 - **Published:** 2025-05-15
 - **Last Updated:** 2026-12-23
@@ -1236,8 +1274,8 @@ Windows ARM64, macOS Intel, Linux ARM64, Linux x64, macOS Apple Silicon, Windows
 
 ---
 
-### 20. [Visual Studio Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vs-keybindings)
-*Extension #20 of 336*
+### 21. [Visual Studio Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vs-keybindings)
+*Extension #21 of 338*
 
 Popular Visual Studio keybindings for VS Code.
 
@@ -1271,8 +1309,8 @@ All Platforms
 
 ---
 
-### 21. [Pyright](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright)
-*Extension #21 of 336*
+### 22. [Pyright](https://marketplace.visualstudio.com/items?itemName=ms-pyright.pyright)
+*Extension #22 of 338*
 
 VS Code static type checking for Python
 
@@ -1280,7 +1318,7 @@ VS Code static type checking for Python
 
 - **Extension ID:** `ms-pyright.pyright`
 - **Version:** 1.1.414
-- **Installs:** 717K
+- **Installs:** 718K
 - **Rating:** ⭐ 4.6/5 (20 ratings)
 - **Published:** 2019-03-22
 - **Last Updated:** 2026-09-09
@@ -1307,8 +1345,8 @@ All Platforms
 
 ---
 
-### 22. [SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)
-*Extension #22 of 336*
+### 23. [SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)
+*Extension #23 of 338*
 
 Adds support for viewing SARIF logs
 
@@ -1317,7 +1355,7 @@ Adds support for viewing SARIF logs
 - **Extension ID:** `MS-SarifVSCode.sarif-viewer`
 - **Version:** 3.4.5
 - **Installs:** 667K
-- **Rating:** ⭐ 4/5 (7 ratings)
+- **Rating:** ⭐ 4/5 (8 ratings)
 - **Published:** 2018-04-25
 - **Last Updated:** 2025-05-06
 - **VS Code Engine:** ^1.72.0
@@ -1343,8 +1381,8 @@ All Platforms
 
 ---
 
-### 23. [Microsoft 365 Agents Toolkit](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension)
-*Extension #23 of 336*
+### 24. [Microsoft 365 Agents Toolkit](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension)
+*Extension #24 of 338*
 
 Create, debug, and deploy agents with Microsoft 365 Agents Toolkit
 
@@ -1379,8 +1417,8 @@ All Platforms
 
 ---
 
-### 24. [Inkling](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling)
-*Extension #24 of 336*
+### 25. [Inkling](https://marketplace.visualstudio.com/items?itemName=ms-inkling.ms-inkling)
+*Extension #25 of 338*
 
 VS Code language support for the inkling language
 
@@ -1413,8 +1451,8 @@ All Platforms
 
 ---
 
-### 25. [Power Platform Tools](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode)
-*Extension #25 of 336*
+### 26. [Power Platform Tools](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode)
+*Extension #26 of 338*
 
 Tooling to create Power Platform solutions & packages, manage Power Platform environments and edit Power Apps Portals
 
@@ -1449,8 +1487,8 @@ All Platforms
 
 ---
 
-### 26. [Word Count](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wordcount)
-*Extension #26 of 336*
+### 27. [Word Count](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wordcount)
+*Extension #27 of 338*
 
 Markdown Word Count Example - a status bar contribution that reports out the number of works in a Markdown document as you interact with it.
 
@@ -1484,8 +1522,8 @@ All Platforms
 
 ---
 
-### 27. [anycode](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode)
-*Extension #27 of 336*
+### 28. [anycode](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode)
+*Extension #28 of 338*
 
 **Details:**
 
@@ -1518,8 +1556,8 @@ All Platforms
 
 ---
 
-### 28. [Power BI Authoring MCP Server](https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp)
-*Extension #28 of 336*
+### 29. [Power BI Authoring MCP Server](https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp)
+*Extension #29 of 338*
 
 Author Power BI semantic models in Power BI Desktop, Microsoft Fabric workspaces, and local PBIP and TMDL files.
 
@@ -1550,43 +1588,8 @@ Linux x64, Windows x64, Windows ARM64, Linux ARM64, macOS Apple Silicon
 
 ---
 
-### 29. [Brackets Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings)
-*Extension #29 of 336*
-
-Popular Brackets keybindings for VS Code.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.brackets-keybindings`
-- **Version:** 0.1.1
-- **Installs:** 217K
-- **Rating:** ⭐ 5/5 (4 ratings)
-- **Published:** 2020-12-03
-- **Last Updated:** 2021-02-26
-- **VS Code Engine:** ^1.6.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-brackets-keybindings.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-brackets-keybindings/issues)
-
-**Marketplace Categories:**
-
-Keymaps
-
-**Tags:**
-
-__web_extension, brackets, keybindings, keymap
-
-**Works With:**
-
-All Platforms
-
----
-
 ### 30. [Brackets Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings)
-*Extension #30 of 336*
+*Extension #30 of 338*
 
 Popular Brackets keybindings for VS Code.
 
@@ -1620,8 +1623,43 @@ All Platforms
 
 ---
 
-### 31. [Power Query / M Language](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery)
-*Extension #31 of 336*
+### 31. [Brackets Keymap](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings)
+*Extension #31 of 338*
+
+Popular Brackets keybindings for VS Code.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.brackets-keybindings`
+- **Version:** 0.1.1
+- **Installs:** 217K
+- **Rating:** ⭐ 5/5 (4 ratings)
+- **Published:** 2020-12-03
+- **Last Updated:** 2021-02-26
+- **VS Code Engine:** ^1.6.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-keybindings
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-brackets-keybindings.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-brackets-keybindings/issues)
+
+**Marketplace Categories:**
+
+Keymaps
+
+**Tags:**
+
+__web_extension, brackets, keybindings, keymap
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 32. [Power Query / M Language](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery)
+*Extension #32 of 338*
 
 Language service for the Power Query / M formula language
 
@@ -1656,8 +1694,44 @@ All Platforms
 
 ---
 
-### 32. [JS Debug Value Editor (Experimental)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.debug-value-editor)
-*Extension #32 of 336*
+### 33. [SandDance for VSCode](https://marketplace.visualstudio.com/items?itemName=msrvida.vscode-sanddance)
+*Extension #33 of 338*
+
+Visually explore, understand, and present your data.
+
+**Details:**
+
+- **Extension ID:** `msrvida.vscode-sanddance`
+- **Version:** 4.2.0
+- **Installs:** 153K
+- **Rating:** ⭐ 4.7/5 (13 ratings)
+- **Published:** 2019-04-18
+- **Last Updated:** 2025-06-28
+- **VS Code Engine:** ^1.53.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=msrvida.vscode-sanddance
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/Sanddance.git)
+- 🐛 [Issues](https://github.com/Microsoft/Sanddance/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/Sanddance#readme)
+
+**Marketplace Categories:**
+
+Data Science, Visualization
+
+**Tags:**
+
+__ext_csv, __ext_tsv, csv, data exploration, data visualization, dataviz, tsv
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 34. [JS Debug Value Editor (Experimental)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.debug-value-editor)
+*Extension #34 of 338*
 
 This extension allows to edit and view values of a debugee with a full text editor. Currently only supports javascript debug adaptors.
 
@@ -1691,8 +1765,8 @@ All Platforms
 
 ---
 
-### 33. [Fabric Data Engineering VS Code](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse)
-*Extension #33 of 336*
+### 35. [Fabric Data Engineering VS Code](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.synapse)
+*Extension #35 of 338*
 
 Microsoft Fabric VS Code experience for Data engineering and Data science of Microsoft Fabric (Previously Synapse VS Code)
 
@@ -1725,8 +1799,8 @@ All Platforms
 
 ---
 
-### 34. [anycode-kotlin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-kotlin)
-*Extension #34 of 336*
+### 36. [anycode-kotlin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-kotlin)
+*Extension #36 of 338*
 
 Kotlin for Anycode
 
@@ -1760,8 +1834,8 @@ All Platforms
 
 ---
 
-### 35. [anycode-rust](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-rust)
-*Extension #35 of 336*
+### 37. [anycode-rust](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-rust)
+*Extension #37 of 338*
 
 Rust for Anycode
 
@@ -1795,8 +1869,8 @@ All Platforms
 
 ---
 
-### 36. [Microsoft Fabric](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric)
-*Extension #36 of 336*
+### 38. [Microsoft Fabric](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric)
+*Extension #38 of 338*
 
 View, manage, and develop your Microsoft Fabric items directly in VS Code.
 
@@ -1804,7 +1878,7 @@ View, manage, and develop your Microsoft Fabric items directly in VS Code.
 
 - **Extension ID:** `fabric.vscode-fabric`
 - **Version:** 0.41.3
-- **Installs:** 101K
+- **Installs:** 102K
 - **Rating:** ⭐ 3/5 (2 ratings)
 - **Published:** 2024-10-02
 - **Last Updated:** 2026-11-19
@@ -1831,8 +1905,8 @@ All Platforms
 
 ---
 
-### 37. [Prompt flow for VS Code](https://marketplace.visualstudio.com/items?itemName=prompt-flow.prompt-flow)
-*Extension #37 of 336*
+### 39. [Prompt flow for VS Code](https://marketplace.visualstudio.com/items?itemName=prompt-flow.prompt-flow)
+*Extension #39 of 338*
 
 **Details:**
 
@@ -1863,8 +1937,8 @@ All Platforms
 
 ---
 
-### 38. [TMDL](https://marketplace.visualstudio.com/items?itemName=analysis-services.TMDL)
-*Extension #38 of 336*
+### 40. [TMDL](https://marketplace.visualstudio.com/items?itemName=analysis-services.TMDL)
+*Extension #40 of 338*
 
 Language support for the Tabular Model Definition Language (TMDL).
 
@@ -1899,8 +1973,80 @@ All Platforms
 
 ---
 
-### 39. [Resharper 9 Keybindings](https://marketplace.visualstudio.com/items?itemName=ms-vscode.resharper9-keybindings)
-*Extension #39 of 336*
+### 41. [DevSkim](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #41 of 338*
+
+DevSkim Security Analyzer Plugin for IDEs. Find security mistakes as code is authored, and fix them with a mouse click.
+
+**Details:**
+
+- **Extension ID:** `MS-CST-E.vscode-devskim`
+- **Version:** 1.0.68
+- **Installs:** 74K
+- **Rating:** ⭐ 5/5 (3 ratings)
+- **Published:** 2017-03-13
+- **Last Updated:** 2025-11-19
+- **VS Code Engine:** ^1.63.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/devskim.git)
+- 🐛 [Issues](https://github.com/Microsoft/DevSkim/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/DevSkim#readme)
+
+**Marketplace Categories:**
+
+Linters
+
+**Tags:**
+
+bat, c, clojure, coffeescript, cpp, csharp, fsharp, go, groovy, jade, java, javascript, javascriptreact, json, lua, objective-c, perl, perl6, php, plaintext, powershell, python, r, ruby, rust, Security, shellscript, sql, swift, typescript, typescriptreact, vb, xml, yaml
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 42. [DevSkim](https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #42 of 338*
+
+DevSkim Security Analyzer Plugin for IDEs. Find security mistakes as code is authored, and fix them with a mouse click.
+
+**Details:**
+
+- **Extension ID:** `MS-CST-E.vscode-devskim`
+- **Version:** 1.0.68
+- **Installs:** 74K
+- **Rating:** ⭐ 5/5 (3 ratings)
+- **Published:** 2017-03-13
+- **Last Updated:** 2025-11-19
+- **VS Code Engine:** ^1.63.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=MS-CST-E.vscode-devskim
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/devskim.git)
+- 🐛 [Issues](https://github.com/Microsoft/DevSkim/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/DevSkim#readme)
+
+**Marketplace Categories:**
+
+Linters
+
+**Tags:**
+
+bat, c, clojure, coffeescript, cpp, csharp, fsharp, go, groovy, jade, java, javascript, javascriptreact, json, lua, objective-c, perl, perl6, php, plaintext, powershell, python, r, ruby, rust, Security, shellscript, sql, swift, typescript, typescriptreact, vb, xml, yaml
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 43. [Resharper 9 Keybindings](https://marketplace.visualstudio.com/items?itemName=ms-vscode.resharper9-keybindings)
+*Extension #43 of 338*
 
 Port of Resharper 9 Keybindings
 
@@ -1934,8 +2080,8 @@ All Platforms
 
 ---
 
-### 40. [Adaptive Card Previewer](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-adaptive-cards)
-*Extension #40 of 336*
+### 44. [Adaptive Card Previewer](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-adaptive-cards)
+*Extension #44 of 338*
 
 A VS Code extension to preview adaptive cards for Microsoft 365 app
 
@@ -1969,8 +2115,8 @@ All Platforms
 
 ---
 
-### 41. [anycode-c-sharp](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-c-sharp)
-*Extension #41 of 336*
+### 45. [anycode-c-sharp](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-c-sharp)
+*Extension #45 of 338*
 
 C# for Anycode
 
@@ -2004,8 +2150,8 @@ All Platforms
 
 ---
 
-### 42. [Semantic Kernel Tools](https://marketplace.visualstudio.com/items?itemName=ms-semantic-kernel.semantic-kernel)
-*Extension #42 of 336*
+### 46. [Semantic Kernel Tools](https://marketplace.visualstudio.com/items?itemName=ms-semantic-kernel.semantic-kernel)
+*Extension #46 of 338*
 
 AI Tools for Semantic Kernel
 
@@ -2040,8 +2186,8 @@ All Platforms
 
 ---
 
-### 43. [Power Query SDK](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery-sdk)
-*Extension #43 of 336*
+### 47. [Power Query SDK](https://marketplace.visualstudio.com/items?itemName=PowerQuery.vscode-powerquery-sdk)
+*Extension #47 of 338*
 
 Power Query Connector SDK
 
@@ -2076,34 +2222,35 @@ Windows x64, Windows ARM64
 
 ---
 
-### 44. [anycode-php](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-php)
-*Extension #44 of 336*
+### 48. [Aspire](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode)
+*Extension #48 of 338*
 
-PHP for Anycode
+Official Aspire extension for Visual Studio Code
 
 **Details:**
 
-- **Extension ID:** `ms-vscode.anycode-php`
-- **Version:** 0.0.8
+- **Extension ID:** `microsoft-aspire.aspire-vscode`
+- **Version:** 1.26.0
 - **Installs:** 56K
-- **Published:** 2022-03-15
-- **Last Updated:** 2025-03-28
-- **VS Code Engine:** ^1.67.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-php
+- **Rating:** ⭐ 4.8/5 (5 ratings)
+- **Published:** 2025-09-25
+- **Last Updated:** 2026-11-17
+- **VS Code Engine:** ^1.98.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode
 
 **Resources:**
 
-- 📦 [Repository](https://github.com/microsoft/vscode-anycode.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-anycode/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-anycode#readme)
+- 📦 [Repository](https://github.com/microsoft/aspire.git)
+- 🐛 [Issues](https://github.com/microsoft/aspire/issues)
+- 🏠 [Homepage](https://github.com/microsoft/aspire#readme)
 
 **Marketplace Categories:**
 
-Programming Languages
+Programming Languages, Debuggers
 
 **Tags:**
 
-__web_extension, php
+apphost, aspire, debuggers, distributed, dotnet, json, language-model-tools, orchestrator, tools, typescript
 
 **Works With:**
 
@@ -2111,8 +2258,44 @@ All Platforms
 
 ---
 
-### 45. [SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)
-*Extension #45 of 336*
+### 49. [Aspire](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode)
+*Extension #49 of 338*
+
+Official Aspire extension for Visual Studio Code
+
+**Details:**
+
+- **Extension ID:** `microsoft-aspire.aspire-vscode`
+- **Version:** 1.26.0
+- **Installs:** 56K
+- **Rating:** ⭐ 4.8/5 (5 ratings)
+- **Published:** 2025-09-25
+- **Last Updated:** 2026-11-17
+- **VS Code Engine:** ^1.98.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/aspire.git)
+- 🐛 [Issues](https://github.com/microsoft/aspire/issues)
+- 🏠 [Homepage](https://github.com/microsoft/aspire#readme)
+
+**Marketplace Categories:**
+
+Programming Languages, Debuggers
+
+**Tags:**
+
+apphost, aspire, debuggers, distributed, dotnet, json, language-model-tools, orchestrator, tools, typescript
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 50. [SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)
+*Extension #50 of 338*
 
 Author, monitor and run your Cosmos jobs both locally and on cluster
 
@@ -2147,8 +2330,8 @@ All Platforms
 
 ---
 
-### 46. [SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)
-*Extension #46 of 336*
+### 51. [SCOPE Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-ssdevteam.scope-vscode-ext)
+*Extension #51 of 338*
 
 Author, monitor and run your Cosmos jobs both locally and on cluster
 
@@ -2183,8 +2366,8 @@ All Platforms
 
 ---
 
-### 47. [Microsoft Fabric MCP Server](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server)
-*Extension #47 of 336*
+### 52. [Microsoft Fabric MCP Server](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-mcp-server)
+*Extension #52 of 338*
 
 Provides Model Context Protocol (MCP) integration and tooling for Fabric in Visual Studio Code.
 
@@ -2219,8 +2402,8 @@ Linux x64, macOS Apple Silicon, Linux ARM64, Windows x64, macOS Intel, Windows A
 
 ---
 
-### 48. [anycode-go](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-go)
-*Extension #48 of 336*
+### 53. [anycode-go](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-go)
+*Extension #53 of 338*
 
 Go for Anycode
 
@@ -2254,8 +2437,8 @@ All Platforms
 
 ---
 
-### 49. [Terraform AzApi Provider](https://marketplace.visualstudio.com/items?itemName=azapi-vscode.azapi)
-*Extension #49 of 336*
+### 54. [Terraform AzApi Provider](https://marketplace.visualstudio.com/items?itemName=azapi-vscode.azapi)
+*Extension #54 of 338*
 
 Terraform AzApi Provider language support for Visual Studio Code
 
@@ -2290,8 +2473,8 @@ Linux ARM64, Linux x64, Linux ARM, Windows x64, Windows ARM64, macOS Intel, macO
 
 ---
 
-### 50. [GN Language Server](https://marketplace.visualstudio.com/items?itemName=msedge-dev.gnls)
-*Extension #50 of 336*
+### 55. [GN Language Server](https://marketplace.visualstudio.com/items?itemName=msedge-dev.gnls)
+*Extension #55 of 338*
 
 Code IntelliSense for GN build system.
 
@@ -2326,8 +2509,8 @@ All Platforms
 
 ---
 
-### 51. [Security IntelliSense](https://marketplace.visualstudio.com/items?itemName=azsdktm.SecurityIntelliSense)
-*Extension #51 of 336*
+### 56. [Security IntelliSense](https://marketplace.visualstudio.com/items?itemName=azsdktm.SecurityIntelliSense)
+*Extension #56 of 338*
 
 Provides quick and inline security suggestion and fixes for C# and XML source code
 
@@ -2355,8 +2538,8 @@ All Platforms
 
 ---
 
-### 52. [VS Code Commander](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-commander)
-*Extension #52 of 336*
+### 57. [VS Code Commander](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-commander)
+*Extension #57 of 338*
 
 Enables users to configure VS Code using chat. The extension allows to search for settings and commands and reason about them. The settings values can easily be updated and commands can be run.
 
@@ -2391,8 +2574,8 @@ All Platforms
 
 ---
 
-### 53. [Mock Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.mock-debug)
-*Extension #53 of 336*
+### 58. [Mock Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.mock-debug)
+*Extension #58 of 338*
 
 Starter extension for developing debug adapters for VS Code.
 
@@ -2426,8 +2609,8 @@ All Platforms
 
 ---
 
-### 54. [DTDL](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-dtdl)
-*Extension #54 of 336*
+### 59. [DTDL](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-dtdl)
+*Extension #59 of 338*
 
 This extension provides syntax highlighting to read and edit JSON documents using the Digital Twins Definition Language
 
@@ -2462,8 +2645,8 @@ All Platforms
 
 ---
 
-### 55. [Dev Box](https://marketplace.visualstudio.com/items?itemName=DevCenter.ms-devbox)
-*Extension #55 of 336*
+### 60. [Dev Box](https://marketplace.visualstudio.com/items?itemName=DevCenter.ms-devbox)
+*Extension #60 of 338*
 
 An extension for connecting to your Dev Box and creating customization files.
 
@@ -2492,8 +2675,8 @@ All Platforms
 
 ---
 
-### 56. [Microsoft MakeCode Arcade](https://marketplace.visualstudio.com/items?itemName=ms-edu.pxt-vscode-web)
-*Extension #56 of 336*
+### 61. [Microsoft MakeCode Arcade](https://marketplace.visualstudio.com/items?itemName=ms-edu.pxt-vscode-web)
+*Extension #61 of 338*
 
 Make games and learn code. Create retro arcade style video games, art, and music inside VS Code.
 
@@ -2528,40 +2711,8 @@ All Platforms
 
 ---
 
-### 57. [SharePoint Embedded](https://marketplace.visualstudio.com/items?itemName=SharepointEmbedded.ms-sharepoint-embedded-vscode-extension)
-*Extension #57 of 336*
-
-Build SharePoint Embedded apps
-
-**Details:**
-
-- **Extension ID:** `SharepointEmbedded.ms-sharepoint-embedded-vscode-extension`
-- **Version:** 1.0.10
-- **Installs:** 18K
-- **Rating:** ⭐ 5/5 (2 ratings)
-- **Published:** 2024-01-12
-- **Last Updated:** 2026-12-19
-- **VS Code Engine:** ^1.101.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=SharepointEmbedded.ms-sharepoint-embedded-vscode-extension
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension.git)
-- 🐛 [Issues](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension/issues)
-- 🏠 [Homepage](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension#readme)
-
-**Marketplace Categories:**
-
-Snippets, Extension Packs, Azure
-
-**Works With:**
-
-All Platforms
-
----
-
-### 58. [Extension Manifest Editor](https://marketplace.visualstudio.com/items?itemName=ms-devlabs.extension-manifest-editor)
-*Extension #58 of 336*
+### 62. [Extension Manifest Editor](https://marketplace.visualstudio.com/items?itemName=ms-devlabs.extension-manifest-editor)
+*Extension #62 of 338*
 
 Preview how your extension appears on the Marketplace.
 
@@ -2595,8 +2746,8 @@ All Platforms
 
 ---
 
-### 59. [Fabric User data functions](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-functions)
-*Extension #59 of 336*
+### 63. [Fabric User data functions](https://marketplace.visualstudio.com/items?itemName=fabric.vscode-fabric-functions)
+*Extension #63 of 338*
 
 View, manage, and develop your Microsoft Fabric items directly in VS Code.
 
@@ -2631,19 +2782,19 @@ All Platforms
 
 ---
 
-### 60. [DebugMCP — Agentic Debugging for VS Code, Cursor & More](https://marketplace.visualstudio.com/items?itemName=ozzafar.debugmcpextension)
-*Extension #60 of 336*
+### 64. [DebugMCP — Agentic Debugging for VS Code, Cursor & More](https://marketplace.visualstudio.com/items?itemName=ozzafar.debugmcpextension)
+*Extension #64 of 338*
 
 Your AI agent debugs for you — right inside VS Code, Cursor & other VS Code-based editors. Let Copilot, Cline, Cursor, Codex & any MCP agent set breakpoints, step through code, and inspect variables live instead of guessing from logs.
 
 **Details:**
 
 - **Extension ID:** `ozzafar.debugmcpextension`
-- **Version:** 2.4.4
+- **Version:** 2.4.5
 - **Installs:** 10K
 - **Rating:** ⭐ 5/5 (5 ratings)
 - **Published:** 2025-11-05
-- **Last Updated:** 2026-10-25
+- **Last Updated:** 2026-12-31
 - **VS Code Engine:** ^1.104.0
 - **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ozzafar.debugmcpextension
 
@@ -2667,8 +2818,8 @@ All Platforms
 
 ---
 
-### 61. [MSSQL Database Management Keymap](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql-database-management-keymap) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #61 of 336*
+### 65. [MSSQL Database Management Keymap](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql-database-management-keymap) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #65 of 338*
 
 Provides MSSQL database management-oriented default keybindings for the SQL Server (mssql) extension
 
@@ -2703,8 +2854,8 @@ All Platforms
 
 ---
 
-### 62. [POML](https://marketplace.visualstudio.com/items?itemName=poml-team.poml)
-*Extension #62 of 336*
+### 66. [POML](https://marketplace.visualstudio.com/items?itemName=poml-team.poml)
+*Extension #66 of 338*
 
 Prompt Orchestration Markup Language
 
@@ -2739,8 +2890,8 @@ Windows x64, Linux x64, macOS Apple Silicon, macOS Intel, Linux ARM64
 
 ---
 
-### 63. [TS/JS Relative File Path Support](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-file-path-support)
-*Extension #63 of 336*
+### 67. [TS/JS Relative File Path Support](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-file-path-support)
+*Extension #67 of 338*
 
 Provides support for relative file paths in TypeScript and JavaScript. This includes auto-complete, go to definition, rename and inlining/extraction.
 
@@ -2774,8 +2925,8 @@ All Platforms
 
 ---
 
-### 64. [Power Platform Tools [PREVIEW]](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode-preview)
-*Extension #64 of 336*
+### 68. [Power Platform Tools [PREVIEW]](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode-preview)
+*Extension #68 of 338*
 
 Tooling to create Power Platform solutions & packages, manage Power Platform environments and edit Power Apps Portals
 
@@ -2809,8 +2960,8 @@ All Platforms
 
 ---
 
-### 65. [Akusto Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.kusto-client) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #65 of 336*
+### 69. [Akusto Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.kusto-client) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #69 of 338*
 
 A Kusto explorer with Akusto syntax support and deep AI integration. Offers a rich experience for running Kusto queries, exploring results and maintaining Akusto definitions in separate files.
 
@@ -2845,8 +2996,8 @@ All Platforms
 
 ---
 
-### 66. [Browse Published Extensions](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-marketplace-extension-browser)
-*Extension #66 of 336*
+### 70. [Browse Published Extensions](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-marketplace-extension-browser)
+*Extension #70 of 338*
 
 Browse the content of extensions published in the VS Code Marketplace
 
@@ -2880,8 +3031,8 @@ All Platforms
 
 ---
 
-### 67. [VS Code Diagnostic Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-diagnostic-tools)
-*Extension #67 of 336*
+### 71. [VS Code Diagnostic Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-diagnostic-tools)
+*Extension #71 of 338*
 
 A collection of tools designed to aid debugging and developing VS Code
 
@@ -2916,8 +3067,8 @@ All Platforms
 
 ---
 
-### 68. [Mezzurite](https://marketplace.visualstudio.com/items?itemName=mezzurite-devs.mezzurite)
-*Extension #68 of 336*
+### 72. [Mezzurite](https://marketplace.visualstudio.com/items?itemName=mezzurite-devs.mezzurite)
+*Extension #72 of 338*
 
 Instrument your application with Mezzurite SDK quickly and easily with this extension.
 
@@ -2951,8 +3102,8 @@ All Platforms
 
 ---
 
-### 69. [TS/JS VS Code Customized Language Service](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-customized-language-service)
-*Extension #69 of 336*
+### 73. [TS/JS VS Code Customized Language Service](https://marketplace.visualstudio.com/items?itemName=ms-vscode.ts-customized-language-service)
+*Extension #73 of 338*
 
 Customized features/improvements/fixes.
 
@@ -2987,8 +3138,8 @@ All Platforms
 
 ---
 
-### 70. [Claude Agent SDK](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-claude-sdk) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #70 of 336*
+### 74. [Claude Agent SDK](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-claude-sdk) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #74 of 338*
 
 Exports the claude-agent-sdk npm package for consumption by other VS Code extensions.
 
@@ -3016,8 +3167,8 @@ macOS Intel, macOS Apple Silicon, Linux x64, Windows ARM64, Windows x64, Alpine 
 
 ---
 
-### 71. [PSRule](https://marketplace.visualstudio.com/items?itemName=ps-rule.vscode-ps-rule)
-*Extension #71 of 336*
+### 75. [PSRule](https://marketplace.visualstudio.com/items?itemName=ps-rule.vscode-ps-rule)
+*Extension #75 of 338*
 
 Validate infrastructure as code (IaC) and DevOps repositories using PSRule.
 
@@ -3051,8 +3202,8 @@ All Platforms
 
 ---
 
-### 72. [Atlas Design System Tools](https://marketplace.visualstudio.com/items?itemName=docsmsft.atlas-design-system-tools)
-*Extension #72 of 336*
+### 76. [Atlas Design System Tools](https://marketplace.visualstudio.com/items?itemName=docsmsft.atlas-design-system-tools)
+*Extension #76 of 338*
 
 VSCode tooling for using the Atlas Design System.
 
@@ -3082,8 +3233,8 @@ All Platforms
 
 ---
 
-### 73. [dbgjs](https://marketplace.visualstudio.com/items?itemName=ms-vscode.dbgjs) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #73 of 336*
+### 77. [dbgjs](https://marketplace.visualstudio.com/items?itemName=ms-vscode.dbgjs) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #77 of 338*
 
 JavaScript and TypeScript debugging tools for terminals and coding agents.
 
@@ -3117,8 +3268,8 @@ Windows ARM64, Linux ARM64, Linux x64, Windows x64, macOS Apple Silicon
 
 ---
 
-### 74. [Touch Adaptation Kit Editor](https://marketplace.visualstudio.com/items?itemName=xbox-tools.vscode-xbox-input-editor-extension)
-*Extension #74 of 336*
+### 78. [Touch Adaptation Kit Editor](https://marketplace.visualstudio.com/items?itemName=xbox-tools.vscode-xbox-input-editor-extension)
+*Extension #78 of 338*
 
 Create and edit Touch Adaptation Kit bundles and layouts.
 
@@ -3150,8 +3301,8 @@ All Platforms
 
 ---
 
-### 75. [Chartifact](https://marketplace.visualstudio.com/items?itemName=msrvida.chartifact)
-*Extension #75 of 336*
+### 79. [Chartifact](https://marketplace.visualstudio.com/items?itemName=msrvida.chartifact)
+*Extension #79 of 338*
 
 Declarative, interactive data documents
 
@@ -3185,8 +3336,8 @@ All Platforms
 
 ---
 
-### 76. [VS Code Code Review](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-eng-codereview) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #76 of 336*
+### 80. [VS Code Code Review](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-eng-codereview) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #80 of 338*
 
 View the Slack code review channel messages directly in VS Code
 
@@ -3216,8 +3367,8 @@ All Platforms
 
 ---
 
-### 77. [Kanagawa Language Support](https://marketplace.visualstudio.com/items?itemName=microsoft-kanagawa.kanagawalang)
-*Extension #77 of 336*
+### 81. [Kanagawa Language Support](https://marketplace.visualstudio.com/items?itemName=microsoft-kanagawa.kanagawalang)
+*Extension #81 of 338*
 
 Syntax highlighting for the Kanagawa hardware description language
 
@@ -3252,8 +3403,8 @@ All Platforms
 
 ---
 
-### 78. [VS Code Team Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-team-tools) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #78 of 336*
+### 82. [VS Code Team Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-team-tools) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #82 of 338*
 
 Tools for the VS Code team.
 
@@ -3282,8 +3433,8 @@ All Platforms
 
 ---
 
-### 79. [JS/TS Chat Features](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.jsts-chat-features) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #79 of 336*
+### 83. [JS/TS Chat Features](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.jsts-chat-features) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #83 of 338*
 
 Provides extensions to VS Family to improve the Copilot experience in JavaScript and TypeScript contexts
 
@@ -3317,14 +3468,14 @@ All Platforms
 
 ## Azure & Cloud Services
 
-**Category Stats:** 63 extensions | Total Installs: 161.49M | Avg Rating: 3.9⭐
+**Category Stats:** 59 extensions | Total Installs: 159.05M | Avg Rating: 3.9⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
-*Extension #80 of 336*
+*Extension #84 of 338*
 
 Makes it easy to create, manage, and debug containerized applications.
 
@@ -3332,7 +3483,7 @@ Makes it easy to create, manage, and debug containerized applications.
 
 - **Extension ID:** `ms-azuretools.vscode-docker`
 - **Version:** 2.0.0
-- **Installs:** 53.67M
+- **Installs:** 53.68M
 - **Rating:** ⭐ 4.5/5 (107 ratings)
 - **Published:** 2015-11-13
 - **Last Updated:** 2025-05-28
@@ -3360,7 +3511,7 @@ All Platforms
 ---
 
 ### 2. [Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)
-*Extension #81 of 336*
+*Extension #85 of 338*
 
 Makes it easy to create, manage, and debug containerized applications.
 
@@ -3368,7 +3519,7 @@ Makes it easy to create, manage, and debug containerized applications.
 
 - **Extension ID:** `ms-azuretools.vscode-containers`
 - **Version:** 2.5.3
-- **Installs:** 20.8M
+- **Installs:** 20.81M
 - **Rating:** ⭐ 3.9/5 (21 ratings)
 - **Published:** 2025-04-21
 - **Last Updated:** 2026-10-19
@@ -3396,7 +3547,7 @@ All Platforms
 ---
 
 ### 3. [SQL Server (mssql)](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql)
-*Extension #82 of 336*
+*Extension #86 of 338*
 
 Design and optimize schemas for SQL Server, Azure SQL, and SQL Database in Fabric using a modern, lightweight extension built for developers
 
@@ -3432,7 +3583,7 @@ All Platforms
 ---
 
 ### 4. [Azure Account](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-account)
-*Extension #83 of 336*
+*Extension #87 of 338*
 
 A common Sign In and Subscription management extension for VS Code.
 
@@ -3468,7 +3619,7 @@ All Platforms
 ---
 
 ### 5. [Azure Resources](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureresourcegroups)
-*Extension #84 of 336*
+*Extension #88 of 338*
 
 An extension for viewing and managing Azure resources.
 
@@ -3504,7 +3655,7 @@ Web
 ---
 
 ### 6. [Azure Functions](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions)
-*Extension #85 of 336*
+*Extension #89 of 338*
 
 An Azure Functions extension for Visual Studio Code.
 
@@ -3540,7 +3691,7 @@ All Platforms
 ---
 
 ### 7. [Azure Repos](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-repos)
-*Extension #86 of 336*
+*Extension #90 of 338*
 
 Remotely browse and edit any Azure Repos
 
@@ -3576,7 +3727,7 @@ All Platforms
 ---
 
 ### 8. [SQL Bindings](https://marketplace.visualstudio.com/items?itemName=ms-mssql.sql-bindings-vscode)
-*Extension #87 of 336*
+*Extension #91 of 338*
 
 Enables users to develop and publish Azure Functions with Azure SQL bindings
 
@@ -3612,7 +3763,7 @@ All Platforms
 ---
 
 ### 9. [Azure Cosmos DB](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb)
-*Extension #88 of 336*
+*Extension #92 of 338*
 
 Connect Azure CosmosDB databases in Azure, inspect and edit your data and run powerful queries with the visual query editor.
 
@@ -3648,7 +3799,7 @@ All Platforms
 ---
 
 ### 10. [Azure App Service](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice)
-*Extension #89 of 336*
+*Extension #93 of 338*
 
 An Azure App Service management extension for Visual Studio Code.
 
@@ -3684,7 +3835,7 @@ All Platforms
 ---
 
 ### 11. [Azure Storage](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestorage)
-*Extension #90 of 336*
+*Extension #94 of 338*
 
 Manage your Azure Storage accounts including Blob Containers, File Shares, Tables and Queues
 
@@ -3720,7 +3871,7 @@ All Platforms
 ---
 
 ### 12. [Azure CLI Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azurecli)
-*Extension #91 of 336*
+*Extension #95 of 338*
 
 Tools for developing and running commands of the Azure CLI.
 
@@ -3756,7 +3907,7 @@ All Platforms
 ---
 
 ### 13. [Azure Virtual Machines](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurevirtualmachines)
-*Extension #92 of 336*
+*Extension #96 of 338*
 
 An Azure Virtual Machines extension for Visual Studio Code.
 
@@ -3792,7 +3943,7 @@ All Platforms
 ---
 
 ### 14. [Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack)
-*Extension #93 of 336*
+*Extension #97 of 338*
 
 Build, deploy, and manage Azure applications with support from Copilot all without leaving VS Code.
 
@@ -3827,44 +3978,8 @@ All Platforms
 
 ---
 
-### 15. [Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack)
-*Extension #94 of 336*
-
-Build, deploy, and manage Azure applications with support from Copilot all without leaving VS Code.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.vscode-node-azure-pack`
-- **Version:** 1.8.2
-- **Installs:** 2.51M
-- **Rating:** ⭐ 2.9/5 (19 ratings)
-- **Published:** 2017-11-03
-- **Last Updated:** 2026-05-07
-- **VS Code Engine:** ^1.92.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-node-azure-pack.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-node-azure-pack/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-node-azure-pack)
-
-**Marketplace Categories:**
-
-Extension Packs, Azure
-
-**Tags:**
-
-__web_extension, azure, cloud, hosting
-
-**Works With:**
-
-All Platforms
-
----
-
-### 16. [GitHub Copilot for Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-github-copilot)
-*Extension #95 of 336*
+### 15. [GitHub Copilot for Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-github-copilot)
+*Extension #98 of 338*
 
 GitHub Copilot for Azure streamlines Azure development with specialized agents, skills, prompts, and tools in Visual Studio Code.
 
@@ -3899,8 +4014,8 @@ Windows x64, Linux ARM64, Linux x64, Windows ARM64, macOS Apple Silicon, macOS I
 
 ---
 
-### 17. [Azure Developer CLI](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-dev)
-*Extension #96 of 336*
+### 16. [Azure Developer CLI](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-dev)
+*Extension #99 of 338*
 
 Makes it easy to run, provision, and deploy Azure applications using the Azure Developer CLI
 
@@ -3935,8 +4050,42 @@ All Platforms
 
 ---
 
+### 17. [GitHub Copilot modernization](https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure)
+*Extension #100 of 338*
+
+Upgrade and migrate your applications to Azure
+
+**Details:**
+
+- **Extension ID:** `vscjava.migrate-java-to-azure`
+- **Version:** 1.25.26120701
+- **Installs:** 2.02M
+- **Rating:** ⭐ 1.9/5 (37 ratings)
+- **Published:** 2025-05-09
+- **Last Updated:** 2026-12-07
+- **VS Code Engine:** ^1.113.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure
+
+**Resources:**
+
+- 💬 [Support](https://aka.ms/ghcp-appmod/feedback)
+
+**Marketplace Categories:**
+
+AI, Chat
+
+**Tags:**
+
+csharp, java, language-model-tools, python, tools, typescript
+
+**Works With:**
+
+macOS Apple Silicon, Windows x64, macOS Intel, Linux x64, Windows ARM64, Linux ARM64
+
+---
+
 ### 18. [Azure Container Apps](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurecontainerapps)
-*Extension #97 of 336*
+*Extension #101 of 338*
 
 An Azure Container Apps extension for Visual Studio Code.
 
@@ -3970,42 +4119,8 @@ All Platforms
 
 ---
 
-### 19. [GitHub Copilot modernization](https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure)
-*Extension #98 of 336*
-
-Upgrade and migrate your applications to Azure
-
-**Details:**
-
-- **Extension ID:** `vscjava.migrate-java-to-azure`
-- **Version:** 1.25.26120701
-- **Installs:** 2.02M
-- **Rating:** ⭐ 1.9/5 (37 ratings)
-- **Published:** 2025-05-09
-- **Last Updated:** 2026-12-07
-- **VS Code Engine:** ^1.113.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure
-
-**Resources:**
-
-- 💬 [Support](https://aka.ms/ghcp-appmod/feedback)
-
-**Marketplace Categories:**
-
-AI, Chat
-
-**Tags:**
-
-csharp, java, language-model-tools, python, tools, typescript
-
-**Works With:**
-
-macOS Apple Silicon, Windows x64, macOS Intel, Linux x64, Windows ARM64, Linux ARM64
-
----
-
-### 20. [Azure MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server)
-*Extension #99 of 336*
+### 19. [Azure MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server)
+*Extension #102 of 338*
 
 Provides Model Context Protocol (MCP) integration and tooling for Azure in Visual Studio Code.
 
@@ -4013,7 +4128,7 @@ Provides Model Context Protocol (MCP) integration and tooling for Azure in Visua
 
 - **Extension ID:** `ms-azuretools.vscode-azure-mcp-server`
 - **Version:** 4.0.14
-- **Installs:** 1.86M
+- **Installs:** 1.87M
 - **Rating:** ⭐ 4/5 (8 ratings)
 - **Published:** 2025-07-24
 - **Last Updated:** 2026-12-17
@@ -4040,8 +4155,8 @@ Windows ARM64, Linux x64, macOS Apple Silicon, Windows x64, macOS Intel, Linux A
 
 ---
 
-### 21. [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)
-*Extension #100 of 336*
+### 20. [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)
+*Extension #103 of 338*
 
 Bicep language support for Visual Studio Code
 
@@ -4076,8 +4191,8 @@ All Platforms
 
 ---
 
-### 22. [Azure Pipelines](https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines)
-*Extension #101 of 336*
+### 21. [Azure Pipelines](https://marketplace.visualstudio.com/items?itemName=ms-azure-devops.azure-pipelines)
+*Extension #104 of 338*
 
 Syntax highlighting, IntelliSense, and more for Azure Pipelines YAML
 
@@ -4112,8 +4227,8 @@ All Platforms
 
 ---
 
-### 23. [Azure Resource Manager (ARM) Tools](https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools)
-*Extension #102 of 336*
+### 22. [Azure Resource Manager (ARM) Tools](https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools)
+*Extension #105 of 338*
 
 Language server, editing tools and snippets for Azure Resource Manager (ARM) template files.
 
@@ -4148,8 +4263,8 @@ All Platforms
 
 ---
 
-### 24. [Microsoft Terraform](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform)
-*Extension #103 of 336*
+### 23. [Microsoft Terraform](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureterraform)
+*Extension #106 of 338*
 
 VS Code extension for developing with Terraform on Azure
 
@@ -4184,8 +4299,8 @@ macOS Apple Silicon, Linux x64, Windows ARM64, Linux ARM64, Windows x64, Linux A
 
 ---
 
-### 25. [Azurite](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite)
-*Extension #104 of 336*
+### 24. [Azurite](https://marketplace.visualstudio.com/items?itemName=Azurite.azurite)
+*Extension #107 of 338*
 
 An open source Azure Storage API compatible server
 
@@ -4220,8 +4335,8 @@ All Platforms
 
 ---
 
-### 26. [Azure IoT Hub](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit)
-*Extension #105 of 336*
+### 25. [Azure IoT Hub](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit)
+*Extension #108 of 338*
 
 Interact with Azure IoT Hub, IoT Device Management, IoT Edge Management, IoT Hub Device Simulation, IoT Hub Code Generation and IoT Hub Device Provisioning Service (DPS).
 
@@ -4256,8 +4371,8 @@ All Platforms
 
 ---
 
-### 27. [Azure Data Lake Tools](https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext)
-*Extension #106 of 336*
+### 26. [Azure Data Lake Tools](https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext)
+*Extension #109 of 338*
 
 ADL - USQL Language Support
 
@@ -4265,7 +4380,7 @@ ADL - USQL Language Support
 
 - **Extension ID:** `usqlextpublisher.usql-vscode-ext`
 - **Version:** 0.2.16
-- **Installs:** 312K
+- **Installs:** 313K
 - **Rating:** ⭐ 2.3/5 (3 ratings)
 - **Published:** 2017-03-01
 - **Last Updated:** 2023-10-12
@@ -4293,8 +4408,8 @@ All Platforms
 
 ---
 
-### 28. [Azure Devops Codespaces Authentication](https://marketplace.visualstudio.com/items?itemName=ms-codespaces-tools.ado-codespaces-auth)
-*Extension #107 of 336*
+### 27. [Azure Devops Codespaces Authentication](https://marketplace.visualstudio.com/items?itemName=ms-codespaces-tools.ado-codespaces-auth)
+*Extension #110 of 338*
 
 Seamless authentication to Azure Devops in GitHub Codespaces
 
@@ -4324,8 +4439,8 @@ All Platforms
 
 ---
 
-### 29. [Azure API Management](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-apimanagement)
-*Extension #108 of 336*
+### 28. [Azure API Management](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-apimanagement)
+*Extension #111 of 338*
 
 An Azure API Management extension for Visual Studio Code.
 
@@ -4360,8 +4475,8 @@ All Platforms
 
 ---
 
-### 30. [Azure IoT Edge](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-edge)
-*Extension #109 of 336*
+### 29. [Azure IoT Edge](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-edge)
+*Extension #112 of 338*
 
 This extension is now in maintenance mode. See announcement https://github.com/microsoft/vscode-azure-iot-edge/issues/639#issue-1359146049 and latest documentation here: https://learn.microsoft.com/en-us/azure/iot-edge/how-to-vs-code-develop-module.
 
@@ -4396,8 +4511,8 @@ All Platforms
 
 ---
 
-### 31. [Azure Logic Apps (Consumption)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-logicapps)
-*Extension #110 of 336*
+### 30. [Azure Logic Apps (Consumption)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-logicapps)
+*Extension #113 of 338*
 
 Visual Studio Code extension for Azure Logic Apps (Consumption)
 
@@ -4432,8 +4547,8 @@ All Platforms
 
 ---
 
-### 32. [vscode-dev-azurecloudshell-helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper)
-*Extension #111 of 336*
+### 31. [vscode-dev-azurecloudshell-helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell-helper)
+*Extension #114 of 338*
 
 **Details:**
 
@@ -4461,8 +4576,8 @@ All Platforms
 
 ---
 
-### 33. [Azure PowerShell Tools](https://marketplace.visualstudio.com/items?itemName=azps-tools.azps-tools)
-*Extension #112 of 336*
+### 32. [Azure PowerShell Tools](https://marketplace.visualstudio.com/items?itemName=azps-tools.azps-tools)
+*Extension #115 of 338*
 
 (preview) Automate the migration of Azure PowerShell scripts and modules from AzureRM to the Az PowerShell module.
 
@@ -4497,8 +4612,8 @@ All Platforms
 
 ---
 
-### 34. [Azure Logic Apps (Standard)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps)
-*Extension #113 of 336*
+### 33. [Azure Logic Apps (Standard)](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurelogicapps)
+*Extension #116 of 338*
 
 Visual Studio Code extension for Azure Logic Apps (Standard)
 
@@ -4533,8 +4648,44 @@ All Platforms
 
 ---
 
+### 34. [Azure Automation](https://marketplace.visualstudio.com/items?itemName=azure-automation.vscode-azureautomation)
+*Extension #117 of 338*
+
+An Azure Automation extension for Visual Studio Code
+
+**Details:**
+
+- **Extension ID:** `azure-automation.vscode-azureautomation`
+- **Version:** 1.2.5
+- **Installs:** 112K
+- **Rating:** ⭐ 3.2/5 (13 ratings)
+- **Published:** 2022-10-04
+- **Last Updated:** 2024-07-08
+- **VS Code Engine:** ^1.71.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=azure-automation.vscode-azureautomation
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/vscode-azureAutomation.git)
+- 🐛 [Issues](https://github.com/microsoft/vscode-azureAutomation/issues)
+- 🏠 [Homepage](https://github.com/microsoft/vscode-azureAutomation#readme)
+
+**Marketplace Categories:**
+
+Azure
+
+**Tags:**
+
+automation, azure, azure automation
+
+**Works With:**
+
+All Platforms
+
+---
+
 ### 35. [Azure Policy](https://marketplace.visualstudio.com/items?itemName=AzurePolicy.azurepolicyextension)
-*Extension #114 of 336*
+*Extension #118 of 338*
 
 Azure resource, policy, and alias viewer
 
@@ -4568,7 +4719,7 @@ All Platforms
 ---
 
 ### 36. [Dapr](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dapr)
-*Extension #115 of 336*
+*Extension #119 of 338*
 
 Makes it easy to run, debug, and interact with Dapr-enabled applications.
 
@@ -4604,7 +4755,7 @@ All Platforms
 ---
 
 ### 37. [Spark & Hive Tools](https://marketplace.visualstudio.com/items?itemName=mshdinsight.azure-hdinsight)
-*Extension #116 of 336*
+*Extension #120 of 338*
 
 Spark & Hive Tools - PySpark Interactive Query, PySpark Batch, Hive Interactive Query, Hive Batch
 
@@ -4640,7 +4791,7 @@ All Platforms
 ---
 
 ### 38. [Azure Cache](https://marketplace.visualstudio.com/items?itemName=ms-azurecache.vscode-azurecache)
-*Extension #117 of 336*
+*Extension #121 of 338*
 
 Manage and browse through data in your Azure Caches.
 
@@ -4676,7 +4827,7 @@ All Platforms
 ---
 
 ### 39. [Azure Stream Analytics Tools](https://marketplace.visualstudio.com/items?itemName=ms-bigdatatools.vscode-asa)
-*Extension #118 of 336*
+*Extension #122 of 338*
 
 Author, local test and submit Azure Stream Analytics jobs.
 
@@ -4711,7 +4862,7 @@ All Platforms
 ---
 
 ### 40. [Azure Event Grid](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureeventgrid)
-*Extension #119 of 336*
+*Extension #123 of 338*
 
 An Azure Event Grid extension for Visual Studio Code.
 
@@ -4746,7 +4897,7 @@ All Platforms
 ---
 
 ### 41. [DocumentDB](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-documentdb)
-*Extension #120 of 336*
+*Extension #124 of 338*
 
 DocumentDB GUI and MongoDB GUI for Azure DocumentDB, DocumentDB and MongoDB (including Atlas): connect, query and manage your data, in the cloud or locally.
 
@@ -4781,43 +4932,8 @@ All Platforms
 
 ---
 
-### 42. [Azure Sphere](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools)
-*Extension #121 of 336*
-
-VS Code Extension for Azure Sphere
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.azure-sphere-tools`
-- **Version:** 25.2.499922
-- **Installs:** 23K
-- **Published:** 2019-12-05
-- **Last Updated:** 2025-05-01
-- **VS Code Engine:** ^1.49.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/MicrosoftDocs/azure-sphere-issues.git)
-- 🐛 [Issues](https://github.com/MicrosoftDocs/azure-sphere-issues/issues)
-- 🏠 [Homepage](https://github.com/MicrosoftDocs/azure-sphere-issues#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-debuggers, json
-
-**Works With:**
-
-All Platforms
-
----
-
-### 43. [Microsoft Entra External ID](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.ms-entra)
-*Extension #122 of 336*
+### 42. [Microsoft Entra External ID](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.ms-entra)
+*Extension #125 of 338*
 
 Kickstart identity integration for customer-facing apps, without leaving your development environment.
 
@@ -4852,78 +4968,8 @@ All Platforms
 
 ---
 
-### 44. [Azure Serverless](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureserverlesspack)
-*Extension #123 of 336*
-
-Extension pack for serverless development on Azure.
-
-**Details:**
-
-- **Extension ID:** `ms-azuretools.vscode-azureserverlesspack`
-- **Version:** 0.1.1
-- **Installs:** 21K
-- **Published:** 2020-02-10
-- **Last Updated:** 2022-10-31
-- **VS Code Engine:** ^1.42.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureserverlesspack
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-azureserverlesspack.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-azureserverlesspack/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-azureserverlesspack)
-
-**Marketplace Categories:**
-
-Extension Packs, Azure
-
-**Tags:**
-
-__web_extension, azure, node
-
-**Works With:**
-
-All Platforms
-
----
-
-### 45. [Azure API Center](https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center)
-*Extension #124 of 336*
-
-Build, discover, and consume APIs.
-
-**Details:**
-
-- **Extension ID:** `apidev.azure-api-center`
-- **Version:** 1.3.6
-- **Installs:** 21K
-- **Published:** 2024-01-23
-- **Last Updated:** 2026-11-07
-- **VS Code Engine:** ^1.99.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=apidev.azure-api-center
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-azureapicenter.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-azureapicenter/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-azureapicenter#readme)
-
-**Marketplace Categories:**
-
-Azure, AI
-
-**Tags:**
-
-AsyncAPI, GraphQL, gRPC, language-model-tools, OpenAPI, RAML, tools
-
-**Works With:**
-
-All Platforms
-
----
-
-### 46. [Azure Sphere UI](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools-ui)
-*Extension #125 of 336*
+### 43. [Azure Sphere UI](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-sphere-tools-ui)
+*Extension #126 of 338*
 
 VS Code Extension for Azure Sphere (UI component)
 
@@ -4953,8 +4999,8 @@ All Platforms
 
 ---
 
-### 47. [Azure Spring Apps](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-azurespringcloud)
-*Extension #126 of 336*
+### 44. [Azure Spring Apps](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-azurespringcloud)
+*Extension #127 of 338*
 
 An Azure Spring Apps extension for Visual Studio Code.
 
@@ -4989,8 +5035,8 @@ All Platforms
 
 ---
 
-### 48. [VS Code Azure Functions Web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-web)
-*Extension #127 of 336*
+### 45. [VS Code Azure Functions Web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-web)
+*Extension #128 of 338*
 
 A wrapper extension for the Azure Functions extension that provides a webview-based experience for creating, running, and deploying Azure Functions.
 
@@ -5019,8 +5065,8 @@ All Platforms
 
 ---
 
-### 49. [Azure Video Analyzer](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-video-analyzer)
-*Extension #128 of 336*
+### 46. [Azure Video Analyzer](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azure-video-analyzer)
+*Extension #129 of 338*
 
 Azure Video Analyzer extension for Visual Studio Code provides support by making it easy to edit and manage media topologies and live pipelines.
 
@@ -5055,8 +5101,8 @@ All Platforms
 
 ---
 
-### 50. [Azure AI Speech Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit)
-*Extension #129 of 336*
+### 47. [Azure AI Speech Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-azureaispeech.azure-ai-speech-toolkit)
+*Extension #130 of 338*
 
 Build Azure Speech empowered apps with just a few clicks
 
@@ -5087,8 +5133,8 @@ All Platforms
 
 ---
 
-### 51. [vscode-azure-functions-remote-web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-remote-web)
-*Extension #130 of 336*
+### 48. [vscode-azure-functions-remote-web](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-functions-remote-web)
+*Extension #131 of 338*
 
 **Details:**
 
@@ -5114,8 +5160,8 @@ All Platforms
 
 ---
 
-### 52. [FHIR Converter](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-health-fhir-converter)
-*Extension #131 of 336*
+### 49. [FHIR Converter](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-health-fhir-converter)
+*Extension #132 of 338*
 
 Enables the conversion of legacy formatted health data to FHIR, expanding the use cases for health data and enabling interoperability.
 
@@ -5150,8 +5196,8 @@ All Platforms
 
 ---
 
-### 53. [Tye](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-tye)
-*Extension #132 of 336*
+### 50. [Tye](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-tye)
+*Extension #133 of 338*
 
 Makes it easy to debug and interact with applications using Tye.
 
@@ -5186,8 +5232,8 @@ All Platforms
 
 ---
 
-### 54. [Azure Arc-enabled machines](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurearcenabledmachines)
-*Extension #133 of 336*
+### 51. [Azure Arc-enabled machines](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurearcenabledmachines)
+*Extension #134 of 338*
 
 An Azure Arc-enabled machines extension for Visual Studio Code.
 
@@ -5221,8 +5267,8 @@ All Platforms
 
 ---
 
-### 55. [Azure Arc](https://marketplace.visualstudio.com/items?itemName=azurearc-dev.azurearc)
-*Extension #134 of 336*
+### 52. [Azure Arc](https://marketplace.visualstudio.com/items?itemName=azurearc-dev.azurearc)
+*Extension #135 of 338*
 
 Azure Arc
 
@@ -5252,8 +5298,8 @@ All Platforms
 
 ---
 
-### 56. [Learn Cloud](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)
-*Extension #135 of 336*
+### 53. [Learn Cloud](https://marketplace.visualstudio.com/items?itemName=azurepaas-tools.vscode-learncloud)
+*Extension #136 of 338*
 
 Guiding first-time cloud users to deploy to Azure PaaS
 
@@ -5288,8 +5334,8 @@ All Platforms
 
 ---
 
-### 57. [Template MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-template-mcp-server)
-*Extension #136 of 336*
+### 54. [Template MCP Server](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-template-mcp-server)
+*Extension #137 of 338*
 
 Template project for validating the microsoft/mcp engineering system.
 
@@ -5323,8 +5369,8 @@ Windows ARM64, macOS Intel, macOS Apple Silicon, Windows x64, Linux x64, Linux A
 
 ---
 
-### 58. [Azure Web PubSub](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub)
-*Extension #137 of 336*
+### 55. [Azure Web PubSub](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub)
+*Extension #138 of 338*
 
 An Azure Web PubSub extension for Visual Studio Code.
 
@@ -5359,44 +5405,8 @@ All Platforms
 
 ---
 
-### 59. [Azure Web PubSub](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub)
-*Extension #138 of 336*
-
-An Azure Web PubSub extension for Visual Studio Code.
-
-**Details:**
-
-- **Extension ID:** `ms-azuretools.vscode-azurewebpubsub`
-- **Version:** 0.1.1
-- **Installs:** 3K
-- **Rating:** ⭐ 5/5 (2 ratings)
-- **Published:** 2024-04-26
-- **Last Updated:** 2024-06-03
-- **VS Code Engine:** ^1.76.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurewebpubsub
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Azure/azure-webpubsub.git)
-- 🐛 [Issues](https://github.com/Azure/azure-webpubsub/issues)
-- 🏠 [Homepage](https://github.com/Azure/azure-webpubsub/blob/main/tools/vscode-azurewebpubsub/README.md)
-
-**Marketplace Categories:**
-
-Azure
-
-**Tags:**
-
-Azure, cloud, microservice, Web PubSub
-
-**Works With:**
-
-All Platforms
-
----
-
-### 60. [Azure Terraform Helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azureterraform-vscode-web-opener)
-*Extension #139 of 336*
+### 56. [Azure Terraform Helper](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.azureterraform-vscode-web-opener)
+*Extension #139 of 338*
 
 **Details:**
 
@@ -5422,8 +5432,8 @@ All Platforms
 
 ---
 
-### 61. [Azure OSConfig](https://marketplace.visualstudio.com/items?itemName=edge-security.osconfig)
-*Extension #140 of 336*
+### 57. [Azure OSConfig](https://marketplace.visualstudio.com/items?itemName=edge-security.osconfig)
+*Extension #140 of 338*
 
 Rich authoring for Azure Device OS Configuration Desired Configuration (DC) documents.
 
@@ -5457,8 +5467,8 @@ All Platforms
 
 ---
 
-### 62. [VS Code for the Web - Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell)
-*Extension #141 of 336*
+### 58. [VS Code for the Web - Azure](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-dev-azurecloudshell)
+*Extension #141 of 338*
 
 **Details:**
 
@@ -5490,8 +5500,8 @@ All Platforms
 
 ---
 
-### 63. [Logic Apps Migration Agent](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.logicapps-migration-agent) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #142 of 336*
+### 59. [Logic Apps Migration Agent](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.logicapps-migration-agent) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #142 of 338*
 
 Migrate BizTalk, MuleSoft, and other integration platforms to Azure Logic Apps Standard with AI-powered agent
 
@@ -5532,14 +5542,14 @@ All Platforms
 
 ## Extension Packs
 
-**Category Stats:** 47 extensions | Total Installs: 256.94M | Avg Rating: 4.4⭐
+**Category Stats:** 46 extensions | Total Installs: 257.09M | Avg Rating: 4.4⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)
-*Extension #143 of 336*
+*Extension #143 of 338*
 
 Popular extensions for C++ development in Visual Studio Code.
 
@@ -5547,7 +5557,7 @@ Popular extensions for C++ development in Visual Studio Code.
 
 - **Extension ID:** `ms-vscode.cpptools-extension-pack`
 - **Version:** 1.5.1
-- **Installs:** 60.8M
+- **Installs:** 60.81M
 - **Rating:** ⭐ 4.6/5 (48 ratings)
 - **Published:** 2020-09-08
 - **Last Updated:** 2026-02-19
@@ -5575,7 +5585,7 @@ All Platforms
 ---
 
 ### 2. [Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hans)
-*Extension #144 of 336*
+*Extension #144 of 338*
 
 Language pack extension for Chinese (Simplified)
 
@@ -5583,7 +5593,7 @@ Language pack extension for Chinese (Simplified)
 
 - **Extension ID:** `MS-CEINTL.vscode-language-pack-zh-hans`
 - **Version:** 1.148.2026122615
-- **Installs:** 58.24M
+- **Installs:** 58.25M
 - **Rating:** ⭐ 4.8/5 (80 ratings)
 - **Published:** 2018-04-23
 - **Last Updated:** 2026-12-26
@@ -5611,7 +5621,7 @@ All Platforms
 ---
 
 ### 3. [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
-*Extension #145 of 336*
+*Extension #145 of 338*
 
 Popular extensions for Java development that provides Java IntelliSense, debugging, testing, Maven/Gradle support, project management and more
 
@@ -5619,7 +5629,7 @@ Popular extensions for Java development that provides Java IntelliSense, debuggi
 
 - **Extension ID:** `vscjava.vscode-java-pack`
 - **Version:** 0.31.2026101207
-- **Installs:** 48.37M
+- **Installs:** 48.38M
 - **Rating:** ⭐ 3.7/5 (89 ratings)
 - **Published:** 2017-09-27
 - **Last Updated:** 2026-10-12
@@ -5648,7 +5658,7 @@ All Platforms
 ---
 
 ### 4. [Japanese Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja)
-*Extension #146 of 336*
+*Extension #146 of 338*
 
 Language pack extension for Japanese
 
@@ -5656,7 +5666,7 @@ Language pack extension for Japanese
 
 - **Extension ID:** `MS-CEINTL.vscode-language-pack-ja`
 - **Version:** 1.148.2026122615
-- **Installs:** 16.26M
+- **Installs:** 16.27M
 - **Rating:** ⭐ 4.6/5 (10 ratings)
 - **Published:** 2018-05-10
 - **Last Updated:** 2026-12-26
@@ -5684,7 +5694,7 @@ All Platforms
 ---
 
 ### 5. [Spanish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-es)
-*Extension #147 of 336*
+*Extension #147 of 338*
 
 Language pack extension for Spanish
 
@@ -5720,7 +5730,7 @@ All Platforms
 ---
 
 ### 6. [Portuguese (Brazil) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR)
-*Extension #148 of 336*
+*Extension #148 of 338*
 
 Language pack extension for Portuguese (Brazil)
 
@@ -5756,7 +5766,7 @@ All Platforms
 ---
 
 ### 7. [Russian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ru)
-*Extension #149 of 336*
+*Extension #149 of 338*
 
 Language pack extension for Russian
 
@@ -5764,7 +5774,7 @@ Language pack extension for Russian
 
 - **Extension ID:** `MS-CEINTL.vscode-language-pack-ru`
 - **Version:** 1.148.2026122615
-- **Installs:** 9.55M
+- **Installs:** 9.56M
 - **Rating:** ⭐ 4.8/5 (33 ratings)
 - **Published:** 2018-05-10
 - **Last Updated:** 2026-12-26
@@ -5792,7 +5802,7 @@ All Platforms
 ---
 
 ### 8. [Korean Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ko)
-*Extension #150 of 336*
+*Extension #150 of 338*
 
 Language pack extension for Korean
 
@@ -5828,7 +5838,7 @@ All Platforms
 ---
 
 ### 9. [French Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-fr)
-*Extension #151 of 336*
+*Extension #151 of 338*
 
 Language pack extension for French
 
@@ -5864,7 +5874,7 @@ All Platforms
 ---
 
 ### 10. [German Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-de)
-*Extension #152 of 336*
+*Extension #152 of 338*
 
 Language pack extension for German
 
@@ -5900,7 +5910,7 @@ All Platforms
 ---
 
 ### 11. [Chinese (Traditional) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-zh-hant)
-*Extension #153 of 336*
+*Extension #153 of 338*
 
 Language pack extension for Chinese (Traditional)
 
@@ -5936,7 +5946,7 @@ All Platforms
 ---
 
 ### 12. [Italian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-it)
-*Extension #154 of 336*
+*Extension #154 of 338*
 
 Language pack extension for Italian
 
@@ -5972,7 +5982,7 @@ All Platforms
 ---
 
 ### 13. [Polish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pl)
-*Extension #155 of 336*
+*Extension #155 of 338*
 
 Language pack extension for Polish
 
@@ -5980,7 +5990,7 @@ Language pack extension for Polish
 
 - **Extension ID:** `MS-CEINTL.vscode-language-pack-pl`
 - **Version:** 1.148.2026122615
-- **Installs:** 3.28M
+- **Installs:** 3.29M
 - **Rating:** ⭐ 5/5 (6 ratings)
 - **Published:** 2020-05-20
 - **Last Updated:** 2026-12-26
@@ -6008,7 +6018,7 @@ All Platforms
 ---
 
 ### 14. [Czech Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-cs)
-*Extension #156 of 336*
+*Extension #156 of 338*
 
 Language pack extension for Czech
 
@@ -6044,7 +6054,7 @@ All Platforms
 ---
 
 ### 15. [Hungarian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-hu)
-*Extension #157 of 336*
+*Extension #157 of 338*
 
 Language pack extension for Hungarian
 
@@ -6052,7 +6062,7 @@ Language pack extension for Hungarian
 
 - **Extension ID:** `MS-CEINTL.vscode-language-pack-hu`
 - **Version:** 1.48.3
-- **Installs:** 2.05M
+- **Installs:** 2.06M
 - **Rating:** ⭐ 5/5 (3 ratings)
 - **Published:** 2018-02-21
 - **Last Updated:** 2020-08-12
@@ -6079,7 +6089,7 @@ All Platforms
 ---
 
 ### 16. [Bulgarian Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-bg)
-*Extension #158 of 336*
+*Extension #158 of 338*
 
 Language pack extension for Bulgarian.
 
@@ -6114,7 +6124,7 @@ All Platforms
 ---
 
 ### 17. [Turkish Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-tr)
-*Extension #159 of 336*
+*Extension #159 of 338*
 
 Language pack extension for Turkish
 
@@ -6150,7 +6160,7 @@ All Platforms
 ---
 
 ### 18. [Chinese (Simplified, China) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-cn)
-*Extension #160 of 336*
+*Extension #160 of 338*
 
 Chinese (Simplified, China) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6186,7 +6196,7 @@ All Platforms
 ---
 
 ### 19. [Learn Authoring Pack](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-authoring-pack)
-*Extension #161 of 336*
+*Extension #161 of 338*
 
 Collection of extensions to assist with content development for learn.microsoft.com
 
@@ -6220,7 +6230,7 @@ All Platforms
 ---
 
 ### 20. [Brackets Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-pack)
-*Extension #162 of 336*
+*Extension #162 of 338*
 
 Popular Brackets features as extensions for VS Code.
 
@@ -6254,8 +6264,43 @@ All Platforms
 
 ---
 
-### 21. [Pseudo Language Language Pack](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-qps-ploc)
-*Extension #163 of 336*
+### 21. [Brackets Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-pack)
+*Extension #163 of 338*
+
+Popular Brackets features as extensions for VS Code.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.brackets-pack`
+- **Version:** 0.1.1
+- **Installs:** 105K
+- **Rating:** ⭐ 2.6/5 (5 ratings)
+- **Published:** 2020-12-03
+- **Last Updated:** 2021-02-26
+- **VS Code Engine:** ^1.51.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.brackets-pack
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-brackets-pack.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-brackets-pack/issues)
+
+**Marketplace Categories:**
+
+Extension Packs
+
+**Tags:**
+
+__web_extension, brackets
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 22. [Pseudo Language Language Pack](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-qps-ploc)
+*Extension #164 of 338*
 
 Language pack extension for Pseudo Language
 
@@ -6290,8 +6335,8 @@ All Platforms
 
 ---
 
-### 22. [Spanish (Spain) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-es)
-*Extension #164 of 336*
+### 23. [Spanish (Spain) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-es)
+*Extension #165 of 338*
 
 Spanish (Spain) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6325,8 +6370,8 @@ All Platforms
 
 ---
 
-### 23. [Portuguese (Brazil) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-br)
-*Extension #165 of 336*
+### 24. [Portuguese (Brazil) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-br)
+*Extension #166 of 338*
 
 Portuguese (Brazil) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6361,8 +6406,8 @@ All Platforms
 
 ---
 
-### 24. [Microsoft AI Tools Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.microsoft-ai-tools-pack)
-*Extension #166 of 336*
+### 25. [Microsoft AI Tools Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.microsoft-ai-tools-pack)
+*Extension #167 of 338*
 
 A curated set of essential extensions for building generative AI applications and agents in Visual Studio Code.
 
@@ -6397,8 +6442,8 @@ All Platforms
 
 ---
 
-### 25. [Russian (Russia) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ru-ru)
-*Extension #167 of 336*
+### 26. [Russian (Russia) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ru-ru)
+*Extension #168 of 338*
 
 Russian (Russia) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6433,8 +6478,8 @@ All Platforms
 
 ---
 
-### 26. [French (France) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-fr-fr)
-*Extension #168 of 336*
+### 27. [French (France) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-fr-fr)
+*Extension #169 of 338*
 
 French (France) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6468,8 +6513,8 @@ All Platforms
 
 ---
 
-### 27. [Japanese (Japan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ja-jp)
-*Extension #169 of 336*
+### 28. [Japanese (Japan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ja-jp)
+*Extension #170 of 338*
 
 Japanese (Japan) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6503,8 +6548,8 @@ All Platforms
 
 ---
 
-### 28. [German language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-de-de)
-*Extension #170 of 336*
+### 29. [German language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-de-de)
+*Extension #171 of 338*
 
 German language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6538,8 +6583,8 @@ All Platforms
 
 ---
 
-### 29. [Chinese (Traditional, Taiwan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-tw)
-*Extension #171 of 336*
+### 30. [Chinese (Traditional, Taiwan) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-tw)
+*Extension #172 of 338*
 
 Chinese (Traditional, Taiwan) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6574,8 +6619,8 @@ All Platforms
 
 ---
 
-### 30. [Spanish (Mexico) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-mx)
-*Extension #172 of 336*
+### 31. [Spanish (Mexico) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-es-mx)
+*Extension #173 of 338*
 
 Spanish (Mexico) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6609,8 +6654,8 @@ All Platforms
 
 ---
 
-### 31. [English (United Kingdom) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-gb)
-*Extension #173 of 336*
+### 32. [English (United Kingdom) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-gb)
+*Extension #174 of 338*
 
 English (United Kingdom) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6644,8 +6689,8 @@ All Platforms
 
 ---
 
-### 32. [Korean (South Korea) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ko-kr)
-*Extension #174 of 336*
+### 33. [Korean (South Korea) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-ko-kr)
+*Extension #175 of 338*
 
 Korean (South Korea) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6679,8 +6724,8 @@ All Platforms
 
 ---
 
-### 33. [Turkish (Turkey) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-tr-tr)
-*Extension #175 of 336*
+### 34. [Turkish (Turkey) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-tr-tr)
+*Extension #176 of 338*
 
 Turkish (Turkey) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6714,8 +6759,8 @@ All Platforms
 
 ---
 
-### 34. [Italian (Italy) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-it-it)
-*Extension #176 of 336*
+### 35. [Italian (Italy) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-it-it)
+*Extension #177 of 338*
 
 Italian (Italy) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6749,8 +6794,8 @@ All Platforms
 
 ---
 
-### 35. [Portuguese (Portugal) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-pt)
-*Extension #177 of 336*
+### 36. [Portuguese (Portugal) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-pt-pt)
+*Extension #178 of 338*
 
 Portuguese (Portugal) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6784,43 +6829,8 @@ All Platforms
 
 ---
 
-### 36. [English (India) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-in)
-*Extension #178 of 336*
-
-English (India) language support for speech-to-text and other voice capabilities in VS Code.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.vscode-speech-language-pack-en-in`
-- **Version:** 0.5.0
-- **Installs:** 3K
-- **Published:** 2024-02-22
-- **Last Updated:** 2024-10-31
-- **VS Code Engine:** ^1.87.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-in
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-speech-assets.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Aworkbench-voice)
-- 🏠 [Homepage](https://github.com/microsoft/vscode/wiki/VS-Code-Speech)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension, a11y, Accessibility, ai, Chat, co-pilot, Microsoft, multi-root ready, STT, Transcription, Voice
-
-**Works With:**
-
-All Platforms
-
----
-
 ### 37. [Hindi (India) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-hi-in)
-*Extension #179 of 336*
+*Extension #179 of 338*
 
 Hindi (India) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6855,7 +6865,7 @@ All Platforms
 ---
 
 ### 38. [Dutch (Netherlands) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-nl-nl)
-*Extension #180 of 336*
+*Extension #180 of 338*
 
 Dutch (Netherlands) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6890,7 +6900,7 @@ All Platforms
 ---
 
 ### 39. [English (Canada) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ca)
-*Extension #181 of 336*
+*Extension #181 of 338*
 
 English (Canada) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6925,7 +6935,7 @@ All Platforms
 ---
 
 ### 40. [French (Canada) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-fr-ca)
-*Extension #182 of 336*
+*Extension #182 of 338*
 
 French (Canada) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6960,7 +6970,7 @@ All Platforms
 ---
 
 ### 41. [English (Australia) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-au)
-*Extension #183 of 336*
+*Extension #183 of 338*
 
 English (Australia) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -6995,7 +7005,7 @@ All Platforms
 ---
 
 ### 42. [Swedish (Sweden) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-sv-se)
-*Extension #184 of 336*
+*Extension #184 of 338*
 
 Swedish (Sweden) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -7030,7 +7040,7 @@ All Platforms
 ---
 
 ### 43. [Chinese (Traditional, Hong Kong) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-zh-hk)
-*Extension #185 of 336*
+*Extension #185 of 338*
 
 Chinese (Traditional, Hong Kong) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -7038,7 +7048,7 @@ Chinese (Traditional, Hong Kong) language support for speech-to-text and other v
 
 - **Extension ID:** `ms-vscode.vscode-speech-language-pack-zh-hk`
 - **Version:** 0.5.0
-- **Installs:** 795
+- **Installs:** 797
 - **Published:** 2024-02-23
 - **Last Updated:** 2024-10-31
 - **VS Code Engine:** ^1.87.0
@@ -7065,7 +7075,7 @@ All Platforms
 ---
 
 ### 44. [English (Ireland) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ie)
-*Extension #186 of 336*
+*Extension #186 of 338*
 
 English (Ireland) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -7099,43 +7109,8 @@ All Platforms
 
 ---
 
-### 45. [English (Ireland) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ie)
-*Extension #187 of 336*
-
-English (Ireland) language support for speech-to-text and other voice capabilities in VS Code.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.vscode-speech-language-pack-en-ie`
-- **Version:** 0.5.0
-- **Installs:** 536
-- **Published:** 2024-02-22
-- **Last Updated:** 2024-10-31
-- **VS Code Engine:** ^1.87.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-ie
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-speech-assets.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Aworkbench-voice)
-- 🏠 [Homepage](https://github.com/microsoft/vscode/wiki/VS-Code-Speech)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension, a11y, Accessibility, ai, Chat, co-pilot, Microsoft, multi-root ready, STT, Transcription, Voice
-
-**Works With:**
-
-All Platforms
-
----
-
-### 46. [Danish (Denmark) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-da-dk)
-*Extension #188 of 336*
+### 45. [Danish (Denmark) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-da-dk)
+*Extension #187 of 338*
 
 Danish (Denmark) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -7169,8 +7144,8 @@ All Platforms
 
 ---
 
-### 47. [English (New Zealand) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-nz)
-*Extension #189 of 336*
+### 46. [English (New Zealand) language support for VS Code Speech](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-speech-language-pack-en-nz)
+*Extension #188 of 338*
 
 English (New Zealand) language support for speech-to-text and other voice capabilities in VS Code.
 
@@ -7210,14 +7185,14 @@ All Platforms
 
 ## AI & Machine Learning
 
-**Category Stats:** 32 extensions | Total Installs: 565.35M | Avg Rating: 4⭐
+**Category Stats:** 32 extensions | Total Installs: 565.37M | Avg Rating: 3.9⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
-*Extension #190 of 336*
+*Extension #189 of 338*
 
 Jupyter notebook support, interactive programming and computing that supports Intellisense, debugging and more.
 
@@ -7225,7 +7200,7 @@ Jupyter notebook support, interactive programming and computing that supports In
 
 - **Extension ID:** `ms-toolsai.jupyter`
 - **Version:** 2026.6.2026071501
-- **Installs:** 112.64M
+- **Installs:** 112.66M
 - **Rating:** ⭐ 2.6/5 (377 ratings)
 - **Published:** 2020-11-11
 - **Last Updated:** 2026-07-15
@@ -7253,7 +7228,7 @@ Windows ARM64, Windows x64, macOS Apple Silicon, Linux x64, Alpine Linux ARM64, 
 ---
 
 ### 2. [Jupyter Keymap](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-keymap)
-*Extension #191 of 336*
+*Extension #190 of 338*
 
 Jupyter keymaps for notebooks
 
@@ -7261,7 +7236,7 @@ Jupyter keymaps for notebooks
 
 - **Extension ID:** `ms-toolsai.jupyter-keymap`
 - **Version:** 1.1.2
-- **Installs:** 92.19M
+- **Installs:** 92.21M
 - **Rating:** ⭐ 4.2/5 (4 ratings)
 - **Published:** 2021-08-20
 - **Last Updated:** 2023-06-05
@@ -7289,7 +7264,7 @@ All Platforms
 ---
 
 ### 3. [Jupyter Notebook Renderers](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-renderers)
-*Extension #192 of 336*
+*Extension #191 of 338*
 
 Renderers for Jupyter Notebooks (with plotly, vega, gif, png, svg, jpeg and other such outputs)
 
@@ -7297,7 +7272,7 @@ Renderers for Jupyter Notebooks (with plotly, vega, gif, png, svg, jpeg and othe
 
 - **Extension ID:** `ms-toolsai.jupyter-renderers`
 - **Version:** 1.3.2025062701
-- **Installs:** 91.41M
+- **Installs:** 91.42M
 - **Rating:** ⭐ 2.9/5 (13 ratings)
 - **Published:** 2021-09-21
 - **Last Updated:** 2025-06-27
@@ -7325,7 +7300,7 @@ All Platforms
 ---
 
 ### 4. [Jupyter Cell Tags](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-cell-tags)
-*Extension #193 of 336*
+*Extension #192 of 338*
 
 Jupyter Cell Tags support for VS Code
 
@@ -7333,7 +7308,7 @@ Jupyter Cell Tags support for VS Code
 
 - **Extension ID:** `ms-toolsai.vscode-jupyter-cell-tags`
 - **Version:** 0.1.9
-- **Installs:** 72.69M
+- **Installs:** 72.7M
 - **Rating:** ⭐ 4.3/5 (3 ratings)
 - **Published:** 2022-09-21
 - **Last Updated:** 2024-04-03
@@ -7361,7 +7336,7 @@ All Platforms
 ---
 
 ### 5. [Jupyter Slide Show](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-slideshow)
-*Extension #194 of 336*
+*Extension #193 of 338*
 
 Jupyter Slide Show support for VS Code
 
@@ -7369,7 +7344,7 @@ Jupyter Slide Show support for VS Code
 
 - **Extension ID:** `ms-toolsai.vscode-jupyter-slideshow`
 - **Version:** 0.1.6
-- **Installs:** 72.61M
+- **Installs:** 72.62M
 - **Rating:** ⭐ 5/5 (2 ratings)
 - **Published:** 2022-09-21
 - **Last Updated:** 2024-04-03
@@ -7397,7 +7372,7 @@ All Platforms
 ---
 
 ### 6. [IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
-*Extension #195 of 336*
+*Extension #194 of 338*
 
 AI-assisted development
 
@@ -7405,7 +7380,7 @@ AI-assisted development
 
 - **Extension ID:** `VisualStudioExptTeam.vscodeintellicode`
 - **Version:** 1.3.2
-- **Installs:** 62.89M
+- **Installs:** 62.9M
 - **Rating:** ⭐ 3.9/5 (104 ratings)
 - **Published:** 2018-07-24
 - **Last Updated:** 2024-10-23
@@ -7434,7 +7409,7 @@ All Platforms
 ---
 
 ### 7. [IntelliCode API Usage Examples](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.intellicode-api-usage-examples)
-*Extension #196 of 336*
+*Extension #195 of 338*
 
 See relevant code examples from GitHub for over 100K different APIs right in your editor.
 
@@ -7471,18 +7446,18 @@ All Platforms
 ---
 
 ### 8. [Azure Machine Learning](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai)
-*Extension #197 of 336*
+*Extension #196 of 338*
 
 Visual Studio Code extension for Azure Machine Learning
 
 **Details:**
 
 - **Extension ID:** `ms-toolsai.vscode-ai`
-- **Version:** 1.5.2026122901
+- **Version:** 1.5.2026123101
 - **Installs:** 2.78M
 - **Rating:** ⭐ 4.6/5 (15 ratings)
 - **Published:** 2017-09-25
-- **Last Updated:** 2026-12-29
+- **Last Updated:** 2026-12-31
 - **VS Code Engine:** ^1.105.0
 - **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai
 
@@ -7507,18 +7482,18 @@ All Platforms
 ---
 
 ### 9. [Azure Machine Learning - Remote](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote)
-*Extension #198 of 336*
+*Extension #197 of 338*
 
 This extension is used by the Azure Machine Learning Extension
 
 **Details:**
 
 - **Extension ID:** `ms-toolsai.vscode-ai-remote`
-- **Version:** 1.7.2026123000
+- **Version:** 1.7.2026123100
 - **Installs:** 2.64M
 - **Rating:** ⭐ 3.2/5 (5 ratings)
 - **Published:** 2021-02-12
-- **Last Updated:** 2026-12-30
+- **Last Updated:** 2026-12-31
 - **VS Code Engine:** ^1.105.0
 - **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote
 
@@ -7543,7 +7518,7 @@ All Platforms
 ---
 
 ### 10. [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler)
-*Extension #199 of 336*
+*Extension #198 of 338*
 
 Data viewing, cleaning and preparation for tabular datasets
 
@@ -7579,7 +7554,7 @@ All Platforms
 ---
 
 ### 11. [Microsoft Foundry](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-ai-foundry)
-*Extension #200 of 336*
+*Extension #199 of 338*
 
 Visual Studio Code extension for Microsoft Foundry
 
@@ -7611,7 +7586,7 @@ Linux x64
 ---
 
 ### 12. [GitHub Copilot modernization - upgrade for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-upgrade)
-*Extension #201 of 336*
+*Extension #200 of 338*
 
 Upgrade Java project with GitHub Copilot
 
@@ -7647,7 +7622,7 @@ All Platforms
 ---
 
 ### 13. [Jupyter PowerToys](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-jupyter-powertoys)
-*Extension #202 of 336*
+*Extension #201 of 338*
 
 Experimental features for Jupyter notebook support in VS Code.
 
@@ -7683,7 +7658,7 @@ All Platforms
 ---
 
 ### 14. [Tensorboard](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.tensorboard)
-*Extension #203 of 336*
+*Extension #202 of 338*
 
 Launch and view Tensorboards within VS Code
 
@@ -7719,7 +7694,7 @@ All Platforms
 ---
 
 ### 15. [IntelliCode Completions](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode-completions)
-*Extension #204 of 336*
+*Extension #203 of 338*
 
 IntelliCode Completions: AI-driven code auto-completion
 
@@ -7756,7 +7731,7 @@ All Platforms
 ---
 
 ### 16. [JupyterHub](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter-hub)
-*Extension #205 of 336*
+*Extension #204 of 338*
 
 Support for connecting to Jupyter Hub in VS Code along with the Jupyter Extension
 
@@ -7791,7 +7766,7 @@ All Platforms
 ---
 
 ### 17. [IntelliCode Insiders](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode-insiders)
-*Extension #206 of 336*
+*Extension #205 of 338*
 
 AI-assisted development
 
@@ -7828,7 +7803,7 @@ All Platforms
 ---
 
 ### 18. [Web Search for Copilot](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-websearchforcopilot)
-*Extension #207 of 336*
+*Extension #206 of 338*
 
 Gives access to search engines from within Copilot
 
@@ -7864,7 +7839,7 @@ All Platforms
 ---
 
 ### 19. [Copilot Studio](https://marketplace.visualstudio.com/items?itemName=ms-CopilotStudio.vscode-copilotstudio)
-*Extension #208 of 336*
+*Extension #207 of 338*
 
 This extension enables developers to edit their Copilot Studio agents from within Visual Studio Code. Clone an agent, get changes, preview differences, and apply updates directly back to their environments.
 
@@ -7900,7 +7875,7 @@ Windows x64, Linux x64, Windows ARM64, Linux ARM64, macOS Apple Silicon, macOS I
 ---
 
 ### 20. [vscode-mermAId](https://marketplace.visualstudio.com/items?itemName=ms-vscode.copilot-mermaid-diagram)
-*Extension #209 of 336*
+*Extension #208 of 338*
 
 Exploration into Copilot Chat-powered Diagram Generation
 
@@ -7936,7 +7911,7 @@ All Platforms
 ---
 
 ### 21. [Vision for Copilot Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-vision)
-*Extension #210 of 336*
+*Extension #209 of 338*
 
 A chat extension providing vision capabilities in VS Code, with a focus on accessibility.
 
@@ -7971,45 +7946,8 @@ All Platforms
 
 ---
 
-### 22. [Python Data Science](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.python-ds-extension-pack) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #211 of 336*
-
-An extension pack for Python data scientists.
-
-**Details:**
-
-- **Extension ID:** `ms-toolsai.python-ds-extension-pack`
-- **Version:** 0.0.1
-- **Installs:** 53K
-- **Rating:** ⭐ 5/5 (1 ratings)
-- **Published:** 2024-09-13
-- **Last Updated:** 2024-09-13
-- **VS Code Engine:** ^1.88.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-toolsai.python-ds-extension-pack
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-python-ds-extension-pack.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-python-ds-extension-pack/issues)
-- 💬 [Support](https://github.com/microsoft/vscode-python-ds-extension-pack)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-python-ds-extension-pack)
-
-**Marketplace Categories:**
-
-Extension Packs, Data Science, Machine Learning, Visualization, Notebooks, AI
-
-**Tags:**
-
-__web_extension, AI, copilot, data analysis, data cleaning, data exploration, data visualization, data wrangling, datascience, interactive, jupyter, machine learning, notebook, python
-
-**Works With:**
-
-All Platforms
-
----
-
-### 23. [Prompty](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.prompty)
-*Extension #212 of 336*
+### 22. [Prompty](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.prompty)
+*Extension #210 of 338*
 
 Prompty Extension
 
@@ -8044,8 +7982,8 @@ All Platforms
 
 ---
 
-### 24. [Data Analysis for Copilot](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis)
-*Extension #213 of 336*
+### 23. [Data Analysis for Copilot](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-copilot-data-analysis)
+*Extension #211 of 338*
 
 This tool extends the LLM's capabilities by allowing it to run Python code in a sandboxed Python environment (Pyodide) for a wide range of computational tasks and data manipulations that it cannot perform directly.
 
@@ -8080,8 +8018,8 @@ All Platforms
 
 ---
 
-### 25. [Git DevOps Assistant (MCP Powered)](https://marketplace.visualstudio.com/items?itemName=MS-DAW-TCA.ado-productivity-copilot)
-*Extension #214 of 336*
+### 24. [Git DevOps Assistant (MCP Powered)](https://marketplace.visualstudio.com/items?itemName=MS-DAW-TCA.ado-productivity-copilot)
+*Extension #212 of 338*
 
 AI-powered Azure DevOps and GitHub assistant for GitHub Copilot — work items, pull requests, issues, pipelines, GitHub Actions, and code search in VS Code
 
@@ -8110,8 +8048,8 @@ All Platforms
 
 ---
 
-### 26. [Azure Machine Learning - Inference](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-inference)
-*Extension #215 of 336*
+### 25. [Azure Machine Learning - Inference](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-inference)
+*Extension #213 of 338*
 
 This extension is used by the Azure Machine Learning extension to enable debugging of local endpoints.
 
@@ -8144,8 +8082,8 @@ All Platforms
 
 ---
 
-### 27. [Azure Machine Learning - Remote (Web)](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote-web)
-*Extension #216 of 336*
+### 26. [Azure Machine Learning - Remote (Web)](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.vscode-ai-remote-web)
+*Extension #214 of 338*
 
 This extension enables remote connection to Azure Machine Learning compute instances in vscode.dev
 
@@ -8179,8 +8117,8 @@ All Platforms
 
 ---
 
-### 28. [Vision AI DevKit](https://marketplace.visualstudio.com/items?itemName=VisionAIDevKit.vision-ai-devkit)
-*Extension #217 of 336*
+### 27. [Vision AI DevKit](https://marketplace.visualstudio.com/items?itemName=VisionAIDevKit.vision-ai-devkit)
+*Extension #215 of 338*
 
 Visual Studio Code extension for Vision AI DevKit
 
@@ -8214,8 +8152,8 @@ All Platforms
 
 ---
 
-### 29. [AI-Powered Content Creator](https://marketplace.visualstudio.com/items?itemName=PDETs-prod.new-module-creation)
-*Extension #218 of 336*
+### 28. [AI-Powered Content Creator](https://marketplace.visualstudio.com/items?itemName=PDETs-prod.new-module-creation)
+*Extension #216 of 338*
 
 **Details:**
 
@@ -8242,8 +8180,8 @@ All Platforms
 
 ---
 
-### 30. [AI Gallery](https://marketplace.visualstudio.com/items?itemName=ai-gallery.ai-gallery)
-*Extension #219 of 336*
+### 29. [AI Gallery](https://marketplace.visualstudio.com/items?itemName=ai-gallery.ai-gallery)
+*Extension #217 of 338*
 
 **Details:**
 
@@ -8269,8 +8207,8 @@ All Platforms
 
 ---
 
-### 31. [Foundry Training Workbench](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.vscode-foundry-training) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #220 of 336*
+### 30. [Foundry Training Workbench](https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.vscode-foundry-training) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #218 of 338*
 
 Connect to Foundry code bench to conduct model training and fine tuning on remote Foundry resources.
 
@@ -8278,7 +8216,7 @@ Connect to Foundry code bench to conduct model training and fine tuning on remot
 
 - **Extension ID:** `ms-windows-ai-studio.vscode-foundry-training`
 - **Version:** 0.1.12
-- **Installs:** 385
+- **Installs:** 387
 - **Published:** 2026-07-17
 - **Last Updated:** 2026-12-07
 - **VS Code Engine:** ^1.146.0
@@ -8304,8 +8242,43 @@ All Platforms
 
 ---
 
+### 31. [Machine Learning Workbench](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-foundry-remote) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #219 of 338*
+
+Connect to Foundry code bench to conduct model training and fine tuning on remote Foundry resources.
+
+**Details:**
+
+- **Extension ID:** `TeamsDevApp.vscode-foundry-remote`
+- **Version:** 0.0.3
+- **Installs:** 381
+- **Published:** 2026-06-24
+- **Last Updated:** 2026-07-15
+- **VS Code Engine:** ^1.109.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-foundry-remote
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/windows-ai-studio.git)
+- 🐛 [Issues](https://github.com/Microsoft/windows-ai-studio/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/windows-ai-studio#readme)
+
+**Marketplace Categories:**
+
+Azure, Data Science, Machine Learning, AI
+
+**Tags:**
+
+__web_extension
+
+**Works With:**
+
+All Platforms
+
+---
+
 ### 32. [Machine Learning Workbench](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.vscode-foundry-remote) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #221 of 336*
+*Extension #220 of 338*
 
 Connect to Foundry code bench to conduct model training and fine tuning on remote Foundry resources.
 
@@ -8345,14 +8318,14 @@ All Platforms
 
 ## JavaScript & TypeScript
 
-**Category Stats:** 17 extensions | Total Installs: 30.67M | Avg Rating: 4.3⭐
+**Category Stats:** 17 extensions | Total Installs: 30.72M | Avg Rating: 4.3⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [[Deprecated] Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
-*Extension #222 of 336*
+*Extension #221 of 338*
 
 Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
 
@@ -8387,7 +8360,7 @@ All Platforms
 ---
 
 ### 2. [JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next)
-*Extension #223 of 336*
+*Extension #222 of 338*
 
 Enables typescript@next to power VS Code's built-in JavaScript and TypeScript support
 
@@ -8423,7 +8396,7 @@ All Platforms
 ---
 
 ### 3. [React Native Tools](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native)
-*Extension #224 of 336*
+*Extension #223 of 338*
 
 Debugging and integrated commands for React Native
 
@@ -8459,7 +8432,7 @@ All Platforms
 ---
 
 ### 4. [JavaScript Debugger (Nightly)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-nightly)
-*Extension #225 of 336*
+*Extension #224 of 338*
 
 An extension for debugging Node.js programs and Chrome.
 
@@ -8495,7 +8468,7 @@ All Platforms
 ---
 
 ### 5. [TypeScript 7](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.native-preview)
-*Extension #226 of 336*
+*Extension #225 of 338*
 
 TypeScript and JavaScript language support powered by the native TypeScript language server.
 
@@ -8503,7 +8476,7 @@ TypeScript and JavaScript language support powered by the native TypeScript lang
 
 - **Extension ID:** `TypeScriptTeam.native-preview`
 - **Version:** 1.1.0
-- **Installs:** 911K
+- **Installs:** 913K
 - **Rating:** ⭐ 5/5 (14 ratings)
 - **Published:** 2025-05-22
 - **Last Updated:** 2026-12-17
@@ -8531,7 +8504,7 @@ macOS Intel, Linux ARM, Windows x64, Linux x64, Linux ARM64, macOS Apple Silicon
 ---
 
 ### 6. [Cordova Tools](https://marketplace.visualstudio.com/items?itemName=msjsdiag.cordova-tools)
-*Extension #227 of 336*
+*Extension #226 of 338*
 
 Code-hinting, debugging and integrated commands for Apache Cordova (PhoneGap). With added support for the Ionic framework.
 
@@ -8567,7 +8540,7 @@ All Platforms
 ---
 
 ### 7. [JavaScript Atom Grammar](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-atom-grammar)
-*Extension #228 of 336*
+*Extension #227 of 338*
 
 The Atom editor's JavaScript text mate grammar.
 
@@ -8602,7 +8575,7 @@ All Platforms
 ---
 
 ### 8. [JavaScript Debugger Companion Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug-companion)
-*Extension #229 of 336*
+*Extension #228 of 338*
 
 Companion extension to js-debug that provides capability for remote debugging
 
@@ -8637,7 +8610,7 @@ All Platforms
 ---
 
 ### 9. [Flame Chart Visualizer for JavaScript Profiles](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-js-profile-flame)
-*Extension #230 of 336*
+*Extension #229 of 338*
 
 Flame graph visualizer for Heap and CPU profiles taken from the JavaScript debugger
 
@@ -8673,7 +8646,7 @@ All Platforms
 ---
 
 ### 10. [JavaScript Debugger](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug)
-*Extension #231 of 336*
+*Extension #230 of 338*
 
 An extension for debugging Node.js programs and Chrome.
 
@@ -8709,7 +8682,7 @@ All Platforms
 ---
 
 ### 11. [Debugger for Chrome (Nightly)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome-nightly)
-*Extension #232 of 336*
+*Extension #231 of 338*
 
 Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
 
@@ -8742,8 +8715,42 @@ All Platforms
 
 ---
 
-### 12. [React Native Tools (Preview)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native-preview)
-*Extension #233 of 336*
+### 12. [Debugger for Chrome (Nightly)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome-nightly)
+*Extension #232 of 338*
+
+Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
+
+**Details:**
+
+- **Extension ID:** `msjsdiag.debugger-for-chrome-nightly`
+- **Version:** 2020.2.15300
+- **Installs:** 92K
+- **Published:** 2019-07-04
+- **Last Updated:** 2020-02-11
+- **VS Code Engine:** ^1.17.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome-nightly
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-chrome-debug)
+- 🐛 [Issues](https://github.com/microsoft/vscode-chrome-debug/issues)
+
+**Marketplace Categories:**
+
+Debuggers
+
+**Tags:**
+
+debuggers, javascript, keybindings, multi-root ready
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 13. [React Native Tools (Preview)](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native-preview)
+*Extension #233 of 338*
 
 Debugging and integrated commands for React Native
 
@@ -8778,43 +8785,8 @@ All Platforms
 
 ---
 
-### 13. [anycode-typescript](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-typescript)
-*Extension #234 of 336*
-
-TypeScript for Anycode
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.anycode-typescript`
-- **Version:** 0.0.7
-- **Installs:** 49K
-- **Published:** 2022-03-15
-- **Last Updated:** 2025-03-28
-- **VS Code Engine:** ^1.67.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-typescript
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-anycode.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-anycode/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-anycode#readme)
-
-**Marketplace Categories:**
-
-Programming Languages
-
-**Tags:**
-
-__web_extension
-
-**Works With:**
-
-All Platforms
-
----
-
 ### 14. [anycode-typescript](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-typescript)
-*Extension #235 of 336*
+*Extension #234 of 338*
 
 TypeScript for Anycode
 
@@ -8849,7 +8821,7 @@ All Platforms
 ---
 
 ### 15. [Table Visualizer for JavaScript Profiles](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-js-profile-table)
-*Extension #236 of 336*
+*Extension #235 of 338*
 
 Text visualizer for profiles taken from the JavaScript debugger
 
@@ -8884,7 +8856,7 @@ All Platforms
 ---
 
 ### 16. [TypeScript 7 Nightly](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.vscode-typescript-nightly) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #237 of 336*
+*Extension #236 of 338*
 
 Nightly build of TypeScript for the TypeScript extension.
 
@@ -8892,7 +8864,7 @@ Nightly build of TypeScript for the TypeScript extension.
 
 - **Extension ID:** `TypeScriptTeam.vscode-typescript-nightly`
 - **Version:** 0.20261217.1
-- **Installs:** 915
+- **Installs:** 916
 - **Rating:** ⭐ 5/5 (1 ratings)
 - **Published:** 2026-07-08
 - **Last Updated:** 2026-12-17
@@ -8920,7 +8892,7 @@ Alpine Linux ARM64, Windows ARM64, Windows x64, Linux ARM, Linux ARM64, macOS In
 ---
 
 ### 17. [TypeScript 7 Nightly](https://marketplace.visualstudio.com/items?itemName=TypeScriptTeam.vscode-typescript-nightly) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #238 of 336*
+*Extension #237 of 338*
 
 Nightly build of TypeScript for the TypeScript extension.
 
@@ -8928,7 +8900,7 @@ Nightly build of TypeScript for the TypeScript extension.
 
 - **Extension ID:** `TypeScriptTeam.vscode-typescript-nightly`
 - **Version:** 0.20261217.1
-- **Installs:** 915
+- **Installs:** 916
 - **Rating:** ⭐ 5/5 (1 ratings)
 - **Published:** 2026-07-08
 - **Last Updated:** 2026-12-17
@@ -8961,14 +8933,14 @@ Alpine Linux ARM64, Windows ARM64, Windows x64, Linux ARM, Linux ARM64, macOS In
 
 ## Python Development
 
-**Category Stats:** 13 extensions | Total Installs: 744.57M | Avg Rating: 3.5⭐
+**Category Stats:** 13 extensions | Total Installs: 744.83M | Avg Rating: 3.5⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-*Extension #239 of 336*
+*Extension #238 of 338*
 
 Python language support with extension access points for IntelliSense (Pylance), Debugging (Python Debugger), linting, formatting, refactoring, unit tests, and more.
 
@@ -8976,8 +8948,8 @@ Python language support with extension access points for IntelliSense (Pylance),
 
 - **Extension ID:** `ms-python.python`
 - **Version:** 2026.15.2026121701
-- **Installs:** 250.83M
-- **Rating:** ⭐ 4.2/5 (642 ratings)
+- **Installs:** 250.89M
+- **Rating:** ⭐ 4.2/5 (644 ratings)
 - **Published:** 2016-01-19
 - **Last Updated:** 2026-12-17
 - **VS Code Engine:** ^1.95.0
@@ -9004,7 +8976,7 @@ Alpine Linux ARM64, macOS Intel, macOS Apple Silicon, Windows x64, Linux ARM64, 
 ---
 
 ### 2. [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
-*Extension #240 of 336*
+*Extension #239 of 338*
 
 A performant, feature-rich language server for Python in VS Code
 
@@ -9012,7 +8984,7 @@ A performant, feature-rich language server for Python in VS Code
 
 - **Extension ID:** `ms-python.vscode-pylance`
 - **Version:** 2026.4.103
-- **Installs:** 217.34M
+- **Installs:** 217.41M
 - **Rating:** ⭐ 3/5 (290 ratings)
 - **Published:** 2020-06-30
 - **Last Updated:** 2026-12-14
@@ -9040,7 +9012,7 @@ All Platforms
 ---
 
 ### 3. [Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)
-*Extension #241 of 336*
+*Extension #240 of 338*
 
 Python Debugger extension using debugpy.
 
@@ -9048,7 +9020,7 @@ Python Debugger extension using debugpy.
 
 - **Extension ID:** `ms-python.debugpy`
 - **Version:** 2026.7.13511011
-- **Installs:** 156.22M
+- **Installs:** 156.28M
 - **Rating:** ⭐ 4.7/5 (20 ratings)
 - **Published:** 2023-06-14
 - **Last Updated:** 2026-12-17
@@ -9076,7 +9048,7 @@ Windows x64, macOS Apple Silicon, Windows ARM64, Linux ARM, Linux ARM64, Linux x
 ---
 
 ### 4. [Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs)
-*Extension #242 of 336*
+*Extension #241 of 338*
 
 Provides a unified python environment experience
 
@@ -9084,7 +9056,7 @@ Provides a unified python environment experience
 
 - **Extension ID:** `ms-python.vscode-python-envs`
 - **Version:** 1.47.2026121601
-- **Installs:** 70.33M
+- **Installs:** 70.39M
 - **Rating:** ⭐ 1.4/5 (169 ratings)
 - **Published:** 2024-12-10
 - **Last Updated:** 2026-12-16
@@ -9112,7 +9084,7 @@ Windows ARM64, Web, Alpine Linux ARM64, Linux x64, Linux ARM64, Alpine Linux x64
 ---
 
 ### 5. [isort](https://marketplace.visualstudio.com/items?itemName=ms-python.isort)
-*Extension #243 of 336*
+*Extension #242 of 338*
 
 Import organization support for Python files using isort.
 
@@ -9148,7 +9120,7 @@ All Platforms
 ---
 
 ### 6. [autopep8](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8)
-*Extension #244 of 336*
+*Extension #243 of 338*
 
 Formatting support for Python files using the autopep8 formatter.
 
@@ -9184,7 +9156,7 @@ All Platforms
 ---
 
 ### 7. [Black Formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #245 of 336*
+*Extension #244 of 338*
 
 Formatting support for Python files using the Black formatter.
 
@@ -9220,7 +9192,7 @@ All Platforms
 ---
 
 ### 8. [Pylint](https://marketplace.visualstudio.com/items?itemName=ms-python.pylint)
-*Extension #246 of 336*
+*Extension #245 of 338*
 
 Linting support for Python files using Pylint.
 
@@ -9256,7 +9228,7 @@ All Platforms
 ---
 
 ### 9. [Flake8](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8)
-*Extension #247 of 336*
+*Extension #246 of 338*
 
 Linting support for Python files using Flake8.
 
@@ -9292,7 +9264,7 @@ All Platforms
 ---
 
 ### 10. [Mypy Type Checker](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker)
-*Extension #248 of 336*
+*Extension #247 of 338*
 
 Type checking support for Python files using Mypy.
 
@@ -9328,7 +9300,7 @@ All Platforms
 ---
 
 ### 11. [Gather](https://marketplace.visualstudio.com/items?itemName=ms-python.gather)
-*Extension #249 of 336*
+*Extension #248 of 338*
 
 Adds gather functionality in the Python language to the Jupyter Extension
 
@@ -9364,7 +9336,7 @@ All Platforms
 ---
 
 ### 12. [anycode-python](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-python)
-*Extension #250 of 336*
+*Extension #249 of 338*
 
 Python for Anycode
 
@@ -9399,7 +9371,7 @@ All Platforms
 ---
 
 ### 13. [Experimental - Python for the Web](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-python-web-wasm)
-*Extension #251 of 336*
+*Extension #250 of 338*
 
 Experimental support for Python in the Web using WebAssemblies
 
@@ -9439,14 +9411,14 @@ All Platforms
 
 ## .NET Development
 
-**Category Stats:** 11 extensions | Total Installs: 106.21M | Avg Rating: 3.6⭐
+**Category Stats:** 11 extensions | Total Installs: 106.23M | Avg Rating: 3.6⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
-*Extension #252 of 336*
+*Extension #251 of 338*
 
 Base language support for C#
 
@@ -9483,7 +9455,7 @@ Windows ARM64, macOS Apple Silicon, Linux ARM64, Alpine Linux x64, Windows x64, 
 ---
 
 ### 2. [.NET Install Tool](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime)
-*Extension #253 of 336*
+*Extension #252 of 338*
 
 This extension installs and manages different versions of the .NET SDK and Runtime.
 
@@ -9491,7 +9463,7 @@ This extension installs and manages different versions of the .NET SDK and Runti
 
 - **Extension ID:** `ms-dotnettools.vscode-dotnet-runtime`
 - **Version:** 3.2.0
-- **Installs:** 32.28M
+- **Installs:** 32.29M
 - **Rating:** ⭐ 2.2/5 (105 ratings)
 - **Published:** 2020-03-19
 - **Last Updated:** 2026-09-22
@@ -9519,7 +9491,7 @@ All Platforms
 ---
 
 ### 3. [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
-*Extension #254 of 336*
+*Extension #253 of 338*
 
 Official C# extension from Microsoft
 
@@ -9527,8 +9499,8 @@ Official C# extension from Microsoft
 
 - **Extension ID:** `ms-dotnettools.csdevkit`
 - **Version:** 11.19.108
-- **Installs:** 19.5M
-- **Rating:** ⭐ 2.3/5 (322 ratings)
+- **Installs:** 19.51M
+- **Rating:** ⭐ 2.3/5 (323 ratings)
 - **Published:** 2023-06-06
 - **Last Updated:** 2026-12-23
 - **VS Code Engine:** ^1.125.0
@@ -9554,7 +9526,7 @@ Alpine Linux ARM64, macOS Intel, Linux ARM64, macOS Apple Silicon, Alpine Linux 
 ---
 
 ### 4. [IntelliCode for C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscodeintellicode-csharp)
-*Extension #255 of 336*
+*Extension #254 of 338*
 
 AI-assisted development for C# Dev Kit
 
@@ -9590,7 +9562,7 @@ macOS Intel, Windows x64, Windows ARM64, Linux x64, Linux ARM64, macOS Apple Sil
 ---
 
 ### 5. [Polyglot Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode)
-*Extension #256 of 336*
+*Extension #255 of 338*
 
 Polyglot Notebooks for VS Code. Use multiple languages in one notebook with full language server support for each language and share variables between them.
 
@@ -9626,7 +9598,7 @@ All Platforms
 ---
 
 ### 6. [.NET Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-pack)
-*Extension #257 of 336*
+*Extension #256 of 338*
 
 The ultimate collection of extensions for working with .NET in VS Code!
 
@@ -9662,7 +9634,7 @@ All Platforms
 ---
 
 ### 7. [.NET MAUI](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui)
-*Extension #258 of 336*
+*Extension #257 of 338*
 
 Extend C# Dev Kit with tools for building .NET Multi-platform App UI (MAUI) apps
 
@@ -9696,7 +9668,7 @@ Alpine Linux x64, macOS Apple Silicon, Linux x64, Alpine Linux ARM64, macOS Inte
 ---
 
 ### 8. [GitHub Copilot modernization for .NET](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-modernize)
-*Extension #259 of 336*
+*Extension #258 of 338*
 
 GitHub Copilot upgrade capabilities for modernizing .NET applications.
 
@@ -9726,7 +9698,7 @@ All Platforms
 ---
 
 ### 9. [GitHub Copilot upgrade](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.upgrade-agent) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #260 of 336*
+*Extension #259 of 338*
 
 Upgrade your projects with GitHub Copilot. Analyzes your code and drives framework upgrades, dependency migrations, and other upgrade tasks with AI assistance.
 
@@ -9734,7 +9706,7 @@ Upgrade your projects with GitHub Copilot. Analyzes your code and drives framewo
 
 - **Extension ID:** `ms-dotnettools.upgrade-agent`
 - **Version:** 1.1.866
-- **Installs:** 337K
+- **Installs:** 338K
 - **Rating:** ⭐ 5/5 (1 ratings)
 - **Published:** 2026-06-19
 - **Last Updated:** 2026-11-25
@@ -9762,7 +9734,7 @@ All Platforms
 ---
 
 ### 10. [Microsoft.AspNetCore.Razor.VSCode.BlazorWasmDebuggingExtension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.blazorwasm-companion)
-*Extension #261 of 336*
+*Extension #260 of 338*
 
 A companion extension for debugging Blazor WebAssembly applications in VS Code. Must be installed alongside the C# extension.
 
@@ -9798,7 +9770,7 @@ All Platforms
 ---
 
 ### 11. [MSBuild Binlog Analyzer for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.msbuild-binlog-analyzer) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #262 of 336*
+*Extension #261 of 338*
 
 Analyze MSBuild binary logs with Copilot Chat and MCP tools
 
@@ -9836,386 +9808,16 @@ All Platforms
 
 ---
 
-## Remote Development
-
-**Category Stats:** 10 extensions | Total Installs: 219.25M | Avg Rating: 4.1⭐
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-### 1. [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-*Extension #263 of 336*
-
-Open any folder or repository inside a Docker container and take advantage of Visual Studio Code's full feature set.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode-remote.remote-containers`
-- **Version:** 0.493.0
-- **Installs:** 43.34M
-- **Rating:** ⭐ 4.1/5 (60 ratings)
-- **Published:** 2019-05-02
-- **Last Updated:** 2026-12-17
-- **VS Code Engine:** ^1.101.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-containers, continueOn, dev container, devcontainer, development container, docker, json, jsonc, remote, remote development, remote-menu
-
-**Works With:**
-
-All Platforms
-
----
-
-### 2. [WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
-*Extension #264 of 336*
-
-Open any folder in the Windows Subsystem for Linux (WSL) and take advantage of Visual Studio Code's full feature set.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode-remote.remote-wsl`
-- **Version:** 1.104.7
-- **Installs:** 41.72M
-- **Rating:** ⭐ 4.8/5 (88 ratings)
-- **Published:** 2019-05-02
-- **Last Updated:** 2026-10-28
-- **VS Code Engine:** ^1.104.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension, keybindings, remote, remote development, remote-menu, wsl
-
-**Works With:**
-
-All Platforms
-
----
-
-### 3. [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
-*Extension #265 of 336*
-
-Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode-remote.remote-ssh`
-- **Version:** 0.129.2026100915
-- **Installs:** 39.43M
-- **Rating:** ⭐ 3.6/5 (224 ratings)
-- **Published:** 2019-05-02
-- **Last Updated:** 2026-10-09
-- **VS Code Engine:** ^1.133.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-chat-participant, remote, remote development, remote-menu, ssh
-
-**Works With:**
-
-All Platforms
-
----
-
-### 4. [Remote - SSH: Editing Configuration Files](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh-edit)
-*Extension #266 of 336*
-
-Edit SSH configuration files
-
-**Details:**
-
-- **Extension ID:** `ms-vscode-remote.remote-ssh-edit`
-- **Version:** 0.87.0
-- **Installs:** 37.24M
-- **Rating:** ⭐ 4.2/5 (21 ratings)
-- **Published:** 2019-05-02
-- **Last Updated:** 2024-10-01
-- **VS Code Engine:** ^1.74.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh-edit
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Programming Languages, Snippets
-
-**Tags:**
-
-remote, remote development, ssh, SSH Config, ssh_config
-
-**Works With:**
-
-All Platforms
-
----
-
-### 5. [Remote Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer)
-*Extension #267 of 336*
-
-View remote machines for SSH and Tunnels.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.remote-explorer`
-- **Version:** 0.6.2026121509
-- **Installs:** 31.86M
-- **Rating:** ⭐ 4.5/5 (12 ratings)
-- **Published:** 2022-08-10
-- **Last Updated:** 2026-12-15
-- **VS Code Engine:** ^1.87.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension, remote, remote development
-
-**Works With:**
-
-All Platforms
-
----
-
-### 6. [Remote - Tunnels](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server)
-*Extension #268 of 336*
-
-Connect to a remote machine through a Tunnel
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.remote-server`
-- **Version:** 1.6.2026092109
-- **Installs:** 9.38M
-- **Rating:** ⭐ 4.1/5 (10 ratings)
-- **Published:** 2022-03-14
-- **Last Updated:** 2026-09-21
-- **VS Code Engine:** ^1.87.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension, remote-menu
-
-**Works With:**
-
-All Platforms
-
----
-
-### 7. [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
-*Extension #269 of 336*
-
-An extension pack that lets you open any folder in a container, on a remote machine, or in WSL and take advantage of VS Code's full feature set.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode-remote.vscode-remote-extensionpack`
-- **Version:** 0.26.0
-- **Installs:** 9.22M
-- **Rating:** ⭐ 4.6/5 (119 ratings)
-- **Published:** 2019-05-02
-- **Last Updated:** 2024-10-24
-- **VS Code Engine:** ^1.34.20
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
-
-**Marketplace Categories:**
-
-Extension Packs
-
-**Tags:**
-
-__web_extension, containers, dev container, development container, docker, remote, remote development, ssh, wsl
-
-**Works With:**
-
-All Platforms
-
----
-
-### 8. [Remote Repositories](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-repositories)
-*Extension #270 of 336*
-
-Remotely browse and edit git repositories
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.remote-repositories`
-- **Version:** 0.45.2026121501
-- **Installs:** 6.97M
-- **Rating:** ⭐ 4.4/5 (8 ratings)
-- **Published:** 2022-03-23
-- **Last Updated:** 2026-12-15
-- **VS Code Engine:** ^1.143.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-repositories
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-remote-repositories-github.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-remote-repositories-github/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-remote-repositories-github#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension, continueOn, git, json, remote-menu
-
-**Works With:**
-
-All Platforms
-
----
-
-### 9. [WSL: Recommender](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl-recommender)
-*Extension #271 of 336*
-
-Recommends using the Windows Subsystem for Linux (WSL) and the WSL extension.
-
-**Details:**
-
-- **Extension ID:** `ms-vscode-remote.remote-wsl-recommender`
-- **Version:** 0.0.20
-- **Installs:** 91K
-- **Rating:** ⭐ 2.3/5 (3 ratings)
-- **Published:** 2021-01-12
-- **Last Updated:** 2024-10-23
-- **VS Code Engine:** ^1.94.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl-recommender
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-remote-wsl-recommender.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-wsl-recommender#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-remote, remote development, remote-menu, wsl
-
-**Works With:**
-
-All Platforms
-
----
-
-### 10. [Fabric Data Engineering VS Code - Remote](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.vscode-synapse-remote)
-*Extension #272 of 336*
-
-Create and manage Microsoft Fabric notebooks inside Visual Studio Code for the Web (Previously Synapse VS Code - Remote)
-
-**Details:**
-
-- **Extension ID:** `SynapseVSCode.vscode-synapse-remote`
-- **Version:** 0.11.0
-- **Installs:** 17K
-- **Rating:** ⭐ 4/5 (2 ratings)
-- **Published:** 2023-05-18
-- **Last Updated:** 2025-12-17
-- **VS Code Engine:** ^1.78.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.vscode-synapse-remote
-
-**Resources:**
-
-- 📦 [Repository](msdata@vs-ssh.visualstudio.com:v3/msdata/A365/vscode-trident)
-
-**Marketplace Categories:**
-
-Data Science, Machine Learning
-
-**Tags:**
-
-__web_extension, Data Engineering and Data Science, Fabric, Machine Learning, Microsoft, Spark, Synapse
-
-**Works With:**
-
-All Platforms
-
----
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
 ## Containers & Kubernetes
 
-**Category Stats:** 9 extensions | Total Installs: 8.88M | Avg Rating: 4.6⭐
+**Category Stats:** 10 extensions | Total Installs: 8.89M | Avg Rating: 4.6⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools)
-*Extension #273 of 336*
+*Extension #262 of 338*
 
 Develop, deploy and debug Kubernetes applications
 
@@ -10251,7 +9853,7 @@ All Platforms
 ---
 
 ### 2. [Bridge to Kubernetes](https://marketplace.visualstudio.com/items?itemName=mindaro.mindaro)
-*Extension #274 of 336*
+*Extension #263 of 338*
 
 Rapid Kubernetes development for teams
 
@@ -10287,7 +9889,7 @@ All Platforms
 ---
 
 ### 3. [Azure Kubernetes Service (AKS)](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-aks-tools)
-*Extension #275 of 336*
+*Extension #264 of 338*
 
 Create, manage, deploy, and diagnose AKS clusters directly from VS Code
 
@@ -10323,7 +9925,7 @@ All Platforms
 ---
 
 ### 4. [Kubernetes Kind](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kind-vscode)
-*Extension #276 of 336*
+*Extension #265 of 338*
 
 Work with the Kind local Kubernetes provider in Visual Studio Code
 
@@ -10358,7 +9960,7 @@ All Platforms
 ---
 
 ### 5. [Developer Tools for Azure Kubernetes Service (AKS)](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.aks-devx-tools)
-*Extension #277 of 336*
+*Extension #266 of 338*
 
 Create deployment files and configure GitHub Actions workflows to deploy applications to Azure Kubernetes Service (AKS).
 
@@ -10387,8 +9989,76 @@ All Platforms
 
 ---
 
-### 6. [Duffle](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-vscode)
-*Extension #278 of 336*
+### 6. [Open Policy Agent for Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kubernetes-opa-vscode)
+*Extension #267 of 338*
+
+Work with Open Policy Agent as a Kubernetes admission controller
+
+**Details:**
+
+- **Extension ID:** `ms-kubernetes-tools.kubernetes-opa-vscode`
+- **Version:** 0.0.2
+- **Installs:** 5K
+- **Published:** 2019-12-03
+- **Last Updated:** 2019-12-06
+- **VS Code Engine:** ^1.40.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kubernetes-opa-vscode
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/deislabs/kubernetes-opa-vscode)
+- 🐛 [Issues](https://github.com/deislabs/kubernetes-opa-vscode/issues)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+kubernetes, opa, open policy agent
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 7. [Open Policy Agent for Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kubernetes-opa-vscode)
+*Extension #268 of 338*
+
+Work with Open Policy Agent as a Kubernetes admission controller
+
+**Details:**
+
+- **Extension ID:** `ms-kubernetes-tools.kubernetes-opa-vscode`
+- **Version:** 0.0.2
+- **Installs:** 5K
+- **Published:** 2019-12-03
+- **Last Updated:** 2019-12-06
+- **VS Code Engine:** ^1.40.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.kubernetes-opa-vscode
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/deislabs/kubernetes-opa-vscode)
+- 🐛 [Issues](https://github.com/deislabs/kubernetes-opa-vscode/issues)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+kubernetes, opa, open policy agent
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 8. [Duffle](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-vscode)
+*Extension #269 of 338*
 
 Build and deploy Cloud Native Application Bundles with Duffle
 
@@ -10421,42 +10091,8 @@ All Platforms
 
 ---
 
-### 7. [Porter](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.porter-vscode)
-*Extension #279 of 336*
-
-Build CNAB bundles with Porter
-
-**Details:**
-
-- **Extension ID:** `ms-kubernetes-tools.porter-vscode`
-- **Version:** 0.0.2
-- **Installs:** 3K
-- **Published:** 2019-11-12
-- **Last Updated:** 2019-11-13
-- **VS Code Engine:** ^1.30.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.porter-vscode
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/deislabs/porter-vscode)
-- 🐛 [Issues](https://github.com/deislabs/porter-vscode/issues)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-cnab, debuggers, porter, yaml
-
-**Works With:**
-
-All Platforms
-
----
-
-### 8. [Duffle Coat](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-coat)
-*Extension #280 of 336*
+### 9. [Duffle Coat](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.duffle-coat)
+*Extension #270 of 338*
 
 Generates CNAB self-installers
 
@@ -10489,8 +10125,8 @@ All Platforms
 
 ---
 
-### 9. [DALEC VSCode Tools](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.dalec-vscode-tools) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #281 of 336*
+### 10. [DALEC VSCode Tools](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.dalec-vscode-tools) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
+*Extension #271 of 338*
 
 dalec vscode extension for developers
 
@@ -10528,16 +10164,386 @@ All Platforms
 
 ---
 
+## Remote Development
+
+**Category Stats:** 10 extensions | Total Installs: 219.3M | Avg Rating: 4.1⭐
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
+### 1. [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+*Extension #272 of 338*
+
+Open any folder or repository inside a Docker container and take advantage of Visual Studio Code's full feature set.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode-remote.remote-containers`
+- **Version:** 0.493.0
+- **Installs:** 43.34M
+- **Rating:** ⭐ 4.1/5 (60 ratings)
+- **Published:** 2019-05-02
+- **Last Updated:** 2026-12-17
+- **VS Code Engine:** ^1.101.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+containers, continueOn, dev container, devcontainer, development container, docker, json, jsonc, remote, remote development, remote-menu
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 2. [WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
+*Extension #273 of 338*
+
+Open any folder in the Windows Subsystem for Linux (WSL) and take advantage of Visual Studio Code's full feature set.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode-remote.remote-wsl`
+- **Version:** 1.104.7
+- **Installs:** 41.72M
+- **Rating:** ⭐ 4.8/5 (88 ratings)
+- **Published:** 2019-05-02
+- **Last Updated:** 2026-10-28
+- **VS Code Engine:** ^1.104.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__web_extension, keybindings, remote, remote development, remote-menu, wsl
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 3. [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
+*Extension #274 of 338*
+
+Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode-remote.remote-ssh`
+- **Version:** 0.129.2026100915
+- **Installs:** 39.44M
+- **Rating:** ⭐ 3.6/5 (224 ratings)
+- **Published:** 2019-05-02
+- **Last Updated:** 2026-10-09
+- **VS Code Engine:** ^1.133.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+chat-participant, remote, remote development, remote-menu, ssh
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 4. [Remote - SSH: Editing Configuration Files](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh-edit)
+*Extension #275 of 338*
+
+Edit SSH configuration files
+
+**Details:**
+
+- **Extension ID:** `ms-vscode-remote.remote-ssh-edit`
+- **Version:** 0.87.0
+- **Installs:** 37.25M
+- **Rating:** ⭐ 4.2/5 (21 ratings)
+- **Published:** 2019-05-02
+- **Last Updated:** 2024-10-01
+- **VS Code Engine:** ^1.74.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh-edit
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Programming Languages, Snippets
+
+**Tags:**
+
+remote, remote development, ssh, SSH Config, ssh_config
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 5. [Remote Explorer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer)
+*Extension #276 of 338*
+
+View remote machines for SSH and Tunnels.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.remote-explorer`
+- **Version:** 0.6.2026121509
+- **Installs:** 31.87M
+- **Rating:** ⭐ 4.5/5 (12 ratings)
+- **Published:** 2022-08-10
+- **Last Updated:** 2026-12-15
+- **VS Code Engine:** ^1.87.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-explorer
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__web_extension, remote, remote development
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 6. [Remote - Tunnels](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server)
+*Extension #277 of 338*
+
+Connect to a remote machine through a Tunnel
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.remote-server`
+- **Version:** 1.6.2026092109
+- **Installs:** 9.38M
+- **Rating:** ⭐ 4.1/5 (10 ratings)
+- **Published:** 2022-03-14
+- **Last Updated:** 2026-09-21
+- **VS Code Engine:** ^1.87.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-server
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__web_extension, remote-menu
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 7. [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
+*Extension #278 of 338*
+
+An extension pack that lets you open any folder in a container, on a remote machine, or in WSL and take advantage of VS Code's full feature set.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode-remote.vscode-remote-extensionpack`
+- **Version:** 0.26.0
+- **Installs:** 9.22M
+- **Rating:** ⭐ 4.6/5 (119 ratings)
+- **Published:** 2019-05-02
+- **Last Updated:** 2024-10-24
+- **VS Code Engine:** ^1.34.20
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-release.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-release#readme)
+
+**Marketplace Categories:**
+
+Extension Packs
+
+**Tags:**
+
+__web_extension, containers, dev container, development container, docker, remote, remote development, ssh, wsl
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 8. [Remote Repositories](https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-repositories)
+*Extension #279 of 338*
+
+Remotely browse and edit git repositories
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.remote-repositories`
+- **Version:** 0.45.2026121501
+- **Installs:** 6.97M
+- **Rating:** ⭐ 4.4/5 (8 ratings)
+- **Published:** 2022-03-23
+- **Last Updated:** 2026-12-15
+- **VS Code Engine:** ^1.143.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-repositories
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/vscode-remote-repositories-github.git)
+- 🐛 [Issues](https://github.com/microsoft/vscode-remote-repositories-github/issues)
+- 🏠 [Homepage](https://github.com/microsoft/vscode-remote-repositories-github#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__web_extension, continueOn, git, json, remote-menu
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 9. [WSL: Recommender](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl-recommender)
+*Extension #280 of 338*
+
+Recommends using the Windows Subsystem for Linux (WSL) and the WSL extension.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode-remote.remote-wsl-recommender`
+- **Version:** 0.0.20
+- **Installs:** 91K
+- **Rating:** ⭐ 2.3/5 (3 ratings)
+- **Published:** 2021-01-12
+- **Last Updated:** 2024-10-23
+- **VS Code Engine:** ^1.94.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl-recommender
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-remote-wsl-recommender.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-remote-release/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-remote-wsl-recommender#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+remote, remote development, remote-menu, wsl
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 10. [Fabric Data Engineering VS Code - Remote](https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.vscode-synapse-remote)
+*Extension #281 of 338*
+
+Create and manage Microsoft Fabric notebooks inside Visual Studio Code for the Web (Previously Synapse VS Code - Remote)
+
+**Details:**
+
+- **Extension ID:** `SynapseVSCode.vscode-synapse-remote`
+- **Version:** 0.11.0
+- **Installs:** 17K
+- **Rating:** ⭐ 4/5 (2 ratings)
+- **Published:** 2023-05-18
+- **Last Updated:** 2025-12-17
+- **VS Code Engine:** ^1.78.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=SynapseVSCode.vscode-synapse-remote
+
+**Resources:**
+
+- 📦 [Repository](msdata@vs-ssh.visualstudio.com:v3/msdata/A365/vscode-trident)
+
+**Marketplace Categories:**
+
+Data Science, Machine Learning
+
+**Tags:**
+
+__web_extension, Data Engineering and Data Science, Fabric, Machine Learning, Microsoft, Spark, Synapse
+
+**Works With:**
+
+All Platforms
+
+---
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
 ## Themes & Appearance
 
-**Category Stats:** 8 extensions | Total Installs: 64.3M | Avg Rating: 4.5⭐
+**Category Stats:** 8 extensions | Total Installs: 64.31M | Avg Rating: 4.5⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [C/C++ Themes](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes)
-*Extension #282 of 336*
+*Extension #282 of 338*
 
 UI Themes for C/C++ extension.
 
@@ -10545,7 +10551,7 @@ UI Themes for C/C++ extension.
 
 - **Extension ID:** `ms-vscode.cpptools-themes`
 - **Version:** 2.0.0
-- **Installs:** 62.74M
+- **Installs:** 62.75M
 - **Rating:** ⭐ 3.5/5 (19 ratings)
 - **Published:** 2019-08-30
 - **Last Updated:** 2022-10-24
@@ -10573,7 +10579,7 @@ All Platforms
 ---
 
 ### 2. [Markdown Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-MarkdownKit)
-*Extension #283 of 336*
+*Extension #283 of 338*
 
 Theme Kit for VS Code optimized for Markdown. Based on the TextMate themes.
 
@@ -10609,7 +10615,7 @@ All Platforms
 ---
 
 ### 3. [Material Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-MaterialKit)
-*Extension #284 of 336*
+*Extension #284 of 338*
 
 Material themes for VS Code. Based on the TextMate themes.
 
@@ -10645,7 +10651,7 @@ All Platforms
 ---
 
 ### 4. [Tomorrow and Tomorrow Night Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-TomorrowKit)
-*Extension #285 of 336*
+*Extension #285 of 338*
 
 Additional Tomorrow and Tomorrow Night themes for VS Code. Based on the TextMate themes.
 
@@ -10681,7 +10687,7 @@ All Platforms
 ---
 
 ### 5. [1337 Theme](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-1337)
-*Extension #286 of 336*
+*Extension #286 of 338*
 
 1337 Theme for VS Code based on the TextMate theme.
 
@@ -10717,7 +10723,7 @@ All Platforms
 ---
 
 ### 6. [Predawn Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-PredawnKit)
-*Extension #287 of 336*
+*Extension #287 of 338*
 
 Predawn themes for VS Code. Based on the TextMate themes.
 
@@ -10753,7 +10759,7 @@ All Platforms
 ---
 
 ### 7. [3024 Theme Kit](https://marketplace.visualstudio.com/items?itemName=ms-vscode.Theme-3024Kit)
-*Extension #288 of 336*
+*Extension #288 of 338*
 
 3024 Themes for VS Code based on the TextMate theme.
 
@@ -10789,7 +10795,7 @@ All Platforms
 ---
 
 ### 8. [Theme Tester](https://marketplace.visualstudio.com/items?itemName=ms-vscode.theme-tester)
-*Extension #289 of 336*
+*Extension #289 of 338*
 
 Test a color theme without installing it
 
@@ -10828,305 +10834,16 @@ All Platforms
 
 ---
 
-## Education & Learning
-
-**Category Stats:** 8 extensions | Total Installs: 1.84M | Avg Rating: 4.4⭐
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-### 1. [learn-markdown](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-markdown)
-*Extension #290 of 336*
-
-Learn Markdown Extension
-
-**Details:**
-
-- **Extension ID:** `docsmsft.docs-markdown`
-- **Version:** 1.0.19
-- **Installs:** 513K
-- **Rating:** ⭐ 4/5 (8 ratings)
-- **Published:** 2018-04-05
-- **Last Updated:** 2026-12-15
-- **VS Code Engine:** ^1.71.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-markdown
-
-**Resources:**
-
-- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-markdown)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-json, keybindings, markdown, snippet, yaml
-
-**Works With:**
-
-All Platforms
-
----
-
-### 2. [learn-yaml](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml)
-*Extension #291 of 336*
-
-YAML schema validation and auto-completion for learn.microsoft.com authoring
-
-**Details:**
-
-- **Extension ID:** `docsmsft.docs-yaml`
-- **Version:** 1.0.6
-- **Installs:** 508K
-- **Rating:** ⭐ 5/5 (3 ratings)
-- **Published:** 2019-03-13
-- **Last Updated:** 2025-12-18
-- **VS Code Engine:** ^1.71.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml
-
-**Resources:**
-
-- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-yaml)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
-
-**Marketplace Categories:**
-
-Programming Languages, Snippets, Azure
-
-**Tags:**
-
-azure, docs, yaml, YamlMime
-
-**Works With:**
-
-All Platforms
-
----
-
-### 3. [learn-images](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-images)
-*Extension #292 of 336*
-
-Learn Images Extension
-
-**Details:**
-
-- **Extension ID:** `docsmsft.docs-images`
-- **Version:** 1.0.5
-- **Installs:** 311K
-- **Rating:** ⭐ 5/5 (2 ratings)
-- **Published:** 2019-12-20
-- **Last Updated:** 2025-12-19
-- **VS Code Engine:** ^1.76.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-images
-
-**Resources:**
-
-- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-images)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__ext_gif, __ext_jpeg, __ext_jpg, __ext_png, __ext_svg, __ext_webp, compress, compression, compressionTargetFile, image, images, optimization, optimize
-
-**Works With:**
-
-All Platforms
-
----
-
-### 4. [learn-preview](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-preview)
-*Extension #293 of 336*
-
-Learn Markdown Preview Extension
-
-**Details:**
-
-- **Extension ID:** `docsmsft.docs-preview`
-- **Version:** 2.0.13
-- **Installs:** 268K
-- **Rating:** ⭐ 3.3/5 (3 ratings)
-- **Published:** 2018-06-18
-- **Last Updated:** 2026-08-13
-- **VS Code Engine:** ^1.86.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-preview
-
-**Resources:**
-
-- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-preview)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
-
-**Marketplace Categories:**
-
-Snippets
-
-**Tags:**
-
-commonmark, dfm, docfx, markdown, yaml
-
-**Works With:**
-
-All Platforms
-
----
-
-### 5. [learn-article-templates](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-article-templates)
-*Extension #294 of 336*
-
-Learn article templates
-
-**Details:**
-
-- **Extension ID:** `docsmsft.docs-article-templates`
-- **Version:** 1.0.8
-- **Installs:** 135K
-- **Rating:** ⭐ 4/5 (2 ratings)
-- **Published:** 2018-06-18
-- **Last Updated:** 2025-02-12
-- **VS Code Engine:** ^1.71.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-article-templates
-
-**Resources:**
-
-- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-article-templates)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-markdown, yaml
-
-**Works With:**
-
-All Platforms
-
----
-
-### 6. [learn-scaffolding](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-scaffolding)
-*Extension #295 of 336*
-
-A Visual Studio Code extension developed to aid with scaffolding and updating Learn modules.
-
-**Details:**
-
-- **Extension ID:** `docsmsft.docs-scaffolding`
-- **Version:** 1.0.9
-- **Installs:** 99K
-- **Published:** 2021-02-25
-- **Last Updated:** 2025-12-18
-- **VS Code Engine:** ^1.71.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-scaffolding
-
-**Resources:**
-
-- 📦 [Repository](https://dev.azure.com/ceapex/Engineering/_git/learn-scaffolding)
-
-**Marketplace Categories:**
-
-Other
-
-**Works With:**
-
-All Platforms
-
----
-
-### 7. [Microsoft Learn Authoring Assistant](https://marketplace.visualstudio.com/items?itemName=docsmsft.learn-authoring-assistant)
-*Extension #296 of 336*
-
-Microsoft Learn Authoring Assistant works with GitHub Copilot Chat to help authors improve their Learn content based on grammatical rules and Microsoft's official writing guidance. This AI-powered extension analyzes Markdown content and automatically fixes grammatical and voice issues to improve cla
-
-**Details:**
-
-- **Extension ID:** `docsmsft.learn-authoring-assistant`
-- **Version:** 1.1.6
-- **Installs:** 6K
-- **Rating:** ⭐ 5/5 (1 ratings)
-- **Published:** 2025-10-17
-- **Last Updated:** 2026-05-07
-- **VS Code Engine:** ^1.98.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.learn-authoring-assistant
-
-**Resources:**
-
-- 📦 [Repository](https://dev.azure.com/ceapex/Engineering/_git/learn-authoring-ai-assistant)
-
-**Marketplace Categories:**
-
-Education, AI, Chat
-
-**Tags:**
-
-Ask Learn, Authoring, Azure, chat-participant, Developer, Learn, markdown
-
-**Works With:**
-
-All Platforms
-
----
-
-### 8. [Learn Linter](https://marketplace.visualstudio.com/items?itemName=docsmsft.learnlinter)
-*Extension #297 of 336*
-
-Learn markdown/yaml Linter and analysis engine.
-
-**Details:**
-
-- **Extension ID:** `docsmsft.learnlinter`
-- **Version:** 5.0.4
-- **Installs:** 3K
-- **Published:** 2023-08-10
-- **Last Updated:** 2026-05-20
-- **VS Code Engine:** ^1.80.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.learnlinter
-
-**Resources:**
-
-- 📦 [Repository](https://dev.azure.com/ceapex/Engineering/_git/Linter)
-- 💬 [Support](https://aka.ms/LearnLinterFeedback)
-
-**Marketplace Categories:**
-
-Programming Languages, Snippets, Linters
-
-**Tags:**
-
-json, markdown, yaml
-
-**Works With:**
-
-All Platforms
-
----
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
 ## Testing Tools
 
-**Category Stats:** 7 extensions | Total Installs: 59.52M | Avg Rating: 4.6⭐
+**Category Stats:** 7 extensions | Total Installs: 59.53M | Avg Rating: 4.6⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Test Runner for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-test)
-*Extension #298 of 336*
+*Extension #290 of 338*
 
 Run and debug JUnit or TestNG test cases.
 
@@ -11134,7 +10851,7 @@ Run and debug JUnit or TestNG test cases.
 
 - **Extension ID:** `vscjava.vscode-java-test`
 - **Version:** 0.47.0
-- **Installs:** 49.2M
+- **Installs:** 49.21M
 - **Rating:** ⭐ 4.2/5 (21 ratings)
 - **Published:** 2017-12-01
 - **Last Updated:** 2026-10-14
@@ -11162,7 +10879,7 @@ All Platforms
 ---
 
 ### 2. [Test Adapter Converter](https://marketplace.visualstudio.com/items?itemName=ms-vscode.test-adapter-converter)
-*Extension #299 of 336*
+*Extension #291 of 338*
 
 Converter extension from the Test Adapter UI to native VS Code testing
 
@@ -11194,7 +10911,7 @@ All Platforms
 ---
 
 ### 3. [Playwright Test for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright)
-*Extension #300 of 336*
+*Extension #292 of 338*
 
 Run Playwright Test tests in Visual Studio Code.
 
@@ -11226,7 +10943,7 @@ All Platforms
 ---
 
 ### 4. [Azure Load Testing](https://marketplace.visualstudio.com/items?itemName=ms-azure-load-testing.microsoft-testing)
-*Extension #301 of 336*
+*Extension #293 of 338*
 
 An extension to create and run load tests using Azure Load Testing.
 
@@ -11262,7 +10979,7 @@ All Platforms
 ---
 
 ### 5. [Extension Test Runner](https://marketplace.visualstudio.com/items?itemName=ms-vscode.extension-test-runner)
-*Extension #302 of 336*
+*Extension #294 of 338*
 
 Runs tests in VS Code extensions
 
@@ -11298,7 +11015,7 @@ All Platforms
 ---
 
 ### 6. [vscode-smoketest-check](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-smoketest-check)
-*Extension #303 of 336*
+*Extension #295 of 338*
 
 A test extension used for smoke testing VS Code Extensions UI 
 
@@ -11332,7 +11049,7 @@ All Platforms
 ---
 
 ### 7. [Web Template Studio (Preview)](https://marketplace.visualstudio.com/items?itemName=WASTeamAccount.WebTemplateStudio-dev-nightly)
-*Extension #304 of 336*
+*Extension #296 of 338*
 
 Web Template Studio enables developers to quickly scaffold full-stack web applications with cloud services.
 
@@ -11371,16 +11088,271 @@ All Platforms
 
 ---
 
+## Education & Learning
+
+**Category Stats:** 7 extensions | Total Installs: 1.84M | Avg Rating: 4.4⭐
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
+### 1. [learn-markdown](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-markdown)
+*Extension #297 of 338*
+
+Learn Markdown Extension
+
+**Details:**
+
+- **Extension ID:** `docsmsft.docs-markdown`
+- **Version:** 1.0.19
+- **Installs:** 513K
+- **Rating:** ⭐ 4/5 (8 ratings)
+- **Published:** 2018-04-05
+- **Last Updated:** 2026-12-15
+- **VS Code Engine:** ^1.71.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-markdown
+
+**Resources:**
+
+- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-markdown)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+json, keybindings, markdown, snippet, yaml
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 2. [learn-yaml](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml)
+*Extension #298 of 338*
+
+YAML schema validation and auto-completion for learn.microsoft.com authoring
+
+**Details:**
+
+- **Extension ID:** `docsmsft.docs-yaml`
+- **Version:** 1.0.6
+- **Installs:** 508K
+- **Rating:** ⭐ 5/5 (3 ratings)
+- **Published:** 2019-03-13
+- **Last Updated:** 2025-12-18
+- **VS Code Engine:** ^1.71.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-yaml
+
+**Resources:**
+
+- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-yaml)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
+
+**Marketplace Categories:**
+
+Programming Languages, Snippets, Azure
+
+**Tags:**
+
+azure, docs, yaml, YamlMime
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 3. [learn-images](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-images)
+*Extension #299 of 338*
+
+Learn Images Extension
+
+**Details:**
+
+- **Extension ID:** `docsmsft.docs-images`
+- **Version:** 1.0.5
+- **Installs:** 311K
+- **Rating:** ⭐ 5/5 (2 ratings)
+- **Published:** 2019-12-20
+- **Last Updated:** 2025-12-19
+- **VS Code Engine:** ^1.76.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-images
+
+**Resources:**
+
+- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-images)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__ext_gif, __ext_jpeg, __ext_jpg, __ext_png, __ext_svg, __ext_webp, compress, compression, compressionTargetFile, image, images, optimization, optimize
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 4. [learn-preview](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-preview)
+*Extension #300 of 338*
+
+Learn Markdown Preview Extension
+
+**Details:**
+
+- **Extension ID:** `docsmsft.docs-preview`
+- **Version:** 2.0.13
+- **Installs:** 268K
+- **Rating:** ⭐ 3.3/5 (3 ratings)
+- **Published:** 2018-06-18
+- **Last Updated:** 2026-08-13
+- **VS Code Engine:** ^1.86.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-preview
+
+**Resources:**
+
+- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-preview)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
+
+**Marketplace Categories:**
+
+Snippets
+
+**Tags:**
+
+commonmark, dfm, docfx, markdown, yaml
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 5. [learn-article-templates](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-article-templates)
+*Extension #301 of 338*
+
+Learn article templates
+
+**Details:**
+
+- **Extension ID:** `docsmsft.docs-article-templates`
+- **Version:** 1.0.8
+- **Installs:** 135K
+- **Rating:** ⭐ 4/5 (2 ratings)
+- **Published:** 2018-06-18
+- **Last Updated:** 2025-02-12
+- **VS Code Engine:** ^1.71.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-article-templates
+
+**Resources:**
+
+- 📦 [Repository](https://ceapex@dev.azure.com/ceapex/Engineering/_git/learn-article-templates)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-docs-authoring/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-docs-authoring)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+markdown, yaml
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 6. [learn-scaffolding](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-scaffolding)
+*Extension #302 of 338*
+
+A Visual Studio Code extension developed to aid with scaffolding and updating Learn modules.
+
+**Details:**
+
+- **Extension ID:** `docsmsft.docs-scaffolding`
+- **Version:** 1.0.9
+- **Installs:** 99K
+- **Published:** 2021-02-25
+- **Last Updated:** 2025-12-18
+- **VS Code Engine:** ^1.71.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-scaffolding
+
+**Resources:**
+
+- 📦 [Repository](https://dev.azure.com/ceapex/Engineering/_git/learn-scaffolding)
+
+**Marketplace Categories:**
+
+Other
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 7. [Microsoft Learn Authoring Assistant](https://marketplace.visualstudio.com/items?itemName=docsmsft.learn-authoring-assistant)
+*Extension #303 of 338*
+
+Microsoft Learn Authoring Assistant works with GitHub Copilot Chat to help authors improve their Learn content based on grammatical rules and Microsoft's official writing guidance. This AI-powered extension analyzes Markdown content and automatically fixes grammatical and voice issues to improve cla
+
+**Details:**
+
+- **Extension ID:** `docsmsft.learn-authoring-assistant`
+- **Version:** 1.1.6
+- **Installs:** 6K
+- **Rating:** ⭐ 5/5 (1 ratings)
+- **Published:** 2025-10-17
+- **Last Updated:** 2026-05-07
+- **VS Code Engine:** ^1.98.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=docsmsft.learn-authoring-assistant
+
+**Resources:**
+
+- 📦 [Repository](https://dev.azure.com/ceapex/Engineering/_git/learn-authoring-ai-assistant)
+
+**Marketplace Categories:**
+
+Education, AI, Chat
+
+**Tags:**
+
+Ask Learn, Authoring, Azure, chat-participant, Developer, Learn, markdown
+
+**Works With:**
+
+All Platforms
+
+---
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
 ## Java Development
 
-**Category Stats:** 6 extensions | Total Installs: 191.79M | Avg Rating: 3.7⭐
+**Category Stats:** 7 extensions | Total Installs: 191.89M | Avg Rating: 3.7⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Debugger for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug)
-*Extension #305 of 336*
+*Extension #304 of 338*
 
 A lightweight Java debugger for Visual Studio Code
 
@@ -11388,7 +11360,7 @@ A lightweight Java debugger for Visual Studio Code
 
 - **Extension ID:** `vscjava.vscode-java-debug`
 - **Version:** 0.60.2026110205
-- **Installs:** 54.71M
+- **Installs:** 54.72M
 - **Rating:** ⭐ 3.9/5 (28 ratings)
 - **Published:** 2017-09-27
 - **Last Updated:** 2026-11-02
@@ -11416,7 +11388,7 @@ All Platforms
 ---
 
 ### 2. [Maven for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven)
-*Extension #306 of 336*
+*Extension #305 of 338*
 
 Manage Maven projects, execute goals, generate project from archetype, improve user experience for Java developers.
 
@@ -11424,7 +11396,7 @@ Manage Maven projects, execute goals, generate project from archetype, improve u
 
 - **Extension ID:** `vscjava.vscode-maven`
 - **Version:** 0.46.0
-- **Installs:** 50.62M
+- **Installs:** 50.63M
 - **Rating:** ⭐ 4.1/5 (17 ratings)
 - **Published:** 2017-11-13
 - **Last Updated:** 2026-10-08
@@ -11452,7 +11424,7 @@ All Platforms
 ---
 
 ### 3. [Project Manager for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-dependency)
-*Extension #307 of 336*
+*Extension #306 of 338*
 
 Manage Java projects in Visual Studio Code
 
@@ -11488,7 +11460,7 @@ All Platforms
 ---
 
 ### 4. [Gradle for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)
-*Extension #308 of 336*
+*Extension #307 of 338*
 
 Manage Gradle Projects, run Gradle tasks and provide better Gradle file authoring experience in VS Code
 
@@ -11496,7 +11468,7 @@ Manage Gradle Projects, run Gradle tasks and provide better Gradle file authorin
 
 - **Extension ID:** `vscjava.vscode-gradle`
 - **Version:** 3.19.2026121502
-- **Installs:** 30.54M
+- **Installs:** 30.55M
 - **Rating:** ⭐ 3.2/5 (16 ratings)
 - **Published:** 2019-10-20
 - **Last Updated:** 2026-12-16
@@ -11524,7 +11496,7 @@ All Platforms
 ---
 
 ### 5. [Spring Initializr Java Support](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-spring-initializr)
-*Extension #309 of 336*
+*Extension #308 of 338*
 
 A lightweight extension based on Spring Initializr to generate quick start Spring Boot Java projects.
 
@@ -11560,7 +11532,42 @@ All Platforms
 ---
 
 ### 6. [anycode-java](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-java)
-*Extension #310 of 336*
+*Extension #309 of 338*
+
+Java for Anycode
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.anycode-java`
+- **Version:** 0.0.8
+- **Installs:** 60K
+- **Published:** 2022-03-15
+- **Last Updated:** 2025-03-28
+- **VS Code Engine:** ^1.67.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-java
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/vscode-anycode.git)
+- 🐛 [Issues](https://github.com/microsoft/vscode-anycode/issues)
+- 🏠 [Homepage](https://github.com/microsoft/vscode-anycode#readme)
+
+**Marketplace Categories:**
+
+Programming Languages
+
+**Tags:**
+
+__web_extension, java
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 7. [anycode-java](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-java)
+*Extension #310 of 338*
 
 Java for Anycode
 
@@ -11600,14 +11607,14 @@ All Platforms
 
 ## Web Development
 
-**Category Stats:** 4 extensions | Total Installs: 6.96M | Avg Rating: 4.6⭐
+**Category Stats:** 6 extensions | Total Installs: 6.97M | Avg Rating: 4.6⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [Microsoft Edge Tools for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools)
-*Extension #311 of 336*
+*Extension #311 of 338*
 
 Use the Microsoft Edge Tools from within VS Code to see your site's runtime HTML structure, alter its layout, fix styling issues as well as see your site's network requests.
 
@@ -11643,7 +11650,7 @@ All Platforms
 ---
 
 ### 2. [WASI based WebAssembly Execution Engine](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wasm-wasi-core)
-*Extension #312 of 336*
+*Extension #312 of 338*
 
 Executes WebAssemblies compiled to WASI Preview 1 on top of the VS Code API.
 
@@ -11678,7 +11685,7 @@ All Platforms
 ---
 
 ### 3. [WebAssembly DWARF Debugging](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wasm-dwarf-debugging)
-*Extension #313 of 336*
+*Extension #313 of 338*
 
 Enables enhanced WebAssembly debugging
 
@@ -11714,7 +11721,7 @@ All Platforms
 ---
 
 ### 4. [Experimental - A shell for VS Code Web](https://marketplace.visualstudio.com/items?itemName=ms-vscode.webshell)
-*Extension #314 of 336*
+*Extension #314 of 338*
 
 A shell for VS Code for the Web - allows executing commands like ls, cat, ...
 
@@ -11748,6 +11755,72 @@ All Platforms
 
 ---
 
+### 5. [Experimental - A shell for VS Code Web](https://marketplace.visualstudio.com/items?itemName=ms-vscode.webshell)
+*Extension #315 of 338*
+
+A shell for VS Code for the Web - allows executing commands like ls, cat, ...
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.webshell`
+- **Version:** 0.13.0
+- **Installs:** 5K
+- **Published:** 2023-05-17
+- **Last Updated:** 2023-06-07
+- **VS Code Engine:** ^1.78.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.webshell
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/vscode-wasm.git)
+- 🐛 [Issues](https://github.com/microsoft/vscode-wasm/issues)
+- 🏠 [Homepage](https://github.com/microsoft/vscode-wasm/blob/main/webshell/README.md)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__web_extension, shell, vscode, wasi, wasm
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 6. [Custom Web Editors (Experimental)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.web-editors)
+*Extension #316 of 338*
+
+This extension allows to use custom web editors.
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.web-editors`
+- **Version:** 0.3.0
+- **Installs:** 4K
+- **Published:** 2024-05-07
+- **Last Updated:** 2025-02-14
+- **VS Code Engine:** ^1.85.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.web-editors
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/vscode-web-editors.git)
+- 🐛 [Issues](https://github.com/microsoft/vscode-web-editors/issues)
+- 🏠 [Homepage](https://github.com/microsoft/vscode-web-editors#readme)
+
+**Marketplace Categories:**
+
+Visualization
+
+**Works With:**
+
+All Platforms
+
+---
+
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
@@ -11761,7 +11834,7 @@ All Platforms
 ---
 
 ### 1. [ROS](https://marketplace.visualstudio.com/items?itemName=ms-iot.vscode-ros)
-*Extension #315 of 336*
+*Extension #317 of 338*
 
 Develop Robot Operating System (ROS) with Visual Studio Code.
 
@@ -11797,7 +11870,7 @@ All Platforms
 ---
 
 ### 2. [IoT Device Cube](https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-iot-device-cube)
-*Extension #316 of 336*
+*Extension #318 of 338*
 
 Utility extension to access to physical devices
 
@@ -11828,7 +11901,7 @@ All Platforms
 ---
 
 ### 3. [Microsoft Kiota](https://marketplace.visualstudio.com/items?itemName=ms-graph.kiota)
-*Extension #317 of 336*
+*Extension #319 of 338*
 
 Client generator for HTTP REST APIs described by OpenAPI which helps eliminate the need to take a dependency on a different API client for every API that you need to call, as well as limiting the generation to the exact API surface area you're interested in, thanks to a filtering capability.
 
@@ -11864,7 +11937,7 @@ All Platforms
 ---
 
 ### 4. [Microsoft Open Enclave](https://marketplace.visualstudio.com/items?itemName=ms-iot.msiot-vscode-openenclave)
-*Extension #318 of 336*
+*Extension #320 of 338*
 
 Develop, deploy, and debug your Microsoft Open Enclave
 
@@ -11905,14 +11978,14 @@ All Platforms
 
 ## C/C++ Development
 
-**Category Stats:** 3 extensions | Total Installs: 119.37M | Avg Rating: 2.6⭐
+**Category Stats:** 3 extensions | Total Installs: 119.4M | Avg Rating: 2.6⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
-*Extension #319 of 336*
+*Extension #321 of 338*
 
 C/C++ IntelliSense, debugging, and code browsing.
 
@@ -11920,7 +11993,7 @@ C/C++ IntelliSense, debugging, and code browsing.
 
 - **Extension ID:** `ms-vscode.cpptools`
 - **Version:** 1.36.0
-- **Installs:** 108.7M
+- **Installs:** 108.72M
 - **Rating:** ⭐ 3.4/5 (613 ratings)
 - **Published:** 2016-03-30
 - **Last Updated:** 2026-11-30
@@ -11948,7 +12021,7 @@ Alpine Linux ARM64, Linux ARM64, Linux x64, Alpine Linux x64, Linux ARM, macOS I
 ---
 
 ### 2. [C/C++ DevTools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpp-devtools) ![NEW](https://img.shields.io/badge/NEW-brightgreen)
-*Extension #320 of 336*
+*Extension #322 of 338*
 
 Enhanced development tools for C++ in VS Code
 
@@ -11956,8 +12029,8 @@ Enhanced development tools for C++ in VS Code
 
 - **Extension ID:** `ms-vscode.cpp-devtools`
 - **Version:** 0.10.2
-- **Installs:** 10.59M
-- **Rating:** ⭐ 1.7/5 (18 ratings)
+- **Installs:** 10.6M
+- **Rating:** ⭐ 1.7/5 (19 ratings)
 - **Published:** 2026-02-18
 - **Last Updated:** 2026-12-21
 - **VS Code Engine:** ^1.95.1
@@ -11978,7 +12051,7 @@ All Platforms
 ---
 
 ### 3. [anycode-cpp](https://marketplace.visualstudio.com/items?itemName=ms-vscode.anycode-cpp)
-*Extension #321 of 336*
+*Extension #323 of 338*
 
 C/C++ for Anycode
 
@@ -12016,6 +12089,172 @@ All Platforms
 
 ---
 
+## Business Central (AL)
+
+**Category Stats:** 2 extensions | Total Installs: 566K | Avg Rating: 4.6⭐
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
+### 1. [AL Language extension for Microsoft Dynamics 365 Business Central](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al)
+*Extension #324 of 338*
+
+Development tools for Dynamics 365 Business Central
+
+**Details:**
+
+- **Extension ID:** `ms-dynamics-smb.al`
+- **Version:** 30.0.3128326
+- **Installs:** 558K
+- **Rating:** ⭐ 4.3/5 (29 ratings)
+- **Published:** 2017-08-10
+- **Last Updated:** 2026-11-26
+- **VS Code Engine:** ^1.100.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/AL.git)
+- 🐛 [Issues](https://github.com/microsoft/al/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/AL#readme)
+
+**Marketplace Categories:**
+
+Programming Languages, Snippets, Debuggers, Formatters
+
+**Tags:**
+
+__ext_al, __ext_dal, AL, color-theme, debuggers, Dynamics 365 Business Central, ERP, icon-theme, json, keybindings, language-model-tools, SMB, snippet, theme, tools
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 2. [Performance Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt)
+*Extension #325 of 338*
+
+Performance development tools for Dynamics 365 Business Central
+
+**Details:**
+
+- **Extension ID:** `ms-dynamics-smb.bcpt`
+- **Version:** 1.0.1857523
+- **Installs:** 8K
+- **Rating:** ⭐ 5/5 (1 ratings)
+- **Published:** 2022-11-30
+- **Last Updated:** 2025-10-15
+- **VS Code Engine:** ^1.68.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/ALAppExtensions.git)
+- 🐛 [Issues](https://github.com/microsoft/ALAppExtensions/issues)
+- 🏠 [Homepage](https://github.com/microsoft/ALAppExtensions#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+AL, BCPT, Dynamics 365 Business Central, ERP, Performance Toolkit, SMB
+
+**Works With:**
+
+All Platforms
+
+---
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
+## Data Science & Notebooks
+
+**Category Stats:** 2 extensions | Total Installs: 68K | Avg Rating: 2⭐
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
+### 1. [Markdown Notebook](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-markdown-notebook)
+*Extension #326 of 338*
+
+An extension for editing markdown files in VS Code notebooks
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.vscode-markdown-notebook`
+- **Version:** 0.0.26
+- **Installs:** 57K
+- **Rating:** ⭐ 3/5 (2 ratings)
+- **Published:** 2020-06-16
+- **Last Updated:** 2021-11-03
+- **VS Code Engine:** ^1.57.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-markdown-notebook
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/microsoft/vscode-markdown-notebook.git)
+- 🐛 [Issues](https://github.com/microsoft/vscode-markdown-notebook/issues)
+- 🏠 [Homepage](https://github.com/microsoft/vscode-markdown-notebook#readme)
+
+**Marketplace Categories:**
+
+Other
+
+**Tags:**
+
+__web_extension
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 2. [Microsoft Sentinel](https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel)
+*Extension #327 of 338*
+
+Build and manage notebooks, custom graphs, and connectors for Microsoft Sentinel
+
+**Details:**
+
+- **Extension ID:** `ms-security.ms-sentinel`
+- **Version:** 2.5.0
+- **Installs:** 10K
+- **Rating:** ⭐ 1/5 (1 ratings)
+- **Published:** 2025-07-18
+- **Last Updated:** 2026-12-04
+- **VS Code Engine:** ^1.108.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel
+
+**Resources:**
+
+- 📦 [Repository](msdata@vs-ssh.visualstudio.com:v3/msdata/Sentinel%20Graph/vscode-sentinel)
+
+**Marketplace Categories:**
+
+Data Science, Notebooks
+
+**Tags:**
+
+chat-participant, job, json, jupyter, lake, language-model-tools, microsoft, ms-sentinel-connector-deployment, notebook, pyspark, python, security, sentinel, spark, table, tools
+
+**Works With:**
+
+All Platforms
+
+---
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
 ## Debugging Tools
 
 **Category Stats:** 2 extensions | Total Installs: 639K | Avg Rating: 4.7⭐
@@ -12025,7 +12264,7 @@ All Platforms
 ---
 
 ### 1. [[Deprecated] Node Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.node-debug2)
-*Extension #322 of 336*
+*Extension #328 of 338*
 
 Node.js debugging support
 
@@ -12060,7 +12299,7 @@ All Platforms
 ---
 
 ### 2. [[Deprecated] Node Debug (legacy)](https://marketplace.visualstudio.com/items?itemName=ms-vscode.node-debug)
-*Extension #323 of 336*
+*Extension #329 of 338*
 
 Node.js debugging support (versions < 8.0)
 
@@ -12106,7 +12345,7 @@ All Platforms
 ---
 
 ### 1. [Microsoft Quantum Development Kit (QDK)](https://marketplace.visualstudio.com/items?itemName=quantum.qsharp-lang-vscode)
-*Extension #324 of 336*
+*Extension #330 of 338*
 
 Q#, OpenQASM, and DEQ Language Support
 
@@ -12142,7 +12381,7 @@ All Platforms
 ---
 
 ### 2. [[DEV BUILD] Microsoft Quantum Development Kit (QDK)](https://marketplace.visualstudio.com/items?itemName=quantum.qsharp-lang-vscode-dev)
-*Extension #325 of 336*
+*Extension #331 of 338*
 
 Q#, OpenQASM, and DEQ Language Support
 
@@ -12181,256 +12420,6 @@ All Platforms
 
 ---
 
-## Data Science & Notebooks
-
-**Category Stats:** 2 extensions | Total Installs: 68K | Avg Rating: 2⭐
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-### 1. [Markdown Notebook](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-markdown-notebook)
-*Extension #326 of 336*
-
-An extension for editing markdown files in VS Code notebooks
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.vscode-markdown-notebook`
-- **Version:** 0.0.26
-- **Installs:** 57K
-- **Rating:** ⭐ 3/5 (2 ratings)
-- **Published:** 2020-06-16
-- **Last Updated:** 2021-11-03
-- **VS Code Engine:** ^1.57.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-markdown-notebook
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/vscode-markdown-notebook.git)
-- 🐛 [Issues](https://github.com/microsoft/vscode-markdown-notebook/issues)
-- 🏠 [Homepage](https://github.com/microsoft/vscode-markdown-notebook#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-__web_extension
-
-**Works With:**
-
-All Platforms
-
----
-
-### 2. [Microsoft Sentinel](https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel)
-*Extension #327 of 336*
-
-Build and manage notebooks, custom graphs, and connectors for Microsoft Sentinel
-
-**Details:**
-
-- **Extension ID:** `ms-security.ms-sentinel`
-- **Version:** 2.5.0
-- **Installs:** 10K
-- **Rating:** ⭐ 1/5 (1 ratings)
-- **Published:** 2025-07-18
-- **Last Updated:** 2026-12-04
-- **VS Code Engine:** ^1.108.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel
-
-**Resources:**
-
-- 📦 [Repository](msdata@vs-ssh.visualstudio.com:v3/msdata/Sentinel%20Graph/vscode-sentinel)
-
-**Marketplace Categories:**
-
-Data Science, Notebooks
-
-**Tags:**
-
-chat-participant, job, json, jupyter, lake, language-model-tools, microsoft, ms-sentinel-connector-deployment, notebook, pyspark, python, security, sentinel, spark, table, tools
-
-**Works With:**
-
-All Platforms
-
----
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-## Business Central (AL)
-
-**Category Stats:** 2 extensions | Total Installs: 566K | Avg Rating: 4.6⭐
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-### 1. [AL Language extension for Microsoft Dynamics 365 Business Central](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al)
-*Extension #328 of 336*
-
-Development tools for Dynamics 365 Business Central
-
-**Details:**
-
-- **Extension ID:** `ms-dynamics-smb.al`
-- **Version:** 30.0.3128326
-- **Installs:** 558K
-- **Rating:** ⭐ 4.3/5 (29 ratings)
-- **Published:** 2017-08-10
-- **Last Updated:** 2026-11-26
-- **VS Code Engine:** ^1.100.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.al
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/AL.git)
-- 🐛 [Issues](https://github.com/microsoft/al/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/AL#readme)
-
-**Marketplace Categories:**
-
-Programming Languages, Snippets, Debuggers, Formatters
-
-**Tags:**
-
-__ext_al, __ext_dal, AL, color-theme, debuggers, Dynamics 365 Business Central, ERP, icon-theme, json, keybindings, language-model-tools, SMB, snippet, theme, tools
-
-**Works With:**
-
-All Platforms
-
----
-
-### 2. [Performance Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt)
-*Extension #329 of 336*
-
-Performance development tools for Dynamics 365 Business Central
-
-**Details:**
-
-- **Extension ID:** `ms-dynamics-smb.bcpt`
-- **Version:** 1.0.1857523
-- **Installs:** 8K
-- **Rating:** ⭐ 5/5 (1 ratings)
-- **Published:** 2022-11-30
-- **Last Updated:** 2025-10-15
-- **VS Code Engine:** ^1.68.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-dynamics-smb.bcpt
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/microsoft/ALAppExtensions.git)
-- 🐛 [Issues](https://github.com/microsoft/ALAppExtensions/issues)
-- 🏠 [Homepage](https://github.com/microsoft/ALAppExtensions#readme)
-
-**Marketplace Categories:**
-
-Other
-
-**Tags:**
-
-AL, BCPT, Dynamics 365 Business Central, ERP, Performance Toolkit, SMB
-
-**Works With:**
-
-All Platforms
-
----
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-## Linters & Formatters
-
-**Category Stats:** 2 extensions | Total Installs: 59.12M | Avg Rating: 3.6⭐
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
-### 1. [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-*Extension #330 of 336*
-
-Integrates ESLint JavaScript into VS Code.
-
-**Details:**
-
-- **Extension ID:** `dbaeumer.vscode-eslint`
-- **Version:** 3.0.34
-- **Installs:** 54.51M
-- **Rating:** ⭐ 4.3/5 (251 ratings)
-- **Published:** 2015-11-16
-- **Last Updated:** 2026-07-16
-- **VS Code Engine:** ^1.90.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-eslint.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-eslint/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-eslint#readme)
-
-**Marketplace Categories:**
-
-Programming Languages, Linters
-
-**Tags:**
-
-__ext_eslintignore, ignore, javascript, json, jsonc, linters, multi-root ready
-
-**Works With:**
-
-All Platforms
-
----
-
-### 2. [TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
-*Extension #331 of 336*
-
-TSLint support for Visual Studio Code
-
-**Details:**
-
-- **Extension ID:** `ms-vscode.vscode-typescript-tslint-plugin`
-- **Version:** 1.3.4
-- **Installs:** 4.61M
-- **Rating:** ⭐ 3/5 (62 ratings)
-- **Published:** 2018-10-23
-- **Last Updated:** 2022-03-31
-- **VS Code Engine:** ^1.32.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin
-
-**Resources:**
-
-- 📦 [Repository](https://github.com/Microsoft/vscode-typescript-tslint-plugin.git)
-- 🐛 [Issues](https://github.com/Microsoft/vscode-typescript-tslint-plugin/issues)
-- 🏠 [Homepage](https://github.com/Microsoft/vscode-typescript-tslint-plugin#readme)
-
-**Marketplace Categories:**
-
-Programming Languages
-
-**Tags:**
-
-javascript, javascriptreact, json, lint, linters, ts, tslint, typescript, typescriptreact
-
-**Works With:**
-
-All Platforms
-
----
-
-[⬆ Back to Table of Contents](#-table-of-contents)
-
----
-
 ## Collaboration Tools
 
 **Category Stats:** 2 extensions | Total Installs: 30.2M | Avg Rating: 4.4⭐
@@ -12440,7 +12429,7 @@ All Platforms
 ---
 
 ### 1. [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
-*Extension #332 of 336*
+*Extension #332 of 338*
 
 Real-time collaborative development from the comfort of your favorite tools.
 
@@ -12477,7 +12466,7 @@ All Platforms
 ---
 
 ### 2. [[Deprecated] Live Share Audio](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-audio)
-*Extension #333 of 336*
+*Extension #333 of 338*
 
 Adds audio calling capabilities to Visual Studio Live Share
 
@@ -12517,43 +12506,79 @@ All Platforms
 
 ---
 
-## PowerShell Development
+## Linters & Formatters
 
-**Category Stats:** 1 extensions | Total Installs: 23.58M | Avg Rating: 3.6⭐
+**Category Stats:** 2 extensions | Total Installs: 59.13M | Avg Rating: 3.6⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
-### 1. [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
-*Extension #334 of 336*
+### 1. [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+*Extension #334 of 338*
 
-Develop PowerShell modules, commands and scripts in Visual Studio Code!
+Integrates ESLint JavaScript into VS Code.
 
 **Details:**
 
-- **Extension ID:** `ms-vscode.PowerShell`
-- **Version:** 2026.1.2
-- **Installs:** 23.58M
-- **Rating:** ⭐ 3.6/5 (174 ratings)
-- **Published:** 2015-11-18
-- **Last Updated:** 2026-06-25
-- **VS Code Engine:** ^1.114.0
-- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell
+- **Extension ID:** `dbaeumer.vscode-eslint`
+- **Version:** 3.0.34
+- **Installs:** 54.52M
+- **Rating:** ⭐ 4.3/5 (251 ratings)
+- **Published:** 2015-11-16
+- **Last Updated:** 2026-07-16
+- **VS Code Engine:** ^1.90.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
 
 **Resources:**
 
-- 📦 [Repository](https://github.com/PowerShell/vscode-powershell.git)
-- 🐛 [Issues](https://github.com/PowerShell/vscode-powershell/issues)
-- 🏠 [Homepage](https://github.com/PowerShell/vscode-powershell/blob/main/README.md)
+- 📦 [Repository](https://github.com/Microsoft/vscode-eslint.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-eslint/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-eslint#readme)
 
 **Marketplace Categories:**
 
-Programming Languages, Snippets, Themes, Linters, Debuggers, Formatters
+Programming Languages, Linters
 
 **Tags:**
 
-color-theme, debuggers, keybindings, language-model-tools, powershell, pwsh, snippet, theme, tools
+__ext_eslintignore, ignore, javascript, json, jsonc, linters, multi-root ready
+
+**Works With:**
+
+All Platforms
+
+---
+
+### 2. [TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
+*Extension #335 of 338*
+
+TSLint support for Visual Studio Code
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.vscode-typescript-tslint-plugin`
+- **Version:** 1.3.4
+- **Installs:** 4.61M
+- **Rating:** ⭐ 3/5 (62 ratings)
+- **Published:** 2018-10-23
+- **Last Updated:** 2022-03-31
+- **VS Code Engine:** ^1.32.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/Microsoft/vscode-typescript-tslint-plugin.git)
+- 🐛 [Issues](https://github.com/Microsoft/vscode-typescript-tslint-plugin/issues)
+- 🏠 [Homepage](https://github.com/Microsoft/vscode-typescript-tslint-plugin#readme)
+
+**Marketplace Categories:**
+
+Programming Languages
+
+**Tags:**
+
+javascript, javascriptreact, json, lint, linters, ts, tslint, typescript, typescriptreact
 
 **Works With:**
 
@@ -12574,7 +12599,7 @@ All Platforms
 ---
 
 ### 1. [[DEPRECATED] LaTeX Language Support](https://marketplace.visualstudio.com/items?itemName=ms-vscode.latex)
-*Extension #335 of 336*
+*Extension #336 of 338*
 
 [DEPRECATED] LaTeX - colorizer, grammar and snippets.
 
@@ -12614,14 +12639,14 @@ All Platforms
 
 ## Version Control
 
-**Category Stats:** 1 extensions | Total Installs: 359K | Avg Rating: 5⭐
+**Category Stats:** 1 extensions | Total Installs: 360K | Avg Rating: 5⭐
 
 [⬆ Back to Table of Contents](#-table-of-contents)
 
 ---
 
 ### 1. [GitHub Issue Notebooks](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-github-issue-notebooks)
-*Extension #336 of 336*
+*Extension #337 of 338*
 
 GitHub Issue Notebooks for VS Code
 
@@ -12629,7 +12654,7 @@ GitHub Issue Notebooks for VS Code
 
 - **Extension ID:** `ms-vscode.vscode-github-issue-notebooks`
 - **Version:** 0.0.134
-- **Installs:** 359K
+- **Installs:** 360K
 - **Rating:** ⭐ 5/5 (3 ratings)
 - **Published:** 2020-04-08
 - **Last Updated:** 2025-11-07
@@ -12660,14 +12685,62 @@ All Platforms
 
 ---
 
+## PowerShell Development
+
+**Category Stats:** 1 extensions | Total Installs: 23.59M | Avg Rating: 3.6⭐
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
+### 1. [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
+*Extension #338 of 338*
+
+Develop PowerShell modules, commands and scripts in Visual Studio Code!
+
+**Details:**
+
+- **Extension ID:** `ms-vscode.PowerShell`
+- **Version:** 2026.1.2
+- **Installs:** 23.59M
+- **Rating:** ⭐ 3.6/5 (174 ratings)
+- **Published:** 2015-11-18
+- **Last Updated:** 2026-06-25
+- **VS Code Engine:** ^1.114.0
+- **Marketplace:** https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell
+
+**Resources:**
+
+- 📦 [Repository](https://github.com/PowerShell/vscode-powershell.git)
+- 🐛 [Issues](https://github.com/PowerShell/vscode-powershell/issues)
+- 🏠 [Homepage](https://github.com/PowerShell/vscode-powershell/blob/main/README.md)
+
+**Marketplace Categories:**
+
+Programming Languages, Snippets, Themes, Linters, Debuggers, Formatters
+
+**Tags:**
+
+color-theme, debuggers, keybindings, language-model-tools, powershell, pwsh, snippet, theme, tools
+
+**Works With:**
+
+All Platforms
+
+---
+
+[⬆ Back to Table of Contents](#-table-of-contents)
+
+---
+
 
 ## 📄 Document Information
 
 - **Version:** 2.0
-- **Total Extensions:** 336
+- **Total Extensions:** 338
 - **Categories:** 25
-- **Generated:** 2026-12-31 10:52:35
-- **Build:** `55da749` / Run `52951037410`
+- **Generated:** 2027-01-01 11:02:36
+- **Build:** `66c8e84` / Run `53128896049`
 - **Script:** generate_markdown.ps1
 
 ---
